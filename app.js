@@ -33,15 +33,17 @@ async function loadNews(manual=false){
   lastNewsUpdatedAt=data.updatedAt||null;
   stories=(data.stories||[]).map(s=>({...s,mustKnow:/update|event|deadline|season|patch|available|launch|release|maintenance|community day|raid|title update/i.test(s.title+" "+s.summary),isHypex:Boolean(s.isHypex),isLeak:Boolean(s.isLeak)}));
   const ok=(data.sourceStatus||[]).filter(s=>s.ok).length,total=(data.sourceStatus||[]).length;
+  const hypexOk=(data.sourceStatus||[]).find(s=>s.name==="HYPEX")?.ok;
   const newsTime=new Date(data.updatedAt).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
+  const sourceNote=ok+"/"+total+" sources · HYPEX "+(hypexOk?"working":"unavailable");
   if(manual){
-   document.querySelector("#lastUpdated").textContent=previousNewsUpdatedAt===lastNewsUpdatedAt?"You're up to date · news last updated "+newsTime:"New news loaded · updated "+newsTime;
+   document.querySelector("#lastUpdated").textContent=previousNewsUpdatedAt===lastNewsUpdatedAt?"No newer collection yet · saved news "+newsTime+" · "+sourceNote:"News file changed · "+newsTime+" · "+sourceNote;
   }else{
-   document.querySelector("#lastUpdated").textContent="News updated "+newsTime+" · "+ok+"/"+total+" sources";
+   document.querySelector("#lastUpdated").textContent="News collected "+newsTime+" · "+sourceNote;
   }
   document.querySelector("#recapTitle").textContent=stories.length?stories.length+" updates found":"No new stories yet";
   document.querySelector("#recapText").textContent=stories.length?"News from the sources below. Open any headline to read the original, and mark it seen when you're done.":"The news service is running, but the sources did not return matching headlines. Try refreshing shortly.";
-  document.querySelector("footer").textContent="GamePulse · Headlines link to their original publishers. News refreshes when you open the app.";
+  document.querySelector("footer").textContent="GamePulse · News is collected automatically about once an hour. Check news reloads the latest published copy; it does not force a collection.";
  }catch(err){
   stories=[];
   document.querySelector("#lastUpdated").textContent="News connection unavailable";
@@ -50,7 +52,7 @@ async function loadNews(manual=false){
  }finally{
   isLoading=false;
   refreshButton.disabled=false;
-  refreshButton.textContent="↻ Refresh";
+  refreshButton.textContent="↻ Check news";
   render();
  }
 }
