@@ -18,7 +18,7 @@ function render(){
 async function loadNews(){
  if(isLoading)return;isLoading=true;render();
  try{
-  const response=await fetch("/.netlify/functions/news?refresh="+Date.now(),{cache:"no-store"});
+  const response=await fetch("./news.json?refresh="+Date.now(),{cache:"no-store"});
   if(!response.ok)throw new Error("News endpoint returned "+response.status);
   const data=await response.json();
   stories=(data.stories||[]).map(s=>({...s,mustKnow:/update|event|deadline|season|patch|available|launch|release|maintenance|community day|raid|title update/i.test(s.title+" "+s.summary),isHypex:Boolean(s.isHypex),isLeak:Boolean(s.isLeak)}));
@@ -30,7 +30,7 @@ async function loadNews(){
  }catch(err){
   stories=[];document.querySelector("#lastUpdated").textContent="News connection unavailable";
   document.querySelector("#recapTitle").textContent="Couldn’t reach the news feed";
-  document.querySelector("#recapText").textContent="The live news service may still be deploying. Refresh in a minute, or check that the Netlify function was included in the upload.";
+  document.querySelector("#recapText").textContent="The news file has not been generated yet. The automatic news update may still be running; try again shortly.";
  }finally{isLoading=false;render();}
 }
 nav.addEventListener("click",e=>{const b=e.target.closest("[data-game]");if(b){selected=b.dataset.game;render();}});
