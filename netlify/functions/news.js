@@ -144,8 +144,9 @@ function parseFeed(xml, source) {
     const games = detectGames(title, description, source.name);
     const hypexText = (title + " " + description).toLowerCase();
     const isHypex = source.name === "HYPEX";
-    const fortniteContext = /fortnite|v-bucks|vbucks|item shop|battle pass|chapter \d|season \d|island|loot pool|weapon|skin|outfit|collab|crossover|emote|lego fortnite|rocket racing|festival|zero build|creative map|map change|poi|boss|npc|mythic|medallion|shop token|treasure hours/i.test(hypexText);
-    const isLeak = isHypex && /leak|leaked|rumou?r|unconfirmed|upcoming|will be added|expected to|could be|possibly|early look|encrypted|files show/i.test(hypexText);
+    const fortniteContext = /fortnite|epic games|v-bucks|vbucks|item shop|battle pass|chapter \\d|season \\d|island|loot pool|weapon|skin|outfit|collab|crossover|emote|lego fortnite|rocket racing|festival|zero build|battle royale|creative|reload|map change|poi|boss|npc|mythic|medallion|shop token|treasure hours|simpsons|marvel|star wars/i.test(hypexText);
+    // HYPEX is the only permitted leak source. Treat Fortnite-related HYPEX posts as unconfirmed until independently confirmed in-game or by Epic.
+    const isLeak = isHypex && fortniteContext;
 
     if (isHypex && fortniteContext && !games.includes("fortnite")) games.push("fortnite");
 
