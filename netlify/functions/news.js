@@ -1,7 +1,7 @@
 
 const SOURCES = [
   { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
-  { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml" },
+  { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml"] },
   { name: "Madden NFL 27", url: "https://store.steampowered.com/feeds/news/app/3940610/?cc=us&l=english" },
   { name: "Jurassic World: The Game", url: "https://www.jwthegame.com/category/news/feed/" },
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
@@ -171,18 +171,31 @@ function parseFeed(xml, source) {
 exports.handler = async () => {
   const results = await Promise.allSettled(
     SOURCES.map(async source => {
-      const response = await fetch(source.url, {
-        headers: {
-          "user-agent": "GamePulse/1.0"
-        }
-      });
+      const urls = [source.url, ...(source.fallbackUrls || [])];
+      let lastError;
 
-      if (!response.ok) {
-        throw new Error(source.name + " HTTP " + response.status);
+      for (const url of urls) {
+        try {
+          const response = await fetch(url, {
+            headers: {
+              "user-agent": "GamePulse/1.0"
+            }
+          });
+
+          if (!response.ok) {
+            throw new Error("HTTP " + response.status);
+          }
+
+          const xml = await response.text();
+          const parsed = parseFeed(xml, source);
+          if (parsed.length) return parsed;
+          throw new Error("Feed returned no matching posts");
+        } catch (error) {
+          lastError = error;
+        }
       }
 
-      const xml = await response.text();
-      return parseFeed(xml, source);
+      throw new Error(source.name + " feed failed: " + (lastError?.message || "unknown error"));
     })
   );
 
