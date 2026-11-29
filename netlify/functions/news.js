@@ -2,18 +2,27 @@
 const SOURCES = [
   {
     name: "Nintendo Life",
-    url: "https://www.nintendolife.com/feeds/latest",
-    games: ["nintendo", "pokemon"]
+    url: "https://www.nintendolife.com/feeds/latest"
   },
   {
     name: "IGN Games",
-    url: "https://www.ign.com/rss/v2/articles/feed",
-    games: ["fortnite", "madden", "jwtg", "pokemon", "pokemongo"]
+    url: "https://feeds.feedburner.com/ign/games-all"
   },
   {
     name: "GameSpot",
-    url: "https://www.gamespot.com/feeds/news/",
-    games: ["fortnite", "madden", "jwtg", "pokemon", "pokemongo"]
+    url: "https://www.gamespot.com/feeds/game-news/"
+  },
+  {
+    name: "PC Gamer",
+    url: "https://www.pcgamer.com/rss/"
+  },
+  {
+    name: "Eurogamer",
+    url: "https://www.eurogamer.net/feed"
+  },
+  {
+    name: "Kotaku",
+    url: "https://kotaku.com/feed"
   }
 ];
 
@@ -23,18 +32,49 @@ function clean(text = "") {
     .replace(/<[^>]*>/g, " ")
     .replace(/&amp;/g, "&")
     .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
+    .replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
+    .replace(/&nbsp;/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+function findGames(text) {
+  const t = text.toLowerCase();
+  const games = [];
+
+  if (/fortnite|lego fortnite|fortnite festival/.test(t))
+    games.push("fortnite");
+
+  if (/madden nfl|madden|ultimate team/.test(t))
+    games.push("madden");
+
+  if (/jurassic world: the game|jurassic world the game/.test(t))
+    games.push("jwtg");
+
+  if (/pokemon go|pokémon go|pokemongo|go fest/.test(t))
+    games.push("pokemongo");
+
+  if (
+    /pokemon|pokémon|pokedex/.test(t) &&
+    !games.includes("pokemongo")
+  )
+    games.push("pokemon");
+
+  if (
+    /nintendo|switch 2|switch|mario|zelda|metroid|kirby|splatoon|pikmin/.test(t)
+  )
+    games.push("nintendo");
+
+  return games;
 }
 
 function parseFeed(xml, source) {
   const entries =
     xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
 
-  return entries.slice(0, 40).map((entry, index) => {
+  return entries.slice(0, 60).map((entry, index) => {
     const get = tag => {
       const match = entry.match(
         new RegExp(
@@ -42,6 +82,7 @@ function parseFeed(xml, source) {
           "i"
         )
       );
+
       return match ? clean(match[1]) : "";
     };
 
@@ -55,9 +96,11 @@ function parseFeed(xml, source) {
     }
 
     const title = get("title");
+
     const summary = (
       get("description") ||
       get("summary") ||
+      get("content") ||
       "Open the original article for details."
     ).slice(0, 350);
 
@@ -67,6 +110,8 @@ function parseFeed(xml, source) {
       get("updated") ||
       new Date().toISOString();
 
+    const games = findGames(title + " " + summary);
+
     return {
       id: url || source.name + index,
       title,
@@ -75,41 +120,13 @@ function parseFeed(xml, source) {
       source: source.name,
       official: false,
       date,
-      games: findGames(title + " " + summary, source.games)
+      games
     };
-  }).filter(item => item.title && item.url && item.games.length);
-}
-
-function findGames(text, allowed) {
-  const t = text.toLowerCase();
-  const games = [];
-
-  if (allowed.includes("fortnite") &&
-      /fortnite|lego fortnite|fortnite festival/.test(t))
-    games.push("fortnite");
-
-  if (allowed.includes("madden") &&
-      /madden|ultimate team|madden nfl|mut/.test(t))
-    games.push("madden");
-
-  if (allowed.includes("jwtg") &&
-      /jurassic world: the game|jurassic world game/.test(t))
-    games.push("jwtg");
-
-  if (allowed.includes("pokemongo") &&
-      /pokemon go|pokémon go|pokemongo|go fest|community day/.test(t))
-    games.push("pokemongo");
-
-  if (allowed.includes("pokemon") &&
-      /pokemon|pokémon|pokedex/.test(t) &&
-      !games.includes("pokemongo"))
-    games.push("pokemon");
-
-  if (allowed.includes("nintendo") &&
-      /nintendo|switch|mario|zelda|metroid|kirby|splatoon|pikmin/.test(t))
-    games.push("nintendo");
-
-  return games;
+  }).filter(item =>
+    item.title &&
+    item.url &&
+    item.games.length
+  );
 }
 
 exports.handler = async () => {
@@ -148,7 +165,9 @@ exports.handler = async () => {
   });
 
   const stories = [...unique.values()]
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .sort((a, b) =>
+      new Date(b.date) - new Date(a.date)
+    )
     .slice(0, 100);
 
   return {
