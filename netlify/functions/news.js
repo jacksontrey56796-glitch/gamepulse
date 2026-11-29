@@ -26,8 +26,8 @@ const SOURCES = [
   }
 ];
 
-function clean(text = "") {
-  return text
+function clean(value = "") {
+  return value
     .replace(/<!\[CDATA\[|\]\]>/g, "")
     .replace(/<[^>]*>/g, " ")
     .replace(/&amp;/g, "&")
@@ -40,92 +40,109 @@ function clean(text = "") {
     .trim();
 }
 
-function findGames(text) {
-  const t = text.toLowerCase();
+function detectGames(title, description) {
+  const text = (title + " " + description).toLowerCase();
   const games = [];
 
-  if (/fortnite|lego fortnite|fortnite festival/.test(t))
+  // Fortnite
+  if (
+    /\bfortnite\b|lego fortnite|fortnite festival/.test(text)
+  ) {
     games.push("fortnite");
+  }
 
-  if (/madden nfl|madden|ultimate team/.test(t))
+  // Madden and MUT
+  if (
+    /\bmadden\b|madden nfl|mut\b|ultimate team/.test(text)
+  ) {
     games.push("madden");
+  }
 
-  if (/jurassic world: the game|jurassic world the game/.test(t))
+  // Jurassic World: The Game
+  if (
+    /jurassic world\s*:\s*the game|jurassic world the game|jurassic world™: the game|jwtg/.test(text)
+  ) {
     games.push("jwtg");
+  }
 
-  if (/pokemon go|pokémon go|pokemongo|go fest/.test(t))
+  // Pokémon GO
+  if (
+    /pok[eé]mon go|pokemongo|go fest/.test(text)
+  ) {
     games.push("pokemongo");
+  }
 
+  // General Pokémon
   if (
-    /pokemon|pokémon|pokedex/.test(t) &&
+    /pok[eé]mon|pokedex/.test(text) &&
     !games.includes("pokemongo")
-  )
+  ) {
     games.push("pokemon");
+  }
 
+  // Nintendo games and hardware
   if (
-    /nintendo|switch 2|switch|mario|zelda|metroid|kirby|splatoon|pikmin/.test(t)
-  )
+    /nintendo switch|switch 2|nintendo direct|mario|zelda|metroid|kirby|splatoon|pikmin|nintendo eshop/.test(text)
+  ) {
     games.push("nintendo");
+  }
 
-  return games;
+  return [...new Set(games)];
+}
+
+function getTag(entry, tag) {
+  const match = entry.match(
+    new RegExp(
+      "<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">",
+      "i"
+    )
+  );
+
+  return match ? clean(match[1]) : "";
 }
 
 function parseFeed(xml, source) {
   const entries =
     xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
 
-  return entries.slice(0, 60).map((entry, index) => {
-    const get = tag => {
-      const match = entry.match(
-        new RegExp(
-          "<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">",
-          "i"
-        )
-      );
+  return entries.map((entry, index) => {
+    const title = getTag(entry, "title");
 
-      return match ? clean(match[1]) : "";
-    };
+    const description =
+      getTag(entry, "description") ||
+      getTag(entry, "summary") ||
+      getTag(entry, "content");
 
-    let url = get("link");
+    let url = getTag(entry, "link");
 
     if (!url) {
-      const match = entry.match(
+      const linkMatch = entry.match(
         /<link[^>]+href=["']([^"']+)["']/i
       );
-      url = match ? match[1] : "";
+      url = linkMatch ? linkMatch[1] : "";
     }
 
-    const title = get("title");
-
-    const summary = (
-      get("description") ||
-      get("summary") ||
-      get("content") ||
-      "Open the original article for details."
-    ).slice(0, 350);
-
     const date =
-      get("pubDate") ||
-      get("published") ||
-      get("updated") ||
+      getTag(entry, "pubDate") ||
+      getTag(entry, "published") ||
+      getTag(entry, "updated") ||
       new Date().toISOString();
 
-    const games = findGames(title + " " + summary);
+    const games = detectGames(title, description);
 
     return {
       id: url || source.name + index,
       title,
-      summary,
+      summary: description.slice(0, 350),
       url,
       source: source.name,
-      official: false,
       date,
       games
     };
-  }).filter(item =>
-    item.title &&
-    item.url &&
-    item.games.length
+  }).filter(story =>
+    story.title &&
+    story.url &&
+    story.games.length > 0
   );
 }
 
@@ -134,8 +151,7 @@ exports.handler = async () => {
     SOURCES.map(async source => {
       const response = await fetch(source.url, {
         headers: {
-          "user-agent": "GamePulse/1.0",
-          "accept": "application/rss+xml, application/xml, text/xml"
+          "user-agent": "GamePulse/1.0"
         }
       });
 
@@ -148,26 +164,24 @@ exports.handler = async () => {
     })
   );
 
-  const allStories = [];
+  const stories = [];
 
   results.forEach(result => {
     if (result.status === "fulfilled") {
-      allStories.push(...result.value);
+      stories.push(...result.value);
     }
   });
 
   const unique = new Map();
 
-  allStories.forEach(story => {
+  stories.forEach(story => {
     if (!unique.has(story.id)) {
       unique.set(story.id, story);
     }
   });
 
-  const stories = [...unique.values()]
-    .sort((a, b) =>
-      new Date(b.date) - new Date(a.date)
-    )
+  const finalStories = [...unique.values()]
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
     .slice(0, 100);
 
   return {
@@ -178,10 +192,10 @@ exports.handler = async () => {
     },
     body: JSON.stringify({
       updatedAt: new Date().toISOString(),
-      stories,
-      sourceStatus: SOURCES.map((source, i) => ({
+      stories: finalStories,
+      sourceStatus: SOURCES.map((source, index) => ({
         name: source.name,
-        ok: results[i].status === "fulfilled"
+        ok: results[index].status === "fulfilled"
       }))
     })
   };
