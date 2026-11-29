@@ -6,7 +6,7 @@ const seen=new Set(JSON.parse(localStorage.getItem("gp-seen")||"[]").map(String)
 const nav=document.querySelector("#gameNav"),feed=document.querySelector("#feed");
 const escapeHtml=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function renderNav(){nav.innerHTML=games.map(g=>`<button class="game ${selected===g.id?"active":""}" data-game="${g.id}"><span class="game-icon">${g.icon}</span>${g.name}</button>`).join("");}
-function filteredStories(){return stories.filter(s=>(selected==="all"||s.games?.includes(selected))&&(filter==="all"||(filter==="unread"&&!seen.has(String(s.id)))||(filter==="important"&&s.mustKnow)||(filter==="leaks"&&(s.isHypex||s.source==="HYPEX"))));}
+function filteredStories(){return stories.filter(s=>(selected==="all"||s.games?.includes(selected))&&(filter==="all"||(filter==="unread"&&!seen.has(String(s.id)))||(filter==="important"&&s.mustKnow)||(filter==="leaks"&&s.isHypex&&s.isLeak)));}
 function niceDate(value){const d=new Date(value);return Number.isNaN(d.getTime())?"Recently":d.toLocaleDateString(undefined,{month:"short",day:"numeric"});}
 function render(){
  renderNav();document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===filter));
@@ -22,7 +22,7 @@ async function loadNews(){
   const response=await fetch("/.netlify/functions/news?refresh="+Date.now(),{cache:"no-store"});
   if(!response.ok)throw new Error("News endpoint returned "+response.status);
   const data=await response.json();
-  stories=(data.stories||[]).map(s=>({...s,games:s.source==="HYPEX"?[...new Set([...(s.games||[]),"fortnite"])]:s.games,mustKnow:/update|event|deadline|season|patch|available|launch|release|maintenance|community day|raid|title update/i.test(s.title+" "+s.summary),isHypex:Boolean(s.isHypex)||s.source==="HYPEX",isLeak:Boolean(s.isLeak)}));
+  stories=(data.stories||[]).map(s=>({...s,mustKnow:/update|event|deadline|season|patch|available|launch|release|maintenance|community day|raid|title update/i.test(s.title+" "+s.summary),isHypex:Boolean(s.isHypex),isLeak:Boolean(s.isLeak)}));
   const ok=(data.sourceStatus||[]).filter(s=>s.ok).length,total=(data.sourceStatus||[]).length;
   document.querySelector("#lastUpdated").textContent=`Live · ${ok}/${total} sources · updated ${new Date(data.updatedAt).toLocaleTimeString([], {hour:"numeric",minute:"2-digit"})}`;
   document.querySelector("#recapTitle").textContent=stories.length?`${stories.length} updates found`:"No new stories yet";
