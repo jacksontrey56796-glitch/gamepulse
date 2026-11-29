@@ -1,6 +1,7 @@
 
 const SOURCES = [
   { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
+  { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml" },
   { name: "Madden NFL 27", url: "https://store.steampowered.com/feeds/news/app/3940610/?cc=us&l=english" },
   { name: "Jurassic World: The Game", url: "https://www.jwthegame.com/category/news/feed/" },
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
@@ -141,6 +142,12 @@ function parseFeed(xml, source) {
       new Date().toISOString();
 
     const games = detectGames(title, description, source.name);
+    const hypexText = (title + " " + description).toLowerCase();
+    const isHypex = source.name === "HYPEX";
+    const fortniteContext = /fortnite|v-bucks|vbucks|item shop|battle pass|chapter \d|season \d|island|loot pool|weapon|skin|outfit|collab|crossover|emote|lego fortnite|rocket racing|festival|zero build|creative map|map change|poi|boss|npc|mythic|medallion|shop token|treasure hours/i.test(hypexText);
+    const isLeak = isHypex && /leak|leaked|rumou?r|unconfirmed|upcoming|will be added|expected to|could be|possibly|early look|encrypted|files show/i.test(hypexText);
+
+    if (isHypex && fortniteContext && !games.includes("fortnite")) games.push("fortnite");
 
     return {
       id: url || source.name + index,
@@ -149,7 +156,9 @@ function parseFeed(xml, source) {
       url,
       source: source.name,
       date,
-      games
+      games,
+      isHypex: isHypex && fortniteContext,
+      isLeak
     };
   }).filter(story =>
     story.title &&
