@@ -2,6 +2,7 @@
 const SOURCES = [
   { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
   { name: "Madden NFL 27", url: "https://store.steampowered.com/feeds/news/app/3940610/?cc=us&l=english" },
+  { name: "Jurassic World: The Game", url: "https://www.jwthegame.com/category/news/feed/" },
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
   { name: "IGN Games", url: "https://feeds.feedburner.com/ign/games-all" },
   { name: "GameSpot", url: "https://www.gamespot.com/feeds/game-news/" },
@@ -41,8 +42,11 @@ function detectGames(title, description, sourceName = "") {
   ) games.push("madden");
 
   // JURASSIC WORLD: THE GAME
-  // Excludes Jurassic World Evolution and Jurassic World Alive.
-  if (
+  // Its official news feed is dedicated to this game, so tag all its posts.
+  // Other sources must still match the exact game name and exclude spin-offs.
+  if (sourceName === "Jurassic World: The Game") {
+    games.push("jwtg");
+  } else if (
     /jurassic world\s*:\s*the game/i.test(title) ||
     /jurassic world the game/i.test(title) ||
     /jurassic world\s*:\s*the game/i.test(description) ||
