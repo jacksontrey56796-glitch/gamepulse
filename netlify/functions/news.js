@@ -45,25 +45,20 @@ function detectGames(title, description) {
   const d = description.toLowerCase();
   const games = [];
 
-  // FORTNITE
-  // Requires an actual Fortnite mention.
-  if (
-    /\bfortnite\b/.test(t) ||
-    /\bfortnite\b/.test(d)
-  ) {
+    // FORTNITE
+  // Only classify from the headline so unrelated stories
+  // cannot enter this tab through their descriptions.
+  if (/\bfortnite\b/.test(t)) {
     games.push("fortnite");
   }
 
-  // MADDEN / MUT
-  // Do NOT use "Ultimate Team" alone.
-  // EA Sports FC Ultimate Team is not Madden.
+    // MADDEN / MUT
+  // Match the headline only. Never classify EA Sports FC
+  // from an "Ultimate Team" mention in the description.
   if (
     /\bmadden\b/.test(t) ||
-    /\bmadden\b/.test(d) ||
     /\bmadden ultimate team\b/.test(t) ||
-    /\bmadden ultimate team\b/.test(d) ||
-    /\bmut\b/.test(t) ||
-    /\bmut\b/.test(d)
+    /\bmut\b/.test(t)
   ) {
     games.push("madden");
   }
@@ -113,7 +108,7 @@ function detectGames(title, description) {
     /\bmario\b/i.test(t) ||
     /\bzelda\b/i.test(t) ||
     /\bmetroid\b/i.test(t) ||
-    /\bkирby\b/i.test(t) ||
+    /\bkirby\b/i.test(t) ||
     /\bsplatoon\b/i.test(t) ||
     /\bpikmin\b/i.test(t)
   ) {
