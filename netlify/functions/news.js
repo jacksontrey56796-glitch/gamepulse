@@ -41,48 +41,81 @@ function clean(value = "") {
 }
 
 function detectGames(title, description) {
-  const text = (title + " " + description).toLowerCase();
+  const t = title.toLowerCase();
+  const d = description.toLowerCase();
   const games = [];
 
-  // Fortnite
+  // FORTNITE
+  // Requires an actual Fortnite mention.
   if (
-    /\bfortnite\b|lego fortnite|fortnite festival/.test(text)
+    /\bfortnite\b/.test(t) ||
+    /\bfortnite\b/.test(d)
   ) {
     games.push("fortnite");
   }
 
-  // Madden and MUT
+  // MADDEN / MUT
+  // Do NOT use "Ultimate Team" alone.
+  // EA Sports FC Ultimate Team is not Madden.
   if (
-    /\bmadden\b|madden nfl|mut\b|ultimate team/.test(text)
+    /\bmadden\b/.test(t) ||
+    /\bmadden\b/.test(d) ||
+    /\bmadden ultimate team\b/.test(t) ||
+    /\bmadden ultimate team\b/.test(d) ||
+    /\bmut\b/.test(t) ||
+    /\bmut\b/.test(d)
   ) {
     games.push("madden");
   }
 
-  // Jurassic World: The Game
+  // JURASSIC WORLD: THE GAME
+  // Excludes Jurassic World Evolution and Jurassic World Alive.
   if (
-    /jurassic world\s*:\s*the game|jurassic world the game|jurassic world™: the game|jwtg/.test(text)
+    /jurassic world\s*:\s*the game/i.test(title) ||
+    /jurassic world the game/i.test(title) ||
+    /jurassic world\s*:\s*the game/i.test(description) ||
+    /jurassic world the game/i.test(description) ||
+    /\bjwtg\b/i.test(title)
   ) {
     games.push("jwtg");
   }
 
-  // Pokémon GO
+  // POKEMON GO
   if (
-    /pok[eé]mon go|pokemongo|go fest/.test(text)
+    /pok[eé]mon go/i.test(t) ||
+    /pok[eé]mon go/i.test(d) ||
+    /\bpokemongo\b/i.test(t) ||
+    /\bpokemongo\b/i.test(d) ||
+    /\bgo fest\b/i.test(t)
   ) {
     games.push("pokemongo");
   }
 
-  // General Pokémon
+  // GENERAL POKEMON
+  // Pokémon GO is kept in its own category.
   if (
-    /pok[eé]mon|pokedex/.test(text) &&
-    !games.includes("pokemongo")
+    /pok[eé]mon/i.test(t) ||
+    /pok[eé]mon/i.test(d) ||
+    /\bpokedex\b/i.test(t)
   ) {
-    games.push("pokemon");
+    if (!games.includes("pokemongo")) {
+      games.push("pokemon");
+    }
   }
 
-  // Nintendo games and hardware
+  // NINTENDO
+  // Classify from the headline to avoid tagging an
+  // unrelated game just because Nintendo is mentioned.
   if (
-    /nintendo switch|switch 2|nintendo direct|mario|zelda|metroid|kirby|splatoon|pikmin|nintendo eshop/.test(text)
+    /\bnintendo\b/i.test(t) ||
+    /\bswitch 2\b/i.test(t) ||
+    /\bnintendo switch\b/i.test(t) ||
+    /\bmario\b/i.test(t) ||
+    /\bzelda\b/i.test(t) ||
+    /\bmetroid\b/i.test(t) ||
+    /\bkирby\b/i.test(t) ||
+    /\bsplatoon\b/i.test(t) ||
+    /\bpikmin\b/i.test(t)
   ) {
     games.push("nintendo");
   }
@@ -91,9 +124,11 @@ function detectGames(title, description) {
 }
 
 function getTag(entry, tag) {
+  const escaped = tag.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
   const match = entry.match(
     new RegExp(
-      "<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">",
+      "<" + escaped + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + escaped + ">",
       "i"
     )
   );
@@ -111,6 +146,7 @@ function parseFeed(xml, source) {
     const description =
       getTag(entry, "description") ||
       getTag(entry, "summary") ||
+      getTag(entry, "content:encoded") ||
       getTag(entry, "content");
 
     let url = getTag(entry, "link");
