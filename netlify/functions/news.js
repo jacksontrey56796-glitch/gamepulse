@@ -1,29 +1,13 @@
 
 const SOURCES = [
-  {
-    name: "Nintendo Life",
-    url: "https://www.nintendolife.com/feeds/latest"
-  },
-  {
-    name: "IGN Games",
-    url: "https://feeds.feedburner.com/ign/games-all"
-  },
-  {
-    name: "GameSpot",
-    url: "https://www.gamespot.com/feeds/game-news/"
-  },
-  {
-    name: "PC Gamer",
-    url: "https://www.pcgamer.com/rss/"
-  },
-  {
-    name: "Eurogamer",
-    url: "https://www.eurogamer.net/feed"
-  },
-  {
-    name: "Kotaku",
-    url: "https://kotaku.com/feed"
-  }
+  { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
+  { name: "Madden NFL 27", url: "https://store.steampowered.com/feeds/news/app/3940610/?cc=us&l=english" },
+  { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
+  { name: "IGN Games", url: "https://feeds.feedburner.com/ign/games-all" },
+  { name: "GameSpot", url: "https://www.gamespot.com/feeds/game-news/" },
+  { name: "PC Gamer", url: "https://www.pcgamer.com/rss/" },
+  { name: "Eurogamer", url: "https://www.eurogamer.net/feed" },
+  { name: "Kotaku", url: "https://kotaku.com/feed" }
 ];
 
 function clean(value = "") {
@@ -40,28 +24,21 @@ function clean(value = "") {
     .trim();
 }
 
-function detectGames(title, description) {
+function detectGames(title, description, sourceName = "") {
   const t = title.toLowerCase();
   const d = description.toLowerCase();
   const games = [];
 
-    // FORTNITE
-  // Only classify from the headline so unrelated stories
-  // cannot enter this tab through their descriptions.
-  if (/\bfortnite\b/.test(t)) {
-    games.push("fortnite");
-  }
+  // Dedicated feeds are tagged by source, even when headlines omit the game name.
+  if (sourceName === "Fortnite News" || /\\bfortnite\\b/.test(t)) games.push("fortnite");
 
-    // MADDEN / MUT
-  // Match the headline only. Never classify EA Sports FC
-  // from an "Ultimate Team" mention in the description.
+  // Only the dedicated Madden feed or clear Madden headlines qualify.
   if (
-    /\bmadden\b/.test(t) ||
-    /\bmadden ultimate team\b/.test(t) ||
-    /\bmut\b/.test(t)
-  ) {
-    games.push("madden");
-  }
+    sourceName === "Madden NFL 27" ||
+    /\\bmadden\\b/.test(t) ||
+    /\\bmadden ultimate team\\b/.test(t) ||
+    /\\bmut\\b/.test(t)
+  ) games.push("madden");
 
   // JURASSIC WORLD: THE GAME
   // Excludes Jurassic World Evolution and Jurassic World Alive.
@@ -159,7 +136,7 @@ function parseFeed(xml, source) {
       getTag(entry, "updated") ||
       new Date().toISOString();
 
-    const games = detectGames(title, description);
+    const games = detectGames(title, description, source.name);
 
     return {
       id: url || source.name + index,
