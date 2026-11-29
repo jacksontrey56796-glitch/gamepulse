@@ -31,14 +31,14 @@ function detectGames(title, description, sourceName = "") {
   const games = [];
 
   // Dedicated feeds are tagged by source, even when headlines omit the game name.
-  if (sourceName === "Fortnite News" || /\\bfortnite\\b/.test(t)) games.push("fortnite");
+  if (sourceName === "Fortnite News" || /\bfortnite\\b/.test(t)) games.push("fortnite");
 
   // Only the dedicated Madden feed or clear Madden headlines qualify.
   if (
     sourceName === "Madden NFL 27" ||
-    /\\bmadden\\b/.test(t) ||
-    /\\bmadden ultimate team\\b/.test(t) ||
-    /\\bmut\\b/.test(t)
+    /\bmadden\\b/.test(t) ||
+    /\bmadden ultimate team\\b/.test(t) ||
+    /\bmut\\b/.test(t)
   ) games.push("madden");
 
   // JURASSIC WORLD: THE GAME
