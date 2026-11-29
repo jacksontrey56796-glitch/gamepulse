@@ -1,0 +1,70 @@
+name: Update GamePulse news
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */3 * * *"
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: gamepulse-news-and-pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out GamePulse
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Collect gaming news
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+          const { handler } = require("./netlify/functions/news.js");
+          (async () => {
+            const result = await handler();
+            if (result.statusCode !== 200) throw new Error("News collector failed");
+            const data = JSON.parse(result.body);
+            const workingSources = (data.sourceStatus || []).filter(source => source.ok).length;
+            if (workingSources === 0) {
+              throw new Error("All news sources failed; keeping the previous news file.");
+            }
+            fs.writeFileSync("news.json", JSON.stringify(data, null, 2) + "\n");
+            console.log(`Saved ${data.stories.length} stories from ${workingSources}/${data.sourceStatus.length} working sources.`);
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
+
+      - name: Save updated news file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GamePulse news"
+            git push
+          else
+            echo "News file is already up to date."
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GamePulse website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Publish GamePulse
+        uses: actions/deploy-pages@v4
