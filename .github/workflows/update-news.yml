@@ -3,7 +3,7 @@ name: Update GamePulse news
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "37 * * * *"
   push:
     branches: [main]
 
