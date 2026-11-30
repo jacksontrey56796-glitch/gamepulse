@@ -7,3 +7,5 @@
 .source-list[hidden]{display:none}
 
 .mark-all-btn{border:1px solid #2c4a3a;background:#17241f;color:#7ff0ad;border-radius:12px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}.mark-all-btn:hover{background:#21372d}.caught.caught-up{border-color:#2c4a3a;background:#17241f}.caught.caught-up strong{font-size:15px;line-height:1.5}
+
+.story.unread{border-color:#3b5548;background:#151f1c}.story.unread .story-icon{background:#20392d}.unread-badge{display:inline-block;margin-right:6px;padding:3px 6px;border-radius:5px;background:#244634;color:#8ff0b5;font-size:9px;font-weight:900;letter-spacing:.4px;text-transform:uppercase}.story.unread .story-bottom button{font-weight:800}
