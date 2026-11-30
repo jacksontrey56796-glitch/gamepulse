@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-11-30T12:45:13.873Z",
+  "updatedAt": "2026-11-30T14:09:57.773Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2127404330689196466",
+      "title": "\"FORTNITE INFINITE: SEASON 1\" OFFICIAL LOGO",
+      "summary": "\"FORTNITE INFINITE: SEASON 1\" OFFICIAL LOGO",
+      "url": "https://x.com/HYPEX/status/2127404330689196466",
+      "source": "HYPEX",
+      "date": "Mon, 30 Nov 2026 14:08:12 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-11-30T14:09:57.774Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2127403470932017259",
+      "title": "NEW FORTNITE PUZZLE LIVE NOW • 23°34'14.6\"S — 46°38'38.9\"W • 51°30'19.2\"N — 0°05'09.2\"W • 40°42'42.5\"N — 74°00'52.0\"W https://portals.fortn…",
+      "summary": "NEW FORTNITE PUZZLE LIVE NOW • 23°34'14.6\"S — 46°38'38.9\"W • 51°30'19.2\"N — 0°05'09.2\"W • 40°42'42.5\"N — 74°00'52.0\"W https://portals.fortnite.com",
+      "url": "https://x.com/HYPEX/status/2127403470932017259",
+      "source": "HYPEX",
+      "date": "Mon, 30 Nov 2026 14:04:47 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-11-30T14:09:57.774Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2127403139729121360",
+      "title": "NEW \"FORTNITE INFINITE\" TEASER \"The Future Has A Beginning\"",
+      "summary": "NEW \"FORTNITE INFINITE\" TEASER \"The Future Has A Beginning\"",
+      "url": "https://x.com/HYPEX/status/2127403139729121360",
+      "source": "HYPEX",
+      "date": "Mon, 30 Nov 2026 14:03:28 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-11-30T14:09:57.774Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2127394739125399956",
+      "title": "NEW FORTNITE TEASER IN LONDON Infinity-shaped Loop Bubble [Spotted by @tomcornishh]",
+      "summary": "NEW FORTNITE TEASER IN LONDON Infinity-shaped Loop Bubble [Spotted by @tomcornishh]",
+      "url": "https://x.com/HYPEX/status/2127394739125399956",
+      "source": "HYPEX",
+      "date": "Mon, 30 Nov 2026 13:30:05 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-11-30T14:09:57.774Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
       "title": "Random: Someone Made An Actual Figure Of &#039;Lank&#039; From Zelda: Ocarina Of Time",
@@ -28,6 +84,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T10:48:28.620Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
+      "title": "Guide: The Game Awards 2026: Time, Date & How To Watch",
+      "summary": "Don't Geoff up the timing. It's that time again, folks. Yes, it feels like only yesterday that we were all sweltering in the Summer drought, but December is here, which means it's time for The Game Awards 2026 . It should be quite an interesting one in terms of awards, with both Zelda: Ocarina of Time and Grand Theft Auto 6 up for Game of the Year.",
+      "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
+      "source": "Nintendo Life",
+      "date": "Mon, 30 Nov 2026 09:00:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T14:09:57.774Z"
     },
     {
       "id": "https://fortnitenews.com/fortnite-teases-drake-as-captain-x/",
@@ -1443,8 +1513,13 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2127404330689196466",
+    "https://x.com/HYPEX/status/2127403470932017259",
+    "https://x.com/HYPEX/status/2127403139729121360",
+    "https://x.com/HYPEX/status/2127394739125399956",
     "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
     "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+    "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
     "https://fortnitenews.com/fortnite-teases-drake-as-captain-x/",
     "https://x.com/HYPEX/status/2127227689962733605",
     "https://x.com/HYPEX/status/2127221329870934441",
@@ -1545,5 +1620,5 @@
     "https://x.com/HYPEX/status/2124913517195415739"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-11-30T12:45:13.874Z"
+  "collectedAt": "2026-11-30T14:09:57.774Z"
 }
