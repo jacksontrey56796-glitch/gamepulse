@@ -32,7 +32,7 @@ function detectGames(title, description, sourceName = "") {
   const games = [];
 
   // Dedicated feeds are tagged by source, even when headlines omit the game name.
-  if (sourceName === "Fortnite News" || /\bfortnite\\b/.test(t)) games.push("fortnite");
+  if (sourceName === "Fortnite News" || sourceName === "Fortnite X (Official)" || /\bfortnite\b/.test(t)) games.push("fortnite");
 
   // Only the dedicated Madden feed or clear Madden headlines qualify.
   if (
@@ -115,7 +115,7 @@ function getTag(entry, tag) {
 
 function parseHtmlNews(html, source) {
   const stories = [];
-  const anchorPattern = /<a\\b[^>]*href=["']([^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi;
+  const anchorPattern = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
   let match;
 
   while ((match = anchorPattern.exec(html)) !== null) {
@@ -131,7 +131,7 @@ function parseHtmlNews(html, source) {
     }
 
     const isMaddenArticle = source.name === "Madden NFL 27 (EA)" &&
-      /\\/games\\/madden-nfl\\/news\\//i.test(url);
+      /\/games\/madden-nfl\/news\//i.test(url);
     const isJwtgArticle = source.name === "Jurassic World: The Game" &&
       /jwthegame\\.com\\/news\\//i.test(url) &&
       !/jwthegame\\.com\\/news\\/?(?:#.*)?$/i.test(url);
@@ -139,7 +139,7 @@ function parseHtmlNews(html, source) {
 
     const context = html.slice(Math.max(0, match.index - 900), Math.min(html.length, match.index + 500));
     const timeMatch = context.match(/<time[^>]*datetime=["']([^"']+)["']/i);
-    const dateText = context.match(/(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\s+\\d{1,2},?\\s+\\d{4}/i);
+    const dateText = context.match(/(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}/i);
     const date = timeMatch?.[1] || (dateText ? new Date(dateText[0]).toISOString() : new Date().toISOString());
     const games = detectGames(title, clean(context), source.name);
 
