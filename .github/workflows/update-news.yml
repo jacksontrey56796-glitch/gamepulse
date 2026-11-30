@@ -70,9 +70,8 @@ jobs:
               .filter(story => Date.now() - Date.parse(story.addedAt || story.date) <= 24 * 60 * 60 * 1000)
               .map(story => String(story.id));
             data.collectedAt = collectedAt;
-            data.newStoryIds = newStoryIds;
             fs.writeFileSync("news.json", JSON.stringify(data, null, 2) + "\n");
-            console.log(`Saved ${data.stories.length} recent stories; ${newStoryIds.length} newly added to GamePulse from ${workingSources}/${data.sourceStatus.length} working sources.`);
+            console.log(`Saved ${data.stories.length} recent stories; ${data.newStoryIds.length} recently added to GamePulse from ${workingSources}/${data.sourceStatus.length} working sources.`);
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
 
