@@ -9,7 +9,7 @@ const SOURCES = [
     "https://nitter.mie.foundation/Fortnite/rss",
     "https://nitter.mizuki.st/Fortnite/rss"
   ] },
-  { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml", "https://twittpr.com/HYPEX/feed.xml", "https://fxtwitter.com/HYPEX/feed.atom.xml"] },
+  { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml", "https://twittpr.com/HYPEX/feed.xml", "https://fxtwitter.com/HYPEX/feed.atom.xml", "https://nitter.cf/HYPEX/rss"] },
   { name: "Madden NFL 27 (EA)", type: "html", url: "https://www.ea.com/games/madden-nfl/madden-nfl-27/news" },
   { name: "Jurassic World: The Game", type: "html", url: "https://www.jwthegame.com/news/" },
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
