@@ -1,7 +1,7 @@
 
 const SOURCES = [
   { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
-  { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml"] },
+  { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml", "https://twittpr.com/HYPEX/feed.xml", "https://fxtwitter.com/HYPEX/feed.atom.xml"] },
   { name: "Madden NFL 27", url: "https://store.steampowered.com/feeds/news/app/3940610/?cc=us&l=english" },
   { name: "Jurassic World: The Game", url: "https://www.jwthegame.com/category/news/feed/" },
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
@@ -229,7 +229,8 @@ exports.handler = async () => {
       stories: finalStories,
       sourceStatus: SOURCES.map((source, index) => ({
         name: source.name,
-        ok: results[index].status === "fulfilled"
+        ok: results[index].status === "fulfilled",
+        ...(results[index].status === "rejected" ? { error: String(results[index].reason?.message || results[index].reason || "Unknown feed error").slice(0, 180) } : {})
       }))
     })
   };
