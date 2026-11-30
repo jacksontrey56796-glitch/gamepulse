@@ -120,7 +120,7 @@ function parseHtmlNews(html, source) {
 
   while ((match = anchorPattern.exec(html)) !== null) {
     const href = match[1];
-    const title = clean(match[2]);
+    let title = clean(match[2]);
     if (!title || title.length < 8) continue;
 
     let url;
@@ -139,8 +139,17 @@ function parseHtmlNews(html, source) {
 
     const context = html.slice(Math.max(0, match.index - 900), Math.min(html.length, match.index + 500));
     const timeMatch = context.match(/<time[^>]*datetime=["']([^"']+)["']/i);
-    const dateText = context.match(/(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}/i);
-    const date = timeMatch?.[1] || (dateText ? new Date(dateText[0]).toISOString() : new Date().toISOString());
+    const datePattern = /(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}/gi;
+    const titleDates = [...title.matchAll(datePattern)].map(item => item[0]);
+    const contextDate = context.match(datePattern);
+    const date = timeMatch?.[1] || (titleDates.length
+      ? new Date(titleDates[titleDates.length - 1]).toISOString()
+      : contextDate ? new Date(contextDate[0]).toISOString() : new Date().toISOString());
+    title = title
+      .replace(/^(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}\s*/i, "")
+      .replace(/\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}$/i, "")
+      .replace(/^(?:News Article|Game Updates|News|Release Notes)\s+/i, "")
+      .trim();
     const games = detectGames(title, clean(context), source.name);
 
     stories.push({
