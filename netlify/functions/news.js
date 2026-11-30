@@ -253,6 +253,9 @@ exports.handler = async () => {
             ? parseHtmlNews(body, source)
             : parseFeed(body, source);
           if (parsed.length) return parsed;
+          // Kotaku can publish stories outside GamePulse's tracked game categories.
+          // A successful response with no matching stories is not a feed outage.
+          if (source.name === "Kotaku") return [];
           throw new Error("Feed returned no matching posts");
         } catch (error) {
           lastError = error;
