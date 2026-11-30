@@ -142,13 +142,13 @@ function parseHtmlNews(html, source) {
     const datePattern = /(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}/gi;
     const titleDates = [...title.matchAll(datePattern)].map(item => item[0]);
     const contextDate = context.match(datePattern);
-    const date = timeMatch?.[1] || (titleDates.length
+    const date = titleDates.length
       ? new Date(titleDates[titleDates.length - 1]).toISOString()
-      : contextDate ? new Date(contextDate[0]).toISOString() : new Date().toISOString());
+      : timeMatch?.[1] || (contextDate ? new Date(contextDate[0]).toISOString() : new Date().toISOString());
     title = title
-      .replace(/^(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}\s*/i, "")
-      .replace(/\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+\d{4}$/i, "")
+      .replace(datePattern, " ")
       .replace(/^(?:News Article|Game Updates|News|Release Notes)\s+/i, "")
+      .replace(/\s+/g, " ")
       .trim();
     const games = detectGames(title, clean(context), source.name);
 
