@@ -1,7 +1,14 @@
 
 const SOURCES = [
   { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
-  { name: "Fortnite X (Official)", url: "https://rsshub.app/twitter/user/Fortnite", fallbackUrls: ["https://rsshub.rssforever.com/twitter/user/Fortnite"] },
+  { name: "Fortnite X (Official)", url: "https://fxtwitter.com/Fortnite/feed.xml", fallbackUrls: [
+    "https://fixupx.com/Fortnite/feed.xml",
+    "https://twittpr.com/Fortnite/feed.xml",
+    "https://rsshub.app/twitter/user/Fortnite",
+    "https://rsshub.rssforever.com/twitter/user/Fortnite",
+    "https://nitter.mie.foundation/Fortnite/rss",
+    "https://nitter.mizuki.st/Fortnite/rss"
+  ] },
   { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml", "https://twittpr.com/HYPEX/feed.xml", "https://fxtwitter.com/HYPEX/feed.atom.xml"] },
   { name: "Madden NFL 27 (EA)", type: "html", url: "https://www.ea.com/games/madden-nfl/madden-nfl-27/news" },
   { name: "Jurassic World: The Game", type: "html", url: "https://www.jwthegame.com/news/" },
