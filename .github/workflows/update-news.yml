@@ -38,12 +38,37 @@ jobs:
             const result = await handler();
             if (result.statusCode !== 200) throw new Error("News collector failed");
             const data = JSON.parse(result.body);
+            const previous = fs.existsSync("news.json")
+              ? JSON.parse(fs.readFileSync("news.json", "utf8"))
+              : { stories: [] };
             const workingSources = (data.sourceStatus || []).filter(source => source.ok).length;
             if (workingSources === 0) {
               throw new Error("All news sources failed; keeping the previous news file.");
             }
+
+            // Keep a short rolling archive so temporary feed outages don't erase stories.
+            // Count items as newly added only when their IDs weren't in the prior published feed.
+            const priorIds = new Set((previous.stories || []).map(story => String(story.id)));
+            const collectedAt = new Date().toISOString();
+            const newStoryIds = (data.stories || [])
+              .filter(story => !priorIds.has(String(story.id)))
+              .map(story => String(story.id));
+
+            const combined = new Map();
+            [...(data.stories || []), ...(previous.stories || [])].forEach(story => {
+              const time = Date.parse(story.date);
+              if (!Number.isFinite(time) || time > Date.now() + 24 * 60 * 60 * 1000) return;
+              if (Date.now() - time > 7 * 24 * 60 * 60 * 1000) return;
+              if (!combined.has(String(story.id))) combined.set(String(story.id), story);
+            });
+
+            data.stories = [...combined.values()]
+              .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
+              .slice(0, 150);
+            data.collectedAt = collectedAt;
+            data.newStoryIds = newStoryIds;
             fs.writeFileSync("news.json", JSON.stringify(data, null, 2) + "\n");
-            console.log(`Saved ${data.stories.length} stories from ${workingSources}/${data.sourceStatus.length} working sources.`);
+            console.log(`Saved ${data.stories.length} recent stories; ${newStoryIds.length} newly added to GamePulse from ${workingSources}/${data.sourceStatus.length} working sources.`);
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
 
