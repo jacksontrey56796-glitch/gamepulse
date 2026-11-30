@@ -37,9 +37,9 @@ function detectGames(title, description, sourceName = "") {
   // Only the dedicated Madden feed or clear Madden headlines qualify.
   if (
     sourceName === "Madden NFL 27 (EA)" ||
-    /\bmadden\\b/.test(t) ||
-    /\bmadden ultimate team\\b/.test(t) ||
-    /\bmut\\b/.test(t)
+    /\bmadden\b/.test(t) ||
+    /\bmadden ultimate team\b/.test(t) ||
+    /\bmut\b/.test(t)
   ) games.push("madden");
 
   // JURASSIC WORLD: THE GAME
@@ -133,8 +133,8 @@ function parseHtmlNews(html, source) {
     const isMaddenArticle = source.name === "Madden NFL 27 (EA)" &&
       /\/games\/madden-nfl\/news\//i.test(url);
     const isJwtgArticle = source.name === "Jurassic World: The Game" &&
-      /jwthegame\\.com\\/news\\//i.test(url) &&
-      !/jwthegame\\.com\\/news\\/?(?:#.*)?$/i.test(url);
+      /jwthegame\.com\/news\//i.test(url) &&
+      !/jwthegame\.com\/news\/?(?:#.*)?$/i.test(url);
     if (!isMaddenArticle && !isJwtgArticle) continue;
 
     const context = html.slice(Math.max(0, match.index - 900), Math.min(html.length, match.index + 500));
