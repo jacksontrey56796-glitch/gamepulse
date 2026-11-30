@@ -55,10 +55,13 @@ jobs:
             const previousById = new Map(previousStories.map(story => [String(story.id), story]));
             const currentStories = (data.stories || []).map(story => {
               const oldStory = previousById.get(String(story.id));
+              const dedicatedGameSource = story.source === "Madden NFL 27 (EA)" || story.source === "Jurassic World: The Game";
+              const storyTime = Date.parse(story.date);
+              const isOlderOfficialPost = dedicatedGameSource && Number.isFinite(storyTime) && Date.now() - storyTime > 24 * 60 * 60 * 1000;
               return {
                 ...story,
-                // The first run establishes a baseline; it must not label the existing archive as new.
-                addedAt: oldStory?.addedAt || (hasBaseline ? collectedAt : story.date)
+                // Older official page entries should be available in the game tab, but not appear as newly published today.
+                addedAt: isOlderOfficialPost ? story.date : oldStory?.addedAt || (hasBaseline ? collectedAt : story.date)
               };
             });
 
@@ -66,7 +69,9 @@ jobs:
             [...currentStories, ...previousStories].forEach(story => {
               const time = Date.parse(story.date);
               if (!Number.isFinite(time) || time > Date.now() + 24 * 60 * 60 * 1000) return;
-              if (Date.now() - time > 7 * 24 * 60 * 60 * 1000) return;
+              const dedicatedGameSource = story.source === "Madden NFL 27 (EA)" || story.source === "Jurassic World: The Game";
+              const archiveDays = dedicatedGameSource ? 14 : 7;
+              if (Date.now() - time > archiveDays * 24 * 60 * 60 * 1000) return;
               if (!combined.has(String(story.id))) combined.set(String(story.id), story);
             });
 
