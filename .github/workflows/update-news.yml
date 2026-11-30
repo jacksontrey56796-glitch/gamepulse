@@ -3,7 +3,8 @@ name: Update GamePulse news
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
+    # Avoid the busiest top-of-hour minutes; GitHub can delay or drop scheduled runs during load.
+    - cron: "7,22,37,52 * * * *"
   push:
     branches: [main]
 
@@ -92,7 +93,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Update GamePulse news"
             git pull --rebase origin main
-          git push
+            git push
           else
             echo "News file is already up to date."
           fi
