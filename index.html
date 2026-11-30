@@ -8,15 +8,15 @@
 </head>
 <body>
 <div class="app">
-<header><a class="brand" href="#"><span class="pulse">●</span> GAMEPULSE</a><div class="header-right"><span id="lastUpdated">Connecting to live gaming news…</span><button id="installBtn" hidden>Install</button></div></header>
+<header><a class="brand" href="#"><span class="pulse">●</span> GAMEPULSE</a><div class="header-right"><span id="lastUpdated">Connecting to live gaming news…</span><button class="refresh-btn" id="refreshBtn" type="button">↻ Check news</button><button id="installBtn" hidden>Install</button></div></header>
 <div class="layout">
 <aside class="sidebar"><div class="side-label">YOUR GAMES</div><nav id="gameNav"></nav><button class="add-game" id="addGame">＋ Add a game</button><div class="side-note">Live news from official game sites and gaming news feeds.</div></aside>
 <main>
 <section class="welcome"><div><p class="eyebrow">YOUR GAMING BRIEFING</p><h1>Stay in the game.</h1><p class="sub">The important updates. Without the endless scrolling.</p></div><div class="caught" id="caught"><strong id="caughtCount">0</strong><span id="caughtLabel">unread stories</span></div></section>
-<div class="quick"><button class="filter active" data-filter="all">All news</button><button class="filter" data-filter="unread">Unread</button><button class="filter" data-filter="important">Must know</button><button class="filter" data-filter="leaks">HYPEX posts</button><button class="refresh-btn" id="refreshBtn" type="button">↻ Check news</button></div>
+<div class="quick"><button class="filter active" data-filter="all">All news</button><button class="filter" data-filter="unread">Unread</button><button class="filter" data-filter="important">Must know</button><button class="filter" data-filter="leaks">HYPEX posts</button></div>
 <section class="feature"><div class="feature-icon">⚡</div><div><span class="tag">YOUR DAILY RECAP</span><h2 id="recapTitle">Your games, caught up.</h2><p id="recapText">Live headlines, source links, and your unread tracker in one place.</p></div></section>
 <section class="source-health" aria-live="polite"><div class="source-health-head"><div><span class="tag">NEWS COLLECTION</span><h2>Source health</h2><p id="sourceSummary">Checking source status…</p></div><button id="sourceToggle" type="button" aria-expanded="false">Show sources</button></div><div id="sourceList" class="source-list" hidden></div></section>
-<div class="section-head"><h2 id="feedTitle">Latest updates</h2><span class="muted" id="storyCount">Connecting…</span><button class="mark-all-btn" id="markAllSeen" type="button" hidden>✓ Mark all seen</button><button class="refresh-btn" id="refreshBtn" type="button">↻ Check news</button></div>
+<div class="section-head"><h2 id="feedTitle">Latest updates</h2><span class="muted" id="storyCount">Connecting…</span><button class="mark-all-btn" id="markAllSeen" type="button" hidden>✓ Mark all seen</button></div>
 <div id="feed" class="feed"></div>
 <footer>GamePulse · Live headlines link to their original sources.</footer>
 </main></div></div>
