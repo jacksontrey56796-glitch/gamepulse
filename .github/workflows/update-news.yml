@@ -48,14 +48,15 @@ jobs:
 
             // Keep a short rolling archive so temporary feed outages don't erase stories.
             // Count items as newly added only when their IDs weren't in the prior published feed.
-            const priorIds = new Set((previous.stories || []).map(story => String(story.id)));
             const collectedAt = new Date().toISOString();
-            const newStoryIds = (data.stories || [])
-              .filter(story => !priorIds.has(String(story.id)))
-              .map(story => String(story.id));
+            const previousById = new Map((previous.stories || []).map(story => [String(story.id), story]));
+            const currentStories = (data.stories || []).map(story => ({
+              ...story,
+              addedAt: previousById.get(String(story.id))?.addedAt || collectedAt
+            }));
 
             const combined = new Map();
-            [...(data.stories || []), ...(previous.stories || [])].forEach(story => {
+            [...currentStories, ...(previous.stories || [])].forEach(story => {
               const time = Date.parse(story.date);
               if (!Number.isFinite(time) || time > Date.now() + 24 * 60 * 60 * 1000) return;
               if (Date.now() - time > 7 * 24 * 60 * 60 * 1000) return;
@@ -65,6 +66,9 @@ jobs:
             data.stories = [...combined.values()]
               .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
               .slice(0, 150);
+            data.newStoryIds = data.stories
+              .filter(story => Date.now() - Date.parse(story.addedAt || story.date) <= 24 * 60 * 60 * 1000)
+              .map(story => String(story.id));
             data.collectedAt = collectedAt;
             data.newStoryIds = newStoryIds;
             fs.writeFileSync("news.json", JSON.stringify(data, null, 2) + "\n");
