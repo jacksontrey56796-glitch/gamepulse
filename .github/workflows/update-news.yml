@@ -50,7 +50,8 @@ jobs:
             // Count items as newly added only when their IDs weren't in the prior published feed.
             const collectedAt = new Date().toISOString();
             const hasBaseline = previous.baselineInitialized === true;
-            const previousById = new Map((previous.stories || []).map(story => [String(story.id), story]));
+            const previousStories = (previous.stories || []).filter(story => story.source !== "PC Gamer");
+            const previousById = new Map(previousStories.map(story => [String(story.id), story]));
             const currentStories = (data.stories || []).map(story => {
               const oldStory = previousById.get(String(story.id));
               return {
@@ -61,7 +62,7 @@ jobs:
             });
 
             const combined = new Map();
-            [...currentStories, ...(previous.stories || [])].forEach(story => {
+            [...currentStories, ...previousStories].forEach(story => {
               const time = Date.parse(story.date);
               if (!Number.isFinite(time) || time > Date.now() + 24 * 60 * 60 * 1000) return;
               if (Date.now() - time > 7 * 24 * 60 * 60 * 1000) return;
