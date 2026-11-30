@@ -1,7 +1,7 @@
 
 const SOURCES = [
   { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
-  { name: "Fortnite X (Official)", url: "https://fxtwitter.com/FortniteGame/feed.xml", fallbackUrls: ["https://fixupx.com/FortniteGame/feed.xml", "https://twittpr.com/FortniteGame/feed.xml", "https://fxtwitter.com/FortniteGame/feed.atom.xml"] },
+  { name: "Fortnite X (Official)", url: "https://rsshub.app/twitter/user/Fortnite", fallbackUrls: ["https://rsshub.rssforever.com/twitter/user/Fortnite"] },
   { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml", "https://twittpr.com/HYPEX/feed.xml", "https://fxtwitter.com/HYPEX/feed.atom.xml"] },
   { name: "Madden NFL 27 (EA)", type: "html", url: "https://www.ea.com/games/madden-nfl/madden-nfl-27/news" },
   { name: "Jurassic World: The Game", type: "html", url: "https://www.jwthegame.com/news/" },
@@ -131,7 +131,7 @@ function parseHtmlNews(html, source) {
     }
 
     const isMaddenArticle = source.name === "Madden NFL 27 (EA)" &&
-      /\/games\/madden-nfl\/news\//i.test(url);
+      /\/games\/madden-nfl\/(?:madden-nfl-27\/)?news\//i.test(url);
     const isJwtgArticle = source.name === "Jurassic World: The Game" &&
       /jwthegame\.com\/news\//i.test(url) &&
       !/jwthegame\.com\/news\/?(?:#.*)?$/i.test(url);
