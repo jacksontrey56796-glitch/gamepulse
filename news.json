@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:56:38.309Z",
+  "updatedAt": "2026-11-30T15:57:50.351Z",
   "stories": [
     {
       "id": "https://www.jwthegame.com/news/known-issue-card-pack-accumulation-guild-event-progress/",
@@ -7,13 +7,27 @@
       "summary": ":\"category\",\"field\":\"slug\",\"terms\":[\"news\",\"release-notes\"]},\"relation\":\"AND\"},\"action\":\"post_infinite_load\",\"max_num_pages\":4,\"found_posts\":36,\"taxonomies\":\"category:news, category:release-notes\",\"style\":\"grid-modern\",\"pagination\":\"pagination\",\"count\":9,\"metro_layout\":\"%5B%7B%22size%22%3A%222%3A2%22%7D%2C%7B%22size%22%3A%221%3A1%22%7D%2C%7B%22size",
       "url": "https://www.jwthegame.com/news/known-issue-card-pack-accumulation-guild-event-progress/",
       "source": "Jurassic World: The Game",
-      "date": "2026-11-30T15:56:36.489Z",
+      "date": "2026-11-30T15:57:47.380Z",
       "games": [
         "jwtg"
       ],
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T15:56:38.310Z"
+    },
+    {
+      "id": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-october-21",
+      "title": "Game Updates October 20, 2026 Madden NFL 27 Title Update October 21, 2026",
+      "summary": "span class=\"Typography_typography__BbhVA generated_button3__dxsoT Typography_margins__Rl7Bs\"> <div class=\"Card_card__I6XOq Card_featured__A0EYt Card_cardHoverEffectAnimated__NR_KV\" style=\"--orientation-sm:column;--orientation-md:column;--orientation-lg:row;--orientation-xl:row;--body-vertical-align-sm:start;--body-vertical-align-md:start;--body-ver",
+      "url": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-october-21",
+      "source": "Madden NFL 27 (EA)",
+      "date": "2026-11-30T15:57:47.113Z",
+      "games": [
+        "madden"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T15:57:50.352Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2127420679922614721",
@@ -1664,7 +1678,7 @@
     {
       "name": "Fortnite X (Official)",
       "ok": false,
-      "error": "Fortnite X (Official) feed failed: HTTP 404"
+      "error": "Fortnite X (Official) feed failed: HTTP 503"
     },
     {
       "name": "HYPEX",
@@ -1672,8 +1686,7 @@
     },
     {
       "name": "Madden NFL 27 (EA)",
-      "ok": false,
-      "error": "Madden NFL 27 (EA) feed failed: Feed returned no matching posts"
+      "ok": true
     },
     {
       "name": "Jurassic World: The Game",
@@ -1702,6 +1715,7 @@
   ],
   "newStoryIds": [
     "https://www.jwthegame.com/news/known-issue-card-pack-accumulation-guild-event-progress/",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-october-21",
     "https://x.com/HYPEX/status/2127420679922614721",
     "https://x.com/HYPEX/status/2127420203508048279",
     "https://x.com/HYPEX/status/2127418816472993821",
@@ -1821,5 +1835,5 @@
     "https://x.com/HYPEX/status/2124913517195415739"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-11-30T15:56:38.310Z"
+  "collectedAt": "2026-11-30T15:57:50.352Z"
 }
