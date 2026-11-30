@@ -5,3 +5,5 @@
 
 /* Respect the hidden attribute when the sources panel is collapsed. */
 .source-list[hidden]{display:none}
+
+.mark-all-btn{border:1px solid #2c4a3a;background:#17241f;color:#7ff0ad;border-radius:12px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}.mark-all-btn:hover{background:#21372d}.caught.caught-up{border-color:#2c4a3a;background:#17241f}.caught.caught-up strong{font-size:15px;line-height:1.5}
