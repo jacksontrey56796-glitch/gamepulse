@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-30T15:27:39.813Z",
+  "updatedAt": "2026-11-30T15:56:38.309Z",
   "stories": [
+    {
+      "id": "https://www.jwthegame.com/news/known-issue-card-pack-accumulation-guild-event-progress/",
+      "title": "November 20, 2026 News Known Issue: Card Pack Accumulation &#038; Guild Event Progress",
+      "summary": ":\"category\",\"field\":\"slug\",\"terms\":[\"news\",\"release-notes\"]},\"relation\":\"AND\"},\"action\":\"post_infinite_load\",\"max_num_pages\":4,\"found_posts\":36,\"taxonomies\":\"category:news, category:release-notes\",\"style\":\"grid-modern\",\"pagination\":\"pagination\",\"count\":9,\"metro_layout\":\"%5B%7B%22size%22%3A%222%3A2%22%7D%2C%7B%22size%22%3A%221%3A1%22%7D%2C%7B%22size",
+      "url": "https://www.jwthegame.com/news/known-issue-card-pack-accumulation-guild-event-progress/",
+      "source": "Jurassic World: The Game",
+      "date": "2026-11-30T15:56:36.489Z",
+      "games": [
+        "jwtg"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T15:56:38.310Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2127420679922614721",
       "title": "ANOTHER 'FORTNITE INFINITE: SEASON 1' TEASER \"Become an Infinite ♾ 12.5.26\"",
@@ -126,6 +140,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-11-30T15:27:39.814Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/metroid-prime-4-beyond-drops-to-30-on-switch-2-for-cyber-monday",
+      "title": "Metroid Prime 4: Beyond Drops to $30 on Switch 2 for Cyber Monday",
+      "summary": "Metroid Prime 4: Beyond is down to $29.50 on Switch 2 in the Cyber Monday sales. But, we expect this deal to sell out fast.",
+      "url": "https://www.ign.com/articles/metroid-prime-4-beyond-drops-to-30-on-switch-2-for-cyber-monday",
+      "source": "IGN Games",
+      "date": "Mon, 30 Nov 2026 14:22:13 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T15:56:38.310Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/11/pokemons-mysterious-social-media-countdown-wraps-up-with-a-very-sweet-music-video",
@@ -1634,12 +1662,18 @@
       "ok": true
     },
     {
+      "name": "Fortnite X (Official)",
+      "ok": false,
+      "error": "Fortnite X (Official) feed failed: HTTP 404"
+    },
+    {
       "name": "HYPEX",
       "ok": true
     },
     {
-      "name": "Madden NFL 27",
-      "ok": true
+      "name": "Madden NFL 27 (EA)",
+      "ok": false,
+      "error": "Madden NFL 27 (EA) feed failed: Feed returned no matching posts"
     },
     {
       "name": "Jurassic World: The Game",
@@ -1667,6 +1701,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.jwthegame.com/news/known-issue-card-pack-accumulation-guild-event-progress/",
     "https://x.com/HYPEX/status/2127420679922614721",
     "https://x.com/HYPEX/status/2127420203508048279",
     "https://x.com/HYPEX/status/2127418816472993821",
@@ -1676,6 +1711,7 @@
     "https://x.com/HYPEX/status/2127416925386891522",
     "https://x.com/HYPEX/status/2127410448719069390",
     "https://x.com/HYPEX/status/2127409922417799402",
+    "https://www.ign.com/articles/metroid-prime-4-beyond-drops-to-30-on-switch-2-for-cyber-monday",
     "https://www.nintendolife.com/news/2026/11/pokemons-mysterious-social-media-countdown-wraps-up-with-a-very-sweet-music-video",
     "https://x.com/HYPEX/status/2127406492777074861",
     "https://x.com/HYPEX/status/2127404330689196466",
@@ -1785,5 +1821,5 @@
     "https://x.com/HYPEX/status/2124913517195415739"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-11-30T15:27:39.814Z"
+  "collectedAt": "2026-11-30T15:56:38.310Z"
 }
