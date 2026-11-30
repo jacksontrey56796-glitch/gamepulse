@@ -11,7 +11,7 @@ function renderSourceHealth(){
  if(!sourceStatuses.length){summary.textContent="Source status unavailable — check the news connection.";list.innerHTML="";return;}
  const healthy=sourceStatuses.filter(s=>s.ok).length,total=sourceStatuses.length,hypex=sourceStatuses.find(s=>s.name==="HYPEX");
  summary.textContent=`${healthy} of ${total} sources working${hypex?` · HYPEX ${hypex.ok?"working":"has an issue"}`:""}`;
- list.innerHTML=sourceStatuses.map(s=>`<div class="source-row"><span class="source-dot ${s.ok?"good":"bad"}"></span><span class="source-name">${escapeHtml(s.name)}</span><span class="source-state ${s.ok?"good":"bad"}">${s.ok?"Working":"Issue"}</span></div>`).join("");
+ list.innerHTML=sourceStatuses.map(s=>`<div class="source-row"><span class="source-dot ${s.ok?"good":"bad"}"></span><span class="source-name">${escapeHtml(s.name)}</span><span class="source-state ${s.ok?"good":"bad"}">${s.ok?"Working":escapeHtml(s.error||"Issue")}</span></div>`).join("");
 }
 function filteredStories(){return stories.filter(s=>(selected==="all"||s.games?.includes(selected))&&(filter==="all"||(filter==="unread"&&!seen.has(String(s.id)))||(filter==="important"&&s.mustKnow)||(filter==="leaks"&&(s.source||"").trim().toLowerCase()==="hypex")));}
 function niceDate(value){const d=new Date(value);return Number.isNaN(d.getTime())?"Recently":d.toLocaleDateString(undefined,{month:"short",day:"numeric"});}
