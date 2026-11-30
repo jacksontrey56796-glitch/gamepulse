@@ -49,11 +49,16 @@ jobs:
             // Keep a short rolling archive so temporary feed outages don't erase stories.
             // Count items as newly added only when their IDs weren't in the prior published feed.
             const collectedAt = new Date().toISOString();
+            const hasBaseline = previous.baselineInitialized === true;
             const previousById = new Map((previous.stories || []).map(story => [String(story.id), story]));
-            const currentStories = (data.stories || []).map(story => ({
-              ...story,
-              addedAt: previousById.get(String(story.id))?.addedAt || collectedAt
-            }));
+            const currentStories = (data.stories || []).map(story => {
+              const oldStory = previousById.get(String(story.id));
+              return {
+                ...story,
+                // The first run establishes a baseline; it must not label the existing archive as new.
+                addedAt: oldStory?.addedAt || (hasBaseline ? collectedAt : story.date)
+              };
+            });
 
             const combined = new Map();
             [...currentStories, ...(previous.stories || [])].forEach(story => {
@@ -66,9 +71,12 @@ jobs:
             data.stories = [...combined.values()]
               .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
               .slice(0, 150);
-            data.newStoryIds = data.stories
-              .filter(story => Date.now() - Date.parse(story.addedAt || story.date) <= 24 * 60 * 60 * 1000)
-              .map(story => String(story.id));
+            data.newStoryIds = hasBaseline
+              ? data.stories
+                  .filter(story => Date.now() - Date.parse(story.addedAt || story.date) <= 24 * 60 * 60 * 1000)
+                  .map(story => String(story.id))
+              : [];
+            data.baselineInitialized = true;
             data.collectedAt = collectedAt;
             fs.writeFileSync("news.json", JSON.stringify(data, null, 2) + "\n");
             console.log(`Saved ${data.stories.length} recent stories; ${data.newStoryIds.length} recently added to GamePulse from ${workingSources}/${data.sourceStatus.length} working sources.`);
