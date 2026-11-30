@@ -1,11 +1,18 @@
 const games=[
  {id:"all",name:"All games",icon:"🎮"},{id:"fortnite",name:"Fortnite",icon:"🪂"},{id:"madden",name:"Madden / MUT",icon:"🏈"},{id:"jwtg",name:"JWTG",icon:"🦖"},{id:"nintendo",name:"Nintendo",icon:"🍄"},{id:"pokemon",name:"Pokémon",icon:"⚡"},{id:"pokemongo",name:"Pokémon GO",icon:"🌍"}
 ];
-let stories=[],selected="all",filter="all",isLoading=false,lastNewsUpdatedAt=null,newStoryIds=new Set();
+let stories=[],selected="all",filter="all",isLoading=false,lastNewsUpdatedAt=null,newStoryIds=new Set(),sourceStatuses=[];
 const seen=new Set(JSON.parse(localStorage.getItem("gp-seen")||"[]").map(String));
 const nav=document.querySelector("#gameNav"),feed=document.querySelector("#feed");
 const escapeHtml=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function renderNav(){nav.innerHTML=games.map(g=>`<button class="game ${selected===g.id?"active":""}" data-game="${g.id}"><span class="game-icon">${g.icon}</span>${g.name}</button>`).join("");}
+function renderSourceHealth(){
+ const summary=document.querySelector("#sourceSummary"),list=document.querySelector("#sourceList");
+ if(!sourceStatuses.length){summary.textContent="Source status unavailable — check the news connection.";list.innerHTML="";return;}
+ const healthy=sourceStatuses.filter(s=>s.ok).length,total=sourceStatuses.length,hypex=sourceStatuses.find(s=>s.name==="HYPEX");
+ summary.textContent=`${healthy} of ${total} sources working${hypex?` · HYPEX ${hypex.ok?"working":"has an issue"}`:""}`;
+ list.innerHTML=sourceStatuses.map(s=>`<div class="source-row"><span class="source-dot ${s.ok?"good":"bad"}"></span><span class="source-name">${escapeHtml(s.name)}</span><span class="source-state ${s.ok?"good":"bad"}">${s.ok?"Working":"Issue"}</span></div>`).join("");
+}
 function filteredStories(){return stories.filter(s=>(selected==="all"||s.games?.includes(selected))&&(filter==="all"||(filter==="unread"&&!seen.has(String(s.id)))||(filter==="important"&&s.mustKnow)||(filter==="leaks"&&(s.source||"").trim().toLowerCase()==="hypex")));}
 function niceDate(value){const d=new Date(value);return Number.isNaN(d.getTime())?"Recently":d.toLocaleDateString(undefined,{month:"short",day:"numeric"});}
 function render(){
@@ -29,6 +36,7 @@ async function loadNews(manual=false){
   const response=await fetch("./news.json?refresh="+Date.now(),{cache:"no-store"});
   if(!response.ok)throw new Error("News endpoint returned "+response.status);
   const data=await response.json();
+  sourceStatuses=data.sourceStatus||[];renderSourceHealth();
   const previousNewsUpdatedAt=lastNewsUpdatedAt;
   lastNewsUpdatedAt=data.collectedAt||data.updatedAt||null;
   newStoryIds=new Set((data.newStoryIds||[]).map(String));
@@ -46,6 +54,7 @@ async function loadNews(manual=false){
   document.querySelector("#recapText").textContent=stories.length?"News from the sources below. Open any headline to read the original, and mark it seen when you're done.":"The news service is running, but the sources did not return matching headlines. Try refreshing shortly.";
   document.querySelector("footer").textContent="GamePulse · News collection runs about every 15 minutes. Check news reloads the latest published collection; it does not start a collection.";
  }catch(err){
+  sourceStatuses=[];renderSourceHealth();
   stories=[];
   document.querySelector("#lastUpdated").textContent="News connection unavailable";
   document.querySelector("#recapTitle").textContent="Couldn't reach the news feed";
@@ -61,6 +70,7 @@ nav.addEventListener("click",e=>{const b=e.target.closest("[data-game]");if(b){s
 document.querySelector(".quick").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b){filter=b.dataset.filter;render();}});
 feed.addEventListener("click",e=>{const b=e.target.closest("[data-seen]");if(b){const id=String(b.dataset.seen);seen.has(id)?seen.delete(id):seen.add(id);localStorage.setItem("gp-seen",JSON.stringify([...seen]));render();}});
 document.querySelector("#refreshBtn").addEventListener("click",()=>loadNews(true));
+document.querySelector("#sourceToggle").addEventListener("click",()=>{const list=document.querySelector("#sourceList"),button=document.querySelector("#sourceToggle");const show=list.hidden;list.hidden=!show;button.textContent=show?"Hide sources":"Show sources";button.setAttribute("aria-expanded",String(show));});
 document.querySelector("#addGame").addEventListener("click",()=>alert("More games can be added in a future update."));
 let deferredPrompt;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;const b=document.querySelector("#installBtn");b.hidden=false;b.onclick=async()=>{deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;b.hidden=true;};});
 if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
