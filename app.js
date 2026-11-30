@@ -1,7 +1,7 @@
 const games=[
  {id:"all",name:"All games",icon:"🎮"},{id:"fortnite",name:"Fortnite",icon:"🪂"},{id:"madden",name:"Madden / MUT",icon:"🏈"},{id:"jwtg",name:"JWTG",icon:"🦖"},{id:"nintendo",name:"Nintendo",icon:"🍄"},{id:"pokemon",name:"Pokémon",icon:"⚡"},{id:"pokemongo",name:"Pokémon GO",icon:"🌍"}
 ];
-let stories=[],selected="all",filter="all",isLoading=false,lastNewsUpdatedAt=null;
+let stories=[],selected="all",filter="all",isLoading=false,lastNewsUpdatedAt=null,newStoryIds=new Set();
 const seen=new Set(JSON.parse(localStorage.getItem("gp-seen")||"[]").map(String));
 const nav=document.querySelector("#gameNav"),feed=document.querySelector("#feed");
 const escapeHtml=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -13,7 +13,7 @@ function render(){
  const visible=filteredStories();document.querySelector("#caughtCount").textContent=stories.filter(s=>!seen.has(String(s.id))).length;
  document.querySelector("#feedTitle").textContent=selected==="all"?"Latest updates":games.find(g=>g.id===selected)?.name+" updates";
  document.querySelector("#storyCount").textContent=isLoading?"Checking sources…":`${visible.length} live stories`;
- feed.innerHTML=(visible.length?visible.map(s=>`<article class="story"><div class="story-icon">${games.find(g=>g.id===s.games?.[0])?.icon||"🎮"}</div><div class="story-content"><div class="story-top"><span class="category">${escapeHtml(s.source||"Gaming news")}</span><span class="level">${s.isLeak?"Unconfirmed leak":s.isHypex?"HYPEX post":s.official?"Official source":"News"}</span></div><h3><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a></h3><p>${escapeHtml(s.summary||"Open the original article for details.")}</p><div class="story-bottom"><span>${niceDate(s.date)} · ${s.official?"Official":"Reported"}</span><button data-seen="${escapeHtml(s.id)}">${seen.has(String(s.id))?"✓ Seen":"Mark seen"}</button></div></div></article>`).join(""):`<div class="empty">${isLoading?"Connecting to news sources…":"No live stories in this game/filter yet. Try All news or refresh."}</div>`);
+ feed.innerHTML=(visible.length?visible.map(s=>`<article class="story"><div class="story-icon">${games.find(g=>g.id===s.games?.[0])?.icon||"🎮"}</div><div class="story-content"><div class="story-top"><span class="category">${escapeHtml(s.source||"Gaming news")}</span><span class="level">${s.isLeak?"Unconfirmed leak":s.isHypex?"HYPEX post":s.official?"Official source":newStoryIds.has(String(s.id))?"Added recently":"News"}</span></div><h3><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a></h3><p>${escapeHtml(s.summary||"Open the original article for details.")}</p><div class="story-bottom"><span>${niceDate(s.date)} · ${s.official?"Official":"Reported"}</span><button data-seen="${escapeHtml(s.id)}">${seen.has(String(s.id))?"✓ Seen":"Mark seen"}</button></div></div></article>`).join(""):`<div class="empty">${isLoading?"Connecting to news sources…":"No live stories in this game/filter yet. Try All news or refresh."}</div>`);
 }
 async function loadNews(manual=false){
  if(isLoading)return;
@@ -30,20 +30,21 @@ async function loadNews(manual=false){
   if(!response.ok)throw new Error("News endpoint returned "+response.status);
   const data=await response.json();
   const previousNewsUpdatedAt=lastNewsUpdatedAt;
-  lastNewsUpdatedAt=data.updatedAt||null;
+  lastNewsUpdatedAt=data.collectedAt||data.updatedAt||null;
+  newStoryIds=new Set((data.newStoryIds||[]).map(String));
   stories=(data.stories||[]).map(s=>({...s,mustKnow:/update|event|deadline|season|patch|available|launch|release|maintenance|community day|raid|title update/i.test(s.title+" "+s.summary),isHypex:Boolean(s.isHypex),isLeak:Boolean(s.isLeak)}));
   const ok=(data.sourceStatus||[]).filter(s=>s.ok).length,total=(data.sourceStatus||[]).length;
   const hypexOk=(data.sourceStatus||[]).find(s=>s.name==="HYPEX")?.ok;
-  const newsTime=new Date(data.updatedAt).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
-  const sourceNote=ok+"/"+total+" sources · HYPEX "+(hypexOk?"working":"unavailable");
+  const newsTime=new Date(data.collectedAt||data.updatedAt).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
+  const sourceNote=ok+"/"+total+" sources · HYPEX "+(hypexOk?"working":"unavailable")+" · "+newStoryIds.size+" added in last 24h";
   if(manual){
    document.querySelector("#lastUpdated").textContent=previousNewsUpdatedAt===lastNewsUpdatedAt?"No newer collection yet · saved news "+newsTime+" · "+sourceNote:"News file changed · "+newsTime+" · "+sourceNote;
   }else{
    document.querySelector("#lastUpdated").textContent="News collected "+newsTime+" · "+sourceNote;
   }
-  document.querySelector("#recapTitle").textContent=stories.length?stories.length+" updates found":"No new stories yet";
+  document.querySelector("#recapTitle").textContent=newStoryIds.size?newStoryIds.size+" stories added recently":"No newly added stories in the last 24 hours";
   document.querySelector("#recapText").textContent=stories.length?"News from the sources below. Open any headline to read the original, and mark it seen when you're done.":"The news service is running, but the sources did not return matching headlines. Try refreshing shortly.";
-  document.querySelector("footer").textContent="GamePulse · News is collected automatically about once an hour. Check news reloads the latest published copy; it does not force a collection.";
+  document.querySelector("footer").textContent="GamePulse · News collection runs about every 15 minutes. Check news reloads the latest published collection; it does not start a collection.";
  }catch(err){
   stories=[];
   document.querySelector("#lastUpdated").textContent="News connection unavailable";
