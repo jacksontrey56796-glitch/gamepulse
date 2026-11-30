@@ -1,9 +1,10 @@
 
 const SOURCES = [
   { name: "Fortnite News", url: "https://fortnitenews.com/rss/" },
+  { name: "Fortnite X (Official)", url: "https://fxtwitter.com/FortniteGame/feed.xml", fallbackUrls: ["https://fixupx.com/FortniteGame/feed.xml", "https://twittpr.com/FortniteGame/feed.xml", "https://fxtwitter.com/FortniteGame/feed.atom.xml"] },
   { name: "HYPEX", url: "https://fxtwitter.com/HYPEX/feed.xml", fallbackUrls: ["https://fixupx.com/HYPEX/feed.xml", "https://twittpr.com/HYPEX/feed.xml", "https://fxtwitter.com/HYPEX/feed.atom.xml"] },
-  { name: "Madden NFL 27", url: "https://store.steampowered.com/feeds/news/app/3940610/?cc=us&l=english" },
-  { name: "Jurassic World: The Game", url: "https://www.jwthegame.com/category/news/feed/" },
+  { name: "Madden NFL 27 (EA)", type: "html", url: "https://www.ea.com/games/madden-nfl/madden-nfl-27/news" },
+  { name: "Jurassic World: The Game", type: "html", url: "https://www.jwthegame.com/news/" },
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
   { name: "IGN Games", url: "https://feeds.feedburner.com/ign/games-all" },
   { name: "GameSpot", url: "https://www.gamespot.com/feeds/game-news/" },
@@ -35,7 +36,7 @@ function detectGames(title, description, sourceName = "") {
 
   // Only the dedicated Madden feed or clear Madden headlines qualify.
   if (
-    sourceName === "Madden NFL 27" ||
+    sourceName === "Madden NFL 27 (EA)" ||
     /\bmadden\\b/.test(t) ||
     /\bmadden ultimate team\\b/.test(t) ||
     /\bmut\\b/.test(t)
@@ -112,6 +113,52 @@ function getTag(entry, tag) {
   return match ? clean(match[1]) : "";
 }
 
+function parseHtmlNews(html, source) {
+  const stories = [];
+  const anchorPattern = /<a\\b[^>]*href=["']([^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi;
+  let match;
+
+  while ((match = anchorPattern.exec(html)) !== null) {
+    const href = match[1];
+    const title = clean(match[2]);
+    if (!title || title.length < 8) continue;
+
+    let url;
+    try {
+      url = new URL(href, source.url).href;
+    } catch {
+      continue;
+    }
+
+    const isMaddenArticle = source.name === "Madden NFL 27 (EA)" &&
+      /\\/games\\/madden-nfl\\/news\\//i.test(url);
+    const isJwtgArticle = source.name === "Jurassic World: The Game" &&
+      /jwthegame\\.com\\/news\\//i.test(url) &&
+      !/jwthegame\\.com\\/news\\/?(?:#.*)?$/i.test(url);
+    if (!isMaddenArticle && !isJwtgArticle) continue;
+
+    const context = html.slice(Math.max(0, match.index - 900), Math.min(html.length, match.index + 500));
+    const timeMatch = context.match(/<time[^>]*datetime=["']([^"']+)["']/i);
+    const dateText = context.match(/(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\s+\\d{1,2},?\\s+\\d{4}/i);
+    const date = timeMatch?.[1] || (dateText ? new Date(dateText[0]).toISOString() : new Date().toISOString());
+    const games = detectGames(title, clean(context), source.name);
+
+    stories.push({
+      id: url,
+      title,
+      summary: clean(context).slice(0, 350),
+      url,
+      source: source.name,
+      date,
+      games,
+      isHypex: false,
+      isLeak: false
+    });
+  }
+
+  return stories;
+}
+
 function parseFeed(xml, source) {
   const entries =
     xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
@@ -185,8 +232,10 @@ exports.handler = async () => {
             throw new Error("HTTP " + response.status);
           }
 
-          const xml = await response.text();
-          const parsed = parseFeed(xml, source);
+          const body = await response.text();
+          const parsed = source.type === "html"
+            ? parseHtmlNews(body, source)
+            : parseFeed(body, source);
           if (parsed.length) return parsed;
           throw new Error("Feed returned no matching posts");
         } catch (error) {
