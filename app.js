@@ -1,7 +1,7 @@
 const games=[
  {id:"all",name:"All games",icon:"🎮"},{id:"fortnite",name:"Fortnite",icon:"🪂"},{id:"madden",name:"Madden / MUT",icon:"🏈"},{id:"jwtg",name:"JWTG",icon:"🦖"},{id:"nintendo",name:"Nintendo",icon:"🍄"},{id:"pokemon",name:"Pokémon",icon:"⚡"},{id:"pokemongo",name:"Pokémon GO",icon:"🌍"}
 ];
-let stories=[],selected="all",filter="all",isLoading=false,lastNewsUpdatedAt=null,newStoryIds=new Set(),sourceStatuses=[];
+let stories=[],selected="all",filter="all",isLoading=false,refreshQueued=false,lastNewsUpdatedAt=null,newStoryIds=new Set(),sourceStatuses=[];
 const seen=new Set(JSON.parse(localStorage.getItem("gp-seen")||"[]").map(String));
 const nav=document.querySelector("#gameNav"),feed=document.querySelector("#feed");
 const escapeHtml=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -29,7 +29,7 @@ function render(){
  feed.innerHTML=(visible.length?visible.map(s=>`<article class="story ${seen.has(String(s.id))?"":"unread"}"><div class="story-icon">${games.find(g=>g.id===s.games?.[0])?.icon||"🎮"}</div><div class="story-content"><div class="story-top"><span class="category">${escapeHtml(s.source||"Gaming news")}</span><span class="level">${s.isLeak?"Unconfirmed leak":s.isHypex?"HYPEX post":s.official?"Official source":newStoryIds.has(String(s.id))?"Added recently":"News"}</span></div><h3>${seen.has(String(s.id))?"":"<span class='unread-badge'>Unread</span>"}<a data-story-link="${escapeHtml(s.id)}" href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a></h3><p>${escapeHtml(s.summary||"Open the original article for details.")}</p><div class="story-bottom"><span>${niceDate(s.date)} · ${s.official?"Official":"Reported"}</span><button data-seen="${escapeHtml(s.id)}">${seen.has(String(s.id))?"✓ Seen · Mark unread":"Mark seen"}</button></div></div></article>`).join(""):`<div class="empty">${filter==="unread"&&unreadCount===0?"You’re all caught up! No unread stories.":isLoading?"Connecting to news sources…":"No live stories in this game/filter yet. Try All news or refresh."}</div>`);
 }
 async function loadNews(manual=false){
- if(isLoading)return;
+ if(isLoading){if(manual){refreshQueued=true;const button=document.querySelector("#refreshBtn");button.disabled=true;button.textContent="Refresh queued…";}return;}
  isLoading=true;
  const refreshButton=document.querySelector("#refreshBtn");
  if(manual){
@@ -70,6 +70,7 @@ async function loadNews(manual=false){
   refreshButton.disabled=false;
   refreshButton.textContent="↻ Check news";
   render();
+  if(refreshQueued){refreshQueued=false;loadNews(true);}
  }
 }
 nav.addEventListener("click",e=>{const b=e.target.closest("[data-game]");if(b){selected=b.dataset.game;render();}});
