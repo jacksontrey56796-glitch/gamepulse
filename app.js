@@ -17,10 +17,16 @@ function filteredStories(){return stories.filter(s=>(selected==="all"||s.games?.
 function niceDate(value){const d=new Date(value);return Number.isNaN(d.getTime())?"Recently":d.toLocaleDateString(undefined,{month:"short",day:"numeric"});}
 function render(){
  renderNav();document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===filter));
- const visible=filteredStories();document.querySelector("#caughtCount").textContent=stories.filter(s=>!seen.has(String(s.id))).length;
+ const visible=filteredStories();const unreadCount=stories.filter(s=>!seen.has(String(s.id))).length;
+ document.querySelector("#caughtCount").textContent=unreadCount;
+ document.querySelector("#caughtLabel").textContent=unreadCount===0?"You're all caught up!":"unread stories";
+ document.querySelector("#markAllSeen").hidden=unreadCount===0;
  document.querySelector("#feedTitle").textContent=selected==="all"?"Latest updates":games.find(g=>g.id===selected)?.name+" updates";
  document.querySelector("#storyCount").textContent=isLoading?"Checking sources…":`${visible.length} live stories`;
- feed.innerHTML=(visible.length?visible.map(s=>`<article class="story"><div class="story-icon">${games.find(g=>g.id===s.games?.[0])?.icon||"🎮"}</div><div class="story-content"><div class="story-top"><span class="category">${escapeHtml(s.source||"Gaming news")}</span><span class="level">${s.isLeak?"Unconfirmed leak":s.isHypex?"HYPEX post":s.official?"Official source":newStoryIds.has(String(s.id))?"Added recently":"News"}</span></div><h3><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a></h3><p>${escapeHtml(s.summary||"Open the original article for details.")}</p><div class="story-bottom"><span>${niceDate(s.date)} · ${s.official?"Official":"Reported"}</span><button data-seen="${escapeHtml(s.id)}">${seen.has(String(s.id))?"✓ Seen":"Mark seen"}</button></div></div></article>`).join(""):`<div class="empty">${isLoading?"Connecting to news sources…":"No live stories in this game/filter yet. Try All news or refresh."}</div>`);
+ document.querySelector("#caught").classList.toggle("caught-up",unreadCount===0);
+ document.querySelector("#recapTitle").textContent=unreadCount===0?"You're all caught up!":unreadCount+" stories left to catch up";
+ document.querySelector("#recapText").textContent=unreadCount===0?"You've seen every story in your current news feed. New updates will appear here as they arrive.":"Your unread stories are waiting below. Mark each one seen, or clear the unread list in one tap.";
+ feed.innerHTML=(visible.length?visible.map(s=>`<article class="story"><div class="story-icon">${games.find(g=>g.id===s.games?.[0])?.icon||"🎮"}</div><div class="story-content"><div class="story-top"><span class="category">${escapeHtml(s.source||"Gaming news")}</span><span class="level">${s.isLeak?"Unconfirmed leak":s.isHypex?"HYPEX post":s.official?"Official source":newStoryIds.has(String(s.id))?"Added recently":"News"}</span></div><h3><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a></h3><p>${escapeHtml(s.summary||"Open the original article for details.")}</p><div class="story-bottom"><span>${niceDate(s.date)} · ${s.official?"Official":"Reported"}</span><button data-seen="${escapeHtml(s.id)}">${seen.has(String(s.id))?"✓ Seen · Mark unread":"Mark seen"}</button></div></div></article>`).join(""):`<div class="empty">${filter==="unread"&&unreadCount===0?"You’re all caught up! No unread stories.":isLoading?"Connecting to news sources…":"No live stories in this game/filter yet. Try All news or refresh."}</div>`);
 }
 async function loadNews(manual=false){
  if(isLoading)return;
@@ -70,6 +76,11 @@ nav.addEventListener("click",e=>{const b=e.target.closest("[data-game]");if(b){s
 document.querySelector(".quick").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b){filter=b.dataset.filter;render();}});
 feed.addEventListener("click",e=>{const b=e.target.closest("[data-seen]");if(b){const id=String(b.dataset.seen);seen.has(id)?seen.delete(id):seen.add(id);localStorage.setItem("gp-seen",JSON.stringify([...seen]));render();}});
 document.querySelector("#refreshBtn").addEventListener("click",()=>loadNews(true));
+document.querySelector("#markAllSeen").addEventListener("click",()=>{
+ stories.forEach(s=>seen.add(String(s.id)));
+ localStorage.setItem("gp-seen",JSON.stringify([...seen]));
+ render();
+});
 document.querySelector("#sourceToggle").addEventListener("click",()=>{const list=document.querySelector("#sourceList"),button=document.querySelector("#sourceToggle");const show=list.hidden;list.hidden=!show;button.textContent=show?"Hide sources":"Show sources";button.setAttribute("aria-expanded",String(show));});
 document.querySelector("#addGame").addEventListener("click",()=>alert("More games can be added in a future update."));
 let deferredPrompt;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;const b=document.querySelector("#installBtn");b.hidden=false;b.onclick=async()=>{deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;b.hidden=true;};});
