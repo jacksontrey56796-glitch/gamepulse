@@ -7,7 +7,6 @@ const SOURCES = [
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
   { name: "IGN Games", url: "https://feeds.feedburner.com/ign/games-all" },
   { name: "GameSpot", url: "https://www.gamespot.com/feeds/game-news/" },
-  { name: "PC Gamer", url: "https://www.pcgamer.com/rss/" },
   { name: "Eurogamer", url: "https://www.eurogamer.net/feed" },
   { name: "Kotaku", url: "https://kotaku.com/feed" }
 ];
