@@ -66,13 +66,18 @@ jobs:
             });
 
             const combined = new Map();
+            const seenIds = new Set();
             [...currentStories, ...previousStories].forEach(story => {
+              const id = String(story.id);
+              if (seenIds.has(id)) return;
+              // Prefer the freshly parsed version even when its corrected date is outside the archive window.
+              seenIds.add(id);
               const time = Date.parse(story.date);
               if (!Number.isFinite(time) || time > Date.now() + 24 * 60 * 60 * 1000) return;
               const dedicatedGameSource = story.source === "Madden NFL 27 (EA)" || story.source === "Jurassic World: The Game";
               const archiveDays = dedicatedGameSource ? 14 : 7;
               if (Date.now() - time > archiveDays * 24 * 60 * 60 * 1000) return;
-              if (!combined.has(String(story.id))) combined.set(String(story.id), story);
+              combined.set(id, story);
             });
 
             data.stories = [...combined.values()]
