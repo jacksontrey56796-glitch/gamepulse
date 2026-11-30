@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-30T09:31:21.351Z",
+  "updatedAt": "2026-11-30T10:48:28.619Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+      "title": "Here&#039;s A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+      "summary": "Updated throughout the day. It's Black Friday once more, and retailers the world over are looking to flush their inventory ahead of the holidays. There are, however, still a few spicy Switch 2 hardware and game deals peppered in there. So here we'll collect the best US and UK offers we find, updated throughout the day . Read the full article on nin",
+      "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+      "source": "Nintendo Life",
+      "date": "Mon, 30 Nov 2026 10:10:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T10:48:28.620Z"
+    },
     {
       "id": "https://fortnitenews.com/fortnite-teases-drake-as-captain-x/",
       "title": "Fortnite Teases Drake as Captain X",
@@ -1415,6 +1429,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
     "https://fortnitenews.com/fortnite-teases-drake-as-captain-x/",
     "https://x.com/HYPEX/status/2127227689962733605",
     "https://x.com/HYPEX/status/2127221329870934441",
@@ -1515,5 +1530,5 @@
     "https://x.com/HYPEX/status/2124913517195415739"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-11-30T09:31:21.352Z"
+  "collectedAt": "2026-11-30T10:48:28.620Z"
 }
