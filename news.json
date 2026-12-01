@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-01T10:01:00.695Z",
+  "updatedAt": "2026-12-01T12:11:51.445Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/zelda-ocarina-of-time-ver-1-1-3-live-on-switch-2-here-are-the-patch-notes",
+      "title": "Zelda: Ocarina Of Time Ver. 1.1.3 Live On Switch 2, Here Are The Patch Notes",
+      "summary": "Just another small fix. The Legend of Zelda: Ocarina of Time has just received another patch , just a week after its last. Version 1.1.3 is now live (thanks OatmealDome ), and according to the Japanese patch notes , this update fixes a minor issue with the remake's new content: the Hall of Fallen Foes. Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-ocarina-of-time-ver-1-1-3-live-on-switch-2-here-are-the-patch-notes",
+      "source": "Nintendo Life",
+      "date": "Tue, 01 Dec 2026 11:45:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T12:11:51.446Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories",
+      "title": "Pokémon Teams Up With Casetify On A New Line Of Phone Cases And Accessories",
+      "summary": "Update: Out now! The Pokémon Company really is going all out with the collaborations for its 30th anniversary. Phone case brand Casetify is next in line for a crossover, as it has announced that its new collection of cases and accessories will be launching next week. The collection will go live on 1st December at 8am GMT / 9am CET / 3am ET , and wi",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories",
+      "source": "Nintendo Life",
+      "date": "Tue, 01 Dec 2026 10:15:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T12:11:51.446Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/icymi-sonic-racing-crossworlds-switch-2-upgrade-pack-is-now-dirt-cheap",
       "title": "ICYMI: Sonic Racing: CrossWorlds Switch 2 Upgrade Pack Is Now Dirt Cheap",
@@ -14,6 +42,48 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-01T10:01:00.696Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/pokemon-tcg-30th-celebration-poster-collection-black-friday-deal",
+      "title": "Walmart’s Black Friday Pokémon TCG 30th Celebration Poster Collection Deal Is Still Live After Black Friday",
+      "summary": "The Pokémon TCG 30th Celebration Poster Collection is down to $34.99 at Walmart for Black Friday, beating Amazon's best price with a huge discount.",
+      "url": "https://www.ign.com/articles/pokemon-tcg-30th-celebration-poster-collection-black-friday-deal",
+      "source": "IGN Games",
+      "date": "Tue, 1 Dec 2026 09:38:32 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T12:11:51.446Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal",
+      "title": "The Pokémon TCG: Delta Reign Booster Bundle Has Slid Below $50, Even After Black Friday",
+      "summary": "Grab the Pokémon TCG: Delta Reign Booster Bundle for under $50 this Black Friday at Amazon, Walmart, or TCGplayer, with packs from just $7.07 each.",
+      "url": "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal",
+      "source": "IGN Games",
+      "date": "Tue, 1 Dec 2026 09:34:06 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T12:11:51.446Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/pokemon-tcg-mega-forces-tins-black-friday-deal",
+      "title": "Black Friday and Cyber Monday Deals Are Still Live: Buy Any Pokémon TCG: Mega Forces Tin And Save $15",
+      "summary": "Pokémon TCG Mega Forces Tins are just $35.16 at Amazon this Black Friday, or grab all three at Walmart for $119.88 — both well below market price",
+      "url": "https://www.ign.com/articles/pokemon-tcg-mega-forces-tins-black-friday-deal",
+      "source": "IGN Games",
+      "date": "Tue, 1 Dec 2026 09:30:41 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T12:11:51.446Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
@@ -2033,76 +2103,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T22:41:07.959Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2125741387618603478#m",
-      "title": "Golden Week kicks off Nov 28! 🚨 Gold Outfits, Vehicles, Pickaxes, + more 🚨 2x Sprite XP and Dust 🚨 Golden Community Day on Dec 5",
-      "summary": "Golden Week kicks off Nov 28! 🚨 Gold Outfits, Vehicles, Pickaxes, + more 🚨 2x Sprite XP and Dust 🚨 Golden Community Day on Dec 5",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2125741387618603478#m",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 26 Nov 2026 00:00:15 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T16:33:27.158Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2125734080201310570",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • NFL (289-1,085 days) • KizunaAI (126 days) • John Cena (449 days) • Becky & Bianca (478 days)",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • NFL (289-1,085 days) • KizunaAI (126 days) • John Cena (449 days) • Becky & Bianca (478 days)",
-      "url": "https://x.com/HYPEX/status/2125734080201310570",
-      "source": "HYPEX",
-      "date": "Wed, 25 Nov 2026 23:31:13 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2125727929518989417",
-      "title": "KIZUNA AI RETURNS TONIGHT FORTNITE SHOP TONIGHT: • KizunaAI • Touchdown Time • WWE (Becky, Bianca & John Cena)",
-      "summary": "KIZUNA AI RETURNS TONIGHT FORTNITE SHOP TONIGHT: • KizunaAI • Touchdown Time • WWE (Becky, Bianca & John Cena)",
-      "url": "https://x.com/HYPEX/status/2125727929518989417",
-      "source": "HYPEX",
-      "date": "Wed, 25 Nov 2026 23:06:47 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://fortnitenews.com/fortnite-bans-pirate-shop-access-cheaters-removes-items/",
-      "title": "Fortnite Bans Pirate Shop Access Cheaters, Removes Items",
-      "summary": "Fortnite is banning players who used cheats to unlock Pirate Shop Access, and removing the access from those accounts. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by clicking here ! Over the past few days, players have spotted cheaters attaching themselves to a",
-      "url": "https://fortnitenews.com/fortnite-bans-pirate-shop-access-cheaters-removes-items/",
-      "source": "Fortnite News",
-      "date": "Wed, 25 Nov 2026 19:38:50 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2125663410062864607",
-      "title": "FORTNITE STATEMENT ON PIRATE SHOP TOKEN CHEATS \"Using cheats of any kind is against our rules. Anyone who cheated to get Pirate Shop Access…",
-      "summary": "FORTNITE STATEMENT ON PIRATE SHOP TOKEN CHEATS \"Using cheats of any kind is against our rules. Anyone who cheated to get Pirate Shop Access, or partied up with someone who did (not including players matched through squad fill), has lost the access and any items they bought with it. Players who cheated are also being banned from Fortnite.\"",
-      "url": "https://x.com/HYPEX/status/2125663410062864607",
-      "source": "HYPEX",
-      "date": "Wed, 25 Nov 2026 18:50:24 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T00:24:56.169Z"
     }
   ],
   "sourceStatus": [
@@ -2148,7 +2148,12 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/zelda-ocarina-of-time-ver-1-1-3-live-on-switch-2-here-are-the-patch-notes",
+    "https://www.nintendolife.com/news/2026/12/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories",
     "https://www.nintendolife.com/news/2026/12/icymi-sonic-racing-crossworlds-switch-2-upgrade-pack-is-now-dirt-cheap",
+    "https://www.ign.com/articles/pokemon-tcg-30th-celebration-poster-collection-black-friday-deal",
+    "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal",
+    "https://www.ign.com/articles/pokemon-tcg-mega-forces-tins-black-friday-deal",
     "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
     "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
     "https://www.ign.com/articles/pokmon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
@@ -2196,8 +2201,6 @@
     "https://x.com/HYPEX/status/2127403470932017259",
     "https://x.com/HYPEX/status/2127403139729121360",
     "https://x.com/HYPEX/status/2127394739125399956",
-    "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
-    "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
     "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
     "https://x.com/Fortnite/status/2127040891621871746",
     "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
@@ -2232,9 +2235,8 @@
     "http://nitter.mizuki.st/Fortnite/status/2125741809553097005#m",
     "http://nitter.mie.foundation/Fortnite/status/2125741809553097005#m",
     "https://x.com/Fortnite/status/2125741387618603478",
-    "http://nitter.mizuki.st/Fortnite/status/2125741387618603478#m",
-    "http://nitter.mie.foundation/Fortnite/status/2125741387618603478#m"
+    "http://nitter.mizuki.st/Fortnite/status/2125741387618603478#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-01T10:01:00.696Z"
+  "collectedAt": "2026-12-01T12:11:51.446Z"
 }
