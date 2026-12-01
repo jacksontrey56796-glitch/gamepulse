@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-01T02:58:53.091Z",
+  "updatedAt": "2026-12-01T05:02:41.639Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
+      "title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
+      "summary": "\"The beginning of something new\". Epic's battle royale Fortnite is continually expanding, and the next major update on the way is \"something big\" known as Fortnite Infinite . It's not entirely clear how exactly \"big\" this could be just yet, but in an official post on Epic's website , it says the end of Chapter 7 is fast approaching and will lead to",
+      "url": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
+      "source": "Nintendo Life",
+      "date": "Tue, 01 Dec 2026 04:30:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T05:02:41.640Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
+      "title": "Pokémon Fan's Mom Makes Hand-Painted Van Gogh Pikachu Card, and It's Almost Identical to the Real Thing",
+      "summary": "A Pokémon fan is going viral after showing off the hand-painted Van Gogh Pikachu card their mother painstakingly created for them.",
+      "url": "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
+      "source": "IGN Games",
+      "date": "Tue, 1 Dec 2026 01:17:09 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T05:02:41.640Z"
+    },
     {
       "id": "https://www.ign.com/articles/pokmon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
       "title": "Pokémon Fan's Mom Makes Hand-Painted Van Gogh Pikachu Card, and It's Almost Identical to the Real Thing",
@@ -2075,34 +2103,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2125651934736515189",
-      "title": "The last ever Crew Skin (N.E.K.O.) is now viewable in-game",
-      "summary": "The last ever Crew Skin (N.E.K.O.) is now viewable in-game",
-      "url": "https://x.com/HYPEX/status/2125651934736515189",
-      "source": "HYPEX",
-      "date": "Wed, 25 Nov 2026 18:04:48 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2125640574824849473",
-      "title": "PUSS IN BOOTS x FORTNITE TEASER TRAILER Available Tomorrow",
-      "summary": "PUSS IN BOOTS x FORTNITE TEASER TRAILER Available Tomorrow Media",
-      "url": "https://x.com/HYPEX/status/2125640574824849473",
-      "source": "HYPEX",
-      "date": "Wed, 25 Nov 2026 17:19:40 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T00:24:56.169Z"
     }
   ],
   "sourceStatus": [
@@ -2148,6 +2148,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
+    "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
     "https://www.ign.com/articles/pokmon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
     "https://fortnitenews.com/fortnite-infinite-third-map-teaser-revealed/",
     "https://www.nintendolife.com/news/2026/12/the-zelda-movie-had-a-hard-time-finding-link-even-after-a-massive-search-worldwide",
@@ -2196,7 +2198,6 @@
     "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
     "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
     "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
-    "https://fortnitenews.com/fortnite-teases-drake-as-captain-x/",
     "https://x.com/Fortnite/status/2127040891621871746",
     "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
     "http://nitter.mie.foundation/Fortnite/status/2127040891621871746#m",
@@ -2234,5 +2235,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2125741387618603478#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-01T02:58:53.093Z"
+  "collectedAt": "2026-12-01T05:02:41.640Z"
 }
