@@ -14,7 +14,7 @@ const SOURCES = [
   { name: "Jurassic World: The Game", type: "html", url: "https://www.jwthegame.com/news/" },
   { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest" },
   { name: "IGN Games", url: "https://feeds.feedburner.com/ign/games-all" },
-  { name: "GameSpot", url: "https://www.gamespot.com/feeds/game-news/" },
+  { name: "GameSpot", url: "https://www.gamespot.com/feeds/game-news/", fallbackUrls: ["https://www.gamespot.com/feeds/news/", "https://www.gamespot.com/feeds/mashup/"] },
   { name: "Eurogamer", url: "https://www.eurogamer.net/feed" },
   { name: "Kotaku", url: "https://kotaku.com/feed" }
 ];
@@ -253,9 +253,9 @@ exports.handler = async () => {
             ? parseHtmlNews(body, source)
             : parseFeed(body, source);
           if (parsed.length) return parsed;
-          // Kotaku can publish stories outside GamePulse's tracked game categories.
-          // A successful response with no matching stories is not a feed outage.
-          if (source.name === "Kotaku") return [];
+          // Some gaming feeds publish batches with no stories matching GamePulse's tracked games.
+          // If all configured URLs are reachable but none match, report the source as healthy.
+          if (source.name === "Kotaku" || source.name === "GameSpot") return [];
           throw new Error("Feed returned no matching posts");
         } catch (error) {
           lastError = error;
