@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-02T02:38:16.485Z",
+  "updatedAt": "2026-12-02T04:48:40.717Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
+      "title": "Wahoo! The Mario Galaxy Movie Tops Netflix&#039;s US Movie Charts On Arrival",
+      "summary": "Encore. The Super Mario Galaxy Movie arrived earlier this year in movie theatres around the globe, but if you haven't already seen it and happen to be located in the US, there's now another way to catch up. In case you missed it , the movie, which draws from the Super Mario Galaxy games and also features some exciting Nintendo cameos, is now availa",
+      "url": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
+      "source": "Nintendo Life",
+      "date": "Wed, 02 Dec 2026 04:30:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T04:48:40.718Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2127961681892708470",
+      "title": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET …",
+      "summary": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
+      "url": "https://x.com/Fortnite/status/2127961681892708470",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 02 Dec 2026 03:02:55 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T04:48:40.718Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2127960977693892779",
+      "title": "GOLD SKINS WILL BE BOOSTED 20x ON DEC 5 (2 hours) Along with the 10x boost for the Pirate Shop Token December 5 @ 11:20am ET / 4:20pm UTC -…",
+      "summary": "GOLD SKINS WILL BE BOOSTED 20x ON DEC 5 (2 hours) Along with the 10x boost for the Pirate Shop Token December 5 @ 11:20am ET / 4:20pm UTC - for 2 Hours",
+      "url": "https://x.com/HYPEX/status/2127960977693892779",
+      "source": "HYPEX",
+      "date": "Wed, 02 Dec 2026 03:00:07 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-02T04:48:40.718Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included",
+      "title": "Pokémon Champions Version 1.3.0 Update Now Live, Here&#039;s Every Pokémon Included",
+      "summary": "Plus more Mega Evolutions. Following the official announcement in November, Pokémon Champions has today been updated to Version 1.3.0 on Switch systems. As previously revealed, this is a balance update including move updates and adjustments for select Pokémon . Along with this, Regulation Set M-D will see the arrival of 24 newly added Pokémon and m",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included",
+      "source": "Nintendo Life",
+      "date": "Wed, 02 Dec 2026 02:55:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T04:48:40.718Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2127949226533679352",
       "title": "10x PIRATE TOKEN BOOST ON DECEMBER 5 • December 5 @ 11:20am ET / 4:20pm UTC • Lasts for ONLY 2 Hours, and won't repeat • Gold Outfits & Gol…",
@@ -2048,63 +2104,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2126683179821994103",
-      "title": "A *SPECIAL* TREASURE HOURS IS COMING DECEMBER 5 \"On December 5.. hop aboard a special Treasure Hour from 11 AM to 1:20 PM ET, and the Out o…",
-      "summary": "A *SPECIAL* TREASURE HOURS IS COMING DECEMBER 5 \"On December 5.. hop aboard a special Treasure Hour from 11 AM to 1:20 PM ET, and the Out of Time event begins at 2 PM ET\"",
-      "url": "https://x.com/HYPEX/status/2126683179821994103",
-      "source": "HYPEX",
-      "date": "Sat, 28 Nov 2026 14:22:36 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-display-box-black-friday-deal",
-      "title": "Get $20 off the Pokémon TCG: Delta Reign Booster Display Box This Black Friday — Now Its Lowest Ever Price",
-      "summary": "The Pokémon TCG Delta Reign Booster Display Box hits a record-low $199 at Amazon for Black Friday, bringing 36 booster packs down to just $5.53 each.",
-      "url": "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-display-box-black-friday-deal",
-      "source": "IGN Games",
-      "date": "Sat, 28 Nov 2026 10:30:50 +0000",
-      "games": [
-        "pokemon"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
-      "title": "Tomodachi Life: Living The Dream Soundtrack Added To Nintendo Music, Here&#039;s Every Song Included",
-      "summary": "Living the dream. Nintendo has this week updated its Nintendo Music app with the Tomodachi Life: Living the Dream soundtrack. It adds 141 tracks and has a run time of 3 hours and 39 minutes. Toru Minegishi was the sound director on this project (known for his previous work on Zelda , Splatoon , Pokémon and the Mario series). And Shinobu Nagata, Rei",
-      "url": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
-      "source": "Nintendo Life",
-      "date": "Sat, 28 Nov 2026 02:05:00 GMT",
-      "games": [
-        "pokemon",
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed",
-      "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed",
-      "summary": "Arriving in Japan next month. Pokémon Winds & Waves will introduce a new generation of Pokémon, and as usual, you can expect all sorts of merchandise to follow. Read the full article on nintendolife.com",
-      "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed",
-      "source": "Nintendo Life",
-      "date": "Sat, 28 Nov 2026 01:05:00 GMT",
-      "games": [
-        "pokemon"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
     }
   ],
   "sourceStatus": [
@@ -2150,6 +2149,10 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
+    "https://x.com/Fortnite/status/2127961681892708470",
+    "https://x.com/HYPEX/status/2127960977693892779",
+    "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included",
     "https://x.com/HYPEX/status/2127949226533679352",
     "https://x.com/Fortnite/status/2127948799507410999",
     "https://www.nintendolife.com/news/2026/12/poll-so-will-you-be-getting-kirby-and-the-world-beyond-for-switch-2",
@@ -2203,11 +2206,8 @@
     "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal",
     "https://www.ign.com/articles/pokemon-tcg-mega-forces-tins-black-friday-deal",
     "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
-    "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
-    "https://www.ign.com/articles/pokmon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
-    "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
-    "https://www.ign.com/articles/best-toy-walmart-cyber-monday-sale-deals"
+    "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-02T02:38:16.487Z"
+  "collectedAt": "2026-12-02T04:48:40.718Z"
 }
