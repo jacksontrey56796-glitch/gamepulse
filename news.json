@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-02T09:35:50.174Z",
+  "updatedAt": "2026-12-02T11:52:53.900Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
+      "title": "Panzer Dragoon Zwei: Remake Finally Gets A Release Date, Moves To Switch 2",
+      "summary": "It's been 84 years... After literal years at this point, Panzer Dragoon Zwei: Remake has finally received a release date, and it'll be taking flight on 21st January 2027 . In addition, publisher Forever Entertainment has confirmed that the game will now launch on Switch 2, abandoning the original Switch eShop for the more capable console. The trail",
+      "url": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
+      "source": "Nintendo Life",
+      "date": "Wed, 02 Dec 2026 11:45:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T11:52:53.901Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
+      "title": "Review: Rayman Legends Retold (Switch 2) - One Of The Best 2D Platformers Ever, Again",
+      "summary": "Ray-t good, man. Since its announcement, Rayman Legends Retold has faced an uphill battle. Remakes have to justify their existence, and in the case of something like Zelda: Ocarina of Time , which revamps a 28-year-old N64 classic for modern hardware, it’s easy to see why it was made. With Legends Retold, it’s a little more difficult. The original ",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
+      "source": "Nintendo Life",
+      "date": "Wed, 02 Dec 2026 11:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T11:52:53.901Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-teases-mysterious-pokemon-in-surprise-livestream",
       "title": "Pokémon Pokopia Teases \"Mysterious Pokémon\" In Surprise Livestream",
@@ -44,20 +72,6 @@
       "addedAt": "2026-12-02T04:48:40.718Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
-      "title": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
-      "summary": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 02 Dec 2026 03:02:55 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-02T09:35:50.175Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127961681892708470",
       "title": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET …",
       "summary": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
@@ -70,6 +84,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-02T04:48:40.718Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
+      "title": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
+      "summary": "Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 02 Dec 2026 03:02:55 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T09:35:50.175Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2127960977693892779",
@@ -268,20 +296,6 @@
       "addedAt": "2026-12-02T00:11:53.251Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
-      "title": "Golden Week brings more gifts ✨ Hope’s CARVING WAVE pickaxe is yours when you log in now til Dec 4 at 11:59 PM ET. #TeamHope",
-      "summary": "Golden Week brings more gifts ✨ Hope’s CARVING WAVE pickaxe is yours when you log in now til Dec 4 at 11:59 PM ET. #TeamHope",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 01 Dec 2026 23:00:19 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-02T09:35:50.175Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127900629586923689",
       "title": "Golden Week brings more gifts ✨ Hope’s CARVING WAVE pickaxe is yours when you log in now til Dec 4 at 11:59 PM ET. #TeamHope",
       "summary": "Golden Week brings more gifts ✨ Hope’s CARVING WAVE pickaxe is yours when you log in now til Dec 4 at 11:59 PM ET. #TeamHope",
@@ -294,6 +308,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-02T00:11:53.251Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
+      "title": "Golden Week brings more gifts ✨ Hope’s CARVING WAVE pickaxe is yours when you log in now til Dec 4 at 11:59 PM ET. #TeamHope",
+      "summary": "Golden Week brings more gifts ✨ Hope’s CARVING WAVE pickaxe is yours when you log in now til Dec 4 at 11:59 PM ET. #TeamHope",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 01 Dec 2026 23:00:19 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T09:35:50.175Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2127892833277194584",
@@ -395,20 +423,6 @@
       "addedAt": "2026-12-01T20:40:48.376Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
-      "title": "Well that’s new! https://portals.fortnite.com",
-      "summary": "Well that’s new! portals.fortnite.com Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 01 Dec 2026 19:00:55 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-02T09:35:50.175Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127840383040376980",
       "title": "Well that’s new! https://portals.fortnite.com",
       "summary": "Well that’s new! https://portals.fortnite.com Media",
@@ -421,6 +435,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-01T20:40:48.376Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
+      "title": "Well that’s new! https://portals.fortnite.com",
+      "summary": "Well that’s new! portals.fortnite.com Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 01 Dec 2026 19:00:55 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T09:35:50.175Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2127826914765369570",
@@ -648,20 +676,6 @@
       "addedAt": "2026-12-01T14:28:01.531Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m",
-      "title": "Get ready to set sail ⛵️12.5.26",
-      "summary": "Get ready to set sail ⛵️12.5.26 Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 01 Dec 2026 14:01:04 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-02T09:35:50.175Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127764924428599497",
       "title": "Get ready to set sail ⛵️12.5.26",
       "summary": "Get ready to set sail ⛵️12.5.26 Media",
@@ -674,6 +688,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-01T14:28:01.531Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m",
+      "title": "Get ready to set sail ⛵️12.5.26",
+      "summary": "Get ready to set sail ⛵️12.5.26 Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 01 Dec 2026 14:01:04 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T09:35:50.175Z"
     },
     {
       "id": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-december-and-january-2027",
@@ -1139,20 +1167,6 @@
       "addedAt": "2026-11-30T19:40:55.357Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127477994323325429#m",
-      "title": "Uh… did anyone else catch that? Wonder what tomorrow will bring… https://portals.fortnite.com/",
-      "summary": "Uh… did anyone else catch that? Wonder what tomorrow will bring… portals.fortnite.com/ Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127477994323325429#m",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 30 Nov 2026 19:00:55 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T22:41:07.959Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127477994323325429",
       "title": "Uh… did anyone else catch that? Wonder what tomorrow will bring… https://portals.fortnite.com/",
       "summary": "Uh… did anyone else catch that? Wonder what tomorrow will bring… https://portals.fortnite.com/ Media",
@@ -1165,6 +1179,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T19:40:55.357Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127477994323325429#m",
+      "title": "Uh… did anyone else catch that? Wonder what tomorrow will bring… https://portals.fortnite.com/",
+      "summary": "Uh… did anyone else catch that? Wonder what tomorrow will bring… portals.fortnite.com/ Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127477994323325429#m",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 30 Nov 2026 19:00:55 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T22:41:07.959Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2127477994323325429#m",
@@ -1223,20 +1251,6 @@
       "addedAt": "2026-11-30T16:16:52.977Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127432415358636367#m",
-      "title": "Become an Infinite ♾️ 12.5.26",
-      "summary": "Become an Infinite ♾️ 12.5.26",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127432415358636367#m",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 30 Nov 2026 15:59:48 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T22:41:07.959Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127432415358636367",
       "title": "Become an Infinite ♾️ 12.5.26",
       "summary": "Become an Infinite ♾️ 12.5.26",
@@ -1249,6 +1263,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T16:14:34.600Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127432415358636367#m",
+      "title": "Become an Infinite ♾️ 12.5.26",
+      "summary": "Become an Infinite ♾️ 12.5.26",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127432415358636367#m",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 30 Nov 2026 15:59:48 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T22:41:07.959Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2127432415358636367#m",
@@ -1391,20 +1419,6 @@
       "addedAt": "2026-11-30T15:27:39.814Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127409715789652069#m",
-      "title": "Something big is on the horizon…",
-      "summary": "Something big is on the horizon…",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127409715789652069#m",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 30 Nov 2026 14:29:36 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T22:41:07.959Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127409715789652069",
       "title": "Something big is on the horizon…",
       "summary": "Something big is on the horizon…",
@@ -1417,6 +1431,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T16:14:34.600Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127409715789652069#m",
+      "title": "Something big is on the horizon…",
+      "summary": "Something big is on the horizon…",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127409715789652069#m",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 30 Nov 2026 14:29:36 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T22:41:07.959Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2127409715789652069#m",
@@ -1685,20 +1713,6 @@
       "addedAt": "2026-11-30T00:24:56.169Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
-      "title": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend",
-      "summary": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend Fortnite (@Fortnite) Grab a slice, put on sliders, and bring the lightning - Captain’s Day arrives this Sunday!!! 🕘 Starts 9 AM ET | 2 PM UTC 🔓 Back in the loot pool a",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 29 Nov 2026 14:04:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T22:41:07.959Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2127040891621871746",
       "title": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A…",
       "summary": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend Grab a slice, put on sliders, and bring the lightning - Captain’s Day arrives this Sunday!!! 🕘 Starts 9 AM ET | 2 PM UTC 🔓 Back in the loot pool all week: Arc-Lightnin",
@@ -1711,6 +1725,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T16:14:34.600Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
+      "title": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend",
+      "summary": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend Fortnite (@Fortnite) Grab a slice, put on sliders, and bring the lightning - Captain’s Day arrives this Sunday!!! 🕘 Starts 9 AM ET | 2 PM UTC 🔓 Back in the loot pool a",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 29 Nov 2026 14:04:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T22:41:07.959Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2127040891621871746#m",
@@ -1811,20 +1839,6 @@
       "addedAt": "2026-11-30T00:24:56.169Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2126832270258626893#m",
-      "title": "They’re way past their exes. Scott Pilgrim and Ramona Flowers are here 💖",
-      "summary": "They’re way past their exes. Scott Pilgrim and Ramona Flowers are here 💖",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2126832270258626893#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 29 Nov 2026 00:15:02 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T22:41:07.959Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2126832270258626893",
       "title": "They’re way past their exes. Scott Pilgrim and Ramona Flowers are here 💖",
       "summary": "They’re way past their exes. Scott Pilgrim and Ramona Flowers are here 💖",
@@ -1837,6 +1851,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T16:14:34.600Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2126832270258626893#m",
+      "title": "They’re way past their exes. Scott Pilgrim and Ramona Flowers are here 💖",
+      "summary": "They’re way past their exes. Scott Pilgrim and Ramona Flowers are here 💖",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2126832270258626893#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 29 Nov 2026 00:15:02 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-11-30T22:41:07.959Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2126832270258626893#m",
@@ -2076,34 +2104,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2126739055421300950",
-      "title": "Fortnite Event Promo Text \"We’re Almost Out of Time. Don’t be late! This finale can’t wait. The end of an era never sounded so good. Find o…",
-      "summary": "Fortnite Event Promo Text \"We’re Almost Out of Time. Don’t be late! This finale can’t wait. The end of an era never sounded so good. Find out who’s behind the mask on Dec 5.\"",
-      "url": "https://x.com/HYPEX/status/2126739055421300950",
-      "source": "HYPEX",
-      "date": "Sat, 28 Nov 2026 18:04:38 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2126736609458745388#m",
-      "title": "Treasure Hours are kicking off at 2 PM ET | 7 PM UTC! 🕘 Second round starts 9 PM ET | Sunday, 2 AM UTC",
-      "summary": "Treasure Hours are kicking off at 2 PM ET | 7 PM UTC! 🕘 Second round starts 9 PM ET | Sunday, 2 AM UTC Fortnite (@Fortnite) Treasure Hours drop TOMORROW 🪎 🕑 Starts 2 PM ET | 7 PM UTC 🕘 Second round starts 9 PM ET | Sunday, 2 AM UTC 👑 15x Gold Outfits (2x Golden Week boost) 🚗 10x Gold Vehicles ✨ Gold Sprites appear more often — http://nitter.m",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2126736609458745388#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 28 Nov 2026 17:54:55 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T22:41:07.959Z"
     }
   ],
   "sourceStatus": [
@@ -2117,8 +2117,7 @@
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 429"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2150,11 +2149,13 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
+    "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
     "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-teases-mysterious-pokemon-in-surprise-livestream",
     "https://x.com/HYPEX/status/2127989823386571092",
     "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
-    "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
     "https://x.com/Fortnite/status/2127961681892708470",
+    "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
     "https://x.com/HYPEX/status/2127960977693892779",
     "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included",
     "https://x.com/HYPEX/status/2127949226533679352",
@@ -2169,8 +2170,8 @@
     "https://x.com/HYPEX/status/2127916033398677649",
     "https://x.com/HYPEX/status/2127909407644323929",
     "https://x.com/HYPEX/status/2127904583821517218",
-    "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
     "https://x.com/Fortnite/status/2127900629586923689",
+    "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
     "https://x.com/HYPEX/status/2127892833277194584",
     "https://fortnitenews.com/fortnite-infinite-first-person-gameplay-revealed/",
     "https://x.com/HYPEX/status/2127865705701802233",
@@ -2178,8 +2179,8 @@
     "https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
     "https://x.com/HYPEX/status/2127840919353164114",
     "https://x.com/HYPEX/status/2127840700179869940",
-    "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
     "https://x.com/Fortnite/status/2127840383040376980",
+    "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
     "https://x.com/HYPEX/status/2127826914765369570",
     "https://x.com/HYPEX/status/2127811614435107013",
     "https://www.nintendolife.com/news/2026/12/kirby-star-crossed-world-dlc-has-been-added-to-nintendo-music",
@@ -2196,8 +2197,8 @@
     "https://kotaku.com/kirby-and-the-world-beyond-gets-its-2027-release-date-2001002063",
     "https://x.com/HYPEX/status/2127765536578662775",
     "https://www.gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date/",
-    "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m",
     "https://x.com/Fortnite/status/2127764924428599497",
+    "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m",
     "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-december-and-january-2027",
     "https://www.nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition",
     "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer",
@@ -2208,11 +2209,10 @@
     "https://www.nintendolife.com/news/2026/12/zelda-ocarina-of-time-ver-1-1-3-live-on-switch-2-here-are-the-patch-notes",
     "https://www.ign.com/articles/pokemon-tcg-walmart-cyber-monday-deals",
     "https://www.nintendolife.com/news/2026/12/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories",
-    "https://www.nintendolife.com/news/2026/12/icymi-sonic-racing-crossworlds-switch-2-upgrade-pack-is-now-dirt-cheap",
     "https://www.ign.com/articles/pokemon-tcg-30th-celebration-poster-collection-black-friday-deal",
     "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal",
     "https://www.ign.com/articles/pokemon-tcg-mega-forces-tins-black-friday-deal"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-02T09:35:50.175Z"
+  "collectedAt": "2026-12-02T11:52:53.901Z"
 }
