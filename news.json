@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-02T04:48:40.717Z",
+  "updatedAt": "2026-12-02T06:56:14.015Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2127989823386571092",
+      "title": "added December 5 odds to https://fortnite.bot/treasure You can also: • Generate an image of your finds • See what your current odds are for…",
+      "summary": "added December 5 odds to https://fortnite.bot/treasure You can also: • Generate an image of your finds • See what your current odds are for the gold skins based on how many you found already",
+      "url": "https://x.com/HYPEX/status/2127989823386571092",
+      "source": "HYPEX",
+      "date": "Wed, 02 Dec 2026 04:54:44 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-02T06:56:14.016Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
       "title": "Wahoo! The Mario Galaxy Movie Tops Netflix&#039;s US Movie Charts On Arrival",
@@ -2090,20 +2104,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T16:33:27.158Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
-      "title": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo&#039;s Best Credits Sequence",
-      "summary": "Credit where credit's due. Editor's note: It really should go without saying...so we're not going to say it. Common sense is your friend, as always. Like many people, I replayed the N64 Ocarina of Time before diving into the Switch 2 remake . This is a game that I have played from start to finish perhaps more than any other, but there were still th",
-      "url": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
-      "source": "Nintendo Life",
-      "date": "Sat, 28 Nov 2026 16:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
     }
   ],
   "sourceStatus": [
@@ -2149,6 +2149,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2127989823386571092",
     "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
     "https://x.com/Fortnite/status/2127961681892708470",
     "https://x.com/HYPEX/status/2127960977693892779",
@@ -2204,10 +2205,8 @@
     "https://www.nintendolife.com/news/2026/12/icymi-sonic-racing-crossworlds-switch-2-upgrade-pack-is-now-dirt-cheap",
     "https://www.ign.com/articles/pokemon-tcg-30th-celebration-poster-collection-black-friday-deal",
     "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal",
-    "https://www.ign.com/articles/pokemon-tcg-mega-forces-tins-black-friday-deal",
-    "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
-    "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing"
+    "https://www.ign.com/articles/pokemon-tcg-mega-forces-tins-black-friday-deal"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-02T04:48:40.718Z"
+  "collectedAt": "2026-12-02T06:56:14.016Z"
 }
