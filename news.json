@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-02T16:33:12.968Z",
+  "updatedAt": "2026-12-02T18:28:55.302Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card",
+      "title": "Nintendo Provides Statement On Why Kirby And The World Beyond Is A Game-Key Card",
+      "summary": "You won't like it, though. Nintendo ruffled more than a few feathers this week when it confirmed that Kirby and the World Beyond , the next mainline Kirby title, would be a Game-Key Card on Switch 2. Launching on 4th March 2027 , Kirby and the World Beyond's physical release won't contain any substantial data on its physical cartridge, instead requ",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card",
+      "source": "Nintendo Life",
+      "date": "Wed, 02 Dec 2026 18:15:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T18:28:55.304Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2128188355884220512",
+      "title": "CLOSER LOOK AT BRITE BOMBER IN FORTNITE INFINITE",
+      "summary": "CLOSER LOOK AT BRITE BOMBER IN FORTNITE INFINITE",
+      "url": "https://x.com/HYPEX/status/2128188355884220512",
+      "source": "HYPEX",
+      "date": "Wed, 02 Dec 2026 18:03:38 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-02T18:28:55.304Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2128188015868547138",
+      "title": "HD LOOK AT GAMBIT (MARVEL) ITEM IN FORTNITE INFINITE",
+      "summary": "HD LOOK AT GAMBIT (MARVEL) ITEM IN FORTNITE INFINITE Media",
+      "url": "https://x.com/HYPEX/status/2128188015868547138",
+      "source": "HYPEX",
+      "date": "Wed, 02 Dec 2026 18:02:17 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-02T18:28:55.304Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2128187771001229344",
+      "title": "What happens when you play your cards right 🂵 https://portals.fortnite.com",
+      "summary": "What happens when you play your cards right 🂵 https://portals.fortnite.com Media",
+      "url": "https://x.com/Fortnite/status/2128187771001229344",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 02 Dec 2026 18:01:19 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T18:28:55.304Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2128169825642164421",
+      "title": "ELF ON THE SHELF x FORTNITE REVEALED • Dropping December 5 • Sidekicks, Pickaxe & Emote [Spotted by @NotPaloIntel]",
+      "summary": "ELF ON THE SHELF x FORTNITE REVEALED • Dropping December 5 • Sidekicks, Pickaxe & Emote [Spotted by @NotPaloIntel]",
+      "url": "https://x.com/HYPEX/status/2128169825642164421",
+      "source": "HYPEX",
+      "date": "Wed, 02 Dec 2026 16:50:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-02T18:28:55.304Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/the-best-switch-2-soundtrack-has-finally-been-added-to-nintendo-music",
+      "title": "The Best Switch 2 Soundtrack Has Finally Been Added To Nintendo Music",
+      "summary": "Blasting Withered Wasteland for 10 hours straight. The days of obsessively checking in on Pokémon Pokopia might be behind us (at least, behind some of us), but the soundtrack still hasn't left our minds. To our money, it's one of the finest Switch 2 albums out there, and now it's finally available to stream on Nintendo Music . A whopping 123 in-gam",
+      "url": "https://www.nintendolife.com/news/2026/12/the-best-switch-2-soundtrack-has-finally-been-added-to-nintendo-music",
+      "source": "Nintendo Life",
+      "date": "Wed, 02 Dec 2026 16:30:00 GMT",
+      "games": [
+        "pokemon",
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-02T18:28:55.304Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/pokemon-re-reveals-its-next-tcg-pocket-expansion-after-an-earlier-upload-boo-boo",
       "title": "Pokémon Re-Reveals Its Next TCG Pocket Expansion After An Earlier Upload Boo-Boo",
@@ -56,6 +141,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-02T16:33:12.969Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/amazon-best-buy-competing-3-for-2-video-game-sales-ps5-switch-2",
+      "title": "Amazon and Best Buy Drop Massive 'Buy 2, Get 1 Free' Sales on Physical PS5 and Switch 2 Games Right After Cyber Monday",
+      "summary": "Amazon and Best Buy just dropped massive 'Buy 2, Get 1 Free' sales on physical games the day after Cyber Monday. Amazon leads the way in PS5 deals, but Best Buy has tons on offer for Switch 2.",
+      "url": "https://www.ign.com/articles/amazon-best-buy-competing-3-for-2-video-game-sales-ps5-switch-2",
+      "source": "IGN Games",
+      "date": "Wed, 2 Dec 2026 15:23:00 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-01T18:27:53.432Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2128144778298577379",
@@ -779,20 +878,6 @@
       "url": "https://www.nintendolife.com/news/2026/12/kirby-star-crossed-world-dlc-has-been-added-to-nintendo-music",
       "source": "Nintendo Life",
       "date": "Tue, 01 Dec 2026 17:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-01T18:27:53.432Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/amazon-best-buy-competing-3-for-2-video-game-sales-ps5-switch-2",
-      "title": "Amazon and Best Buy Drop Massive 'Buy 2, Get 1 Free' Sales on Physical PS5 and Switch 2 Games Right After Cyber Monday",
-      "summary": "Amazon and Best Buy just dropped massive 'Buy 2, Get 1 Free' sales on physical games the day after Cyber Monday. Amazon leads the way in PS5 deals, but Best Buy has tons on offer for Switch 2.",
-      "url": "https://www.ign.com/articles/amazon-best-buy-competing-3-for-2-video-game-sales-ps5-switch-2",
-      "source": "IGN Games",
-      "date": "Tue, 1 Dec 2026 16:46:07 +0000",
       "games": [
         "nintendo"
       ],
@@ -2019,90 +2104,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T16:14:34.600Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
-      "title": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend",
-      "summary": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend Fortnite (@Fortnite) Grab a slice, put on sliders, and bring the lightning - Captain’s Day arrives this Sunday!!! 🕘 Starts 9 AM ET | 2 PM UTC 🔓 Back in the loot pool a",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2127040891621871746#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 29 Nov 2026 14:04:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T22:41:07.959Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2127040891621871746#m",
-      "title": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend",
-      "summary": "Ahoy, hunters, Captain's Day has arrived! 🏴‍☠️ 🔓 Back in the loot pool all week: Arc-Lightning Gun, Seven Sliders, Slapperoni Pizza 🗺️ A fifth Map Fragment turns up this weekend Fortnite (@Fortnite) Grab a slice, put on sliders, and bring the lightning - Captain’s Day arrives this Sunday!!! 🕘 Starts 9 AM ET | 2 PM UTC 🔓 Back in the loot pool a",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2127040891621871746#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 29 Nov 2026 14:04:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T16:33:27.158Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-      "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev&#039;s Switch 2 Gamble Pay Off?",
-      "summary": "\"Great games get buried all the time\". From the minute that the Switch 2 was officially revealed, a game like Mouse Work felt like a no-brainer. This is a Mouse Mode-focused minigame adventure, where you'll have to flip the Joy-Con 2 on its side and help a bunch of little mice make some hard-earned cheddar. The game was revealed in the days immedia",
-      "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-      "source": "Nintendo Life",
-      "date": "Sun, 29 Nov 2026 13:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
-      "title": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
-      "summary": "By the power of paintbrush. We are back with another edition of Box Art Brawl ! Last time it was Mario & Luigi: Superstar Saga in the spotlight, with a good old battle of East vs West. We thought that it might be a slightly one-sided one, and it certainly was! The North American and European cover took a commanding win, gobbling up 84% of the vote ",
-      "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
-      "source": "Nintendo Life",
-      "date": "Sun, 29 Nov 2026 10:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
-      "title": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
-      "summary": "Pre-orders are now live. Team Caravan's upcoming roguelite action title, The Eminence In Shadow: Phantom Echoes , will be arriving for the Switch 2 and other platforms on 13th May 2027 . Publishers NIS, Clouded Leopard Entertainment and Aiming have shared a new trailer alongside this announcement. Since launching as a light novel in 2018, this seri",
-      "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
-      "source": "Nintendo Life",
-      "date": "Sun, 29 Nov 2026 07:30:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
-      "title": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
-      "summary": "Update: Ubisoft explains absence of \"Mario and Luigi\" costumes. : Rayman Legends Retold arrives this December and you'll be able to dress him up in all sorts of costumes. We've already got a look at the Assassin's Creed one and some other designs, and Ubisoft has now revealed another exclusive costume. If you're getting the game on the Nintendo Swi",
-      "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
-      "source": "Nintendo Life",
-      "date": "Sun, 29 Nov 2026 05:35:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T00:24:56.169Z"
     }
   ],
   "sourceStatus": [
@@ -2148,6 +2149,12 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card",
+    "https://x.com/HYPEX/status/2128188355884220512",
+    "https://x.com/HYPEX/status/2128188015868547138",
+    "https://x.com/Fortnite/status/2128187771001229344",
+    "https://x.com/HYPEX/status/2128169825642164421",
+    "https://www.nintendolife.com/news/2026/12/the-best-switch-2-soundtrack-has-finally-been-added-to-nintendo-music",
     "https://www.nintendolife.com/news/2026/12/pokemon-re-reveals-its-next-tcg-pocket-expansion-after-an-earlier-upload-boo-boo",
     "https://x.com/HYPEX/status/2128155817002278912",
     "https://www.gamespot.com/articles/pokemon-pokopia-is-getting-a-fashion-makeover-with-its-next-dlc/",
@@ -2201,13 +2208,8 @@
     "https://x.com/HYPEX/status/2127840700179869940",
     "https://x.com/Fortnite/status/2127840383040376980",
     "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
-    "https://x.com/HYPEX/status/2127826914765369570",
-    "https://x.com/HYPEX/status/2127811614435107013",
-    "https://www.nintendolife.com/news/2026/12/kirby-star-crossed-world-dlc-has-been-added-to-nintendo-music",
-    "https://www.ign.com/articles/amazon-best-buy-competing-3-for-2-video-game-sales-ps5-switch-2",
-    "https://www.gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts/",
     "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-02T16:33:12.969Z"
+  "collectedAt": "2026-12-02T18:28:55.304Z"
 }
