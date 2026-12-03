@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T05:37:37.261Z",
+  "updatedAt": "2026-12-03T07:56:17.023Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
       "title": "Nintendo Mobile Game &#039;Pictonico&#039; Adds Game Pack Vol. 3 And Pet Face Support",
-      "summary": "Put your pets in the game! As you might recall, Nintendo surprised fans earlier this year with the release of its new WarioWare -like title, Pictonico! on mobile. This free-to-play started with two paid volumes of minigames, and in an update this week, it's added a third volume. According to the patch notes on the app store, more minigames are now ",
+      "summary": "Put your pets in the game! As you might recall, Nintendo surprised fans earlier this year with the release of its new WarioWare -like title, Pictonico! on mobile. This free-to-play started with two paid volumes of minigames, and in an update this week, it's added a third volume. According to the patch notes on the App Store, more minigames are now ",
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
       "source": "Nintendo Life",
       "date": "Thu, 03 Dec 2026 04:30:00 GMT",
@@ -2117,8 +2117,7 @@
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 429"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2227,12 +2226,11 @@
     "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
     "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-teases-mysterious-pokemon-in-surprise-livestream",
     "https://nitter.cf/HYPEX/status/2127989823386571092",
-    "https://x.com/HYPEX/status/2127989823386571092",
     "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
     "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
     "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
     "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-03T05:37:37.262Z"
+  "collectedAt": "2026-12-03T07:56:17.024Z"
 }
