@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-03T07:56:17.023Z",
+  "updatedAt": "2026-12-03T10:43:21.688Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/granblue-fantasy-relink-switch-2-update-and-new-outfits-now-available-here-are-all-the-details",
+      "title": "Granblue Fantasy: Relink Switch 2 Update & New Outfits Now Available, Here Are All The Details",
+      "summary": "This Ragnarok really is Endless. Cygames is back with another update for the catchily titled Granblue Fantasy: Relink - Endless Ragnarok , and it's launching some new paid character outfits to mark the occasion. We'll start with the free update, now available to all players. Ver. 2.1.1 actually makes some pretty neat tweaks, including 'Backup Reser",
+      "url": "https://www.nintendolife.com/news/2026/12/granblue-fantasy-relink-switch-2-update-and-new-outfits-now-available-here-are-all-the-details",
+      "source": "Nintendo Life",
+      "date": "Thu, 03 Dec 2026 10:30:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-03T10:43:21.690Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
       "title": "Nintendo Mobile Game &#039;Pictonico&#039; Adds Game Pack Vol. 3 And Pet Face Support",
@@ -2090,20 +2104,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-11-30T23:42:35.065Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2127545951141372019",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Ironmouse • Ninja & Ali-A • ICON Emotes Refresh",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Ironmouse • Ninja & Ali-A • ICON Emotes Refresh",
-      "url": "https://x.com/HYPEX/status/2127545951141372019",
-      "source": "HYPEX",
-      "date": "2026-11-30T23:30:57.000Z",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-11-30T23:42:35.065Z"
     }
   ],
   "sourceStatus": [
@@ -2149,6 +2149,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/granblue-fantasy-relink-switch-2-update-and-new-outfits-now-available-here-are-all-the-details",
     "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
     "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port",
     "https://www.nintendolife.com/features/doom-gears-wolfenstein-vets-behind-no-law-on-porting-cyberpunk-action-rpg-the-ascent-to-switch-2",
@@ -2224,13 +2225,8 @@
     "https://x.com/HYPEX/status/2128111661248664063",
     "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
-    "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-teases-mysterious-pokemon-in-surprise-livestream",
-    "https://nitter.cf/HYPEX/status/2127989823386571092",
-    "http://nitter.mizuki.st/Fortnite/status/2127961681892708470#m",
-    "http://nitter.mizuki.st/Fortnite/status/2127900629586923689#m",
-    "http://nitter.mizuki.st/Fortnite/status/2127840383040376980#m",
-    "http://nitter.mizuki.st/Fortnite/status/2127764924428599497#m"
+    "https://nitter.cf/HYPEX/status/2127989823386571092"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-03T07:56:17.024Z"
+  "collectedAt": "2026-12-03T10:43:21.690Z"
 }
