@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-03T10:43:21.688Z",
+  "updatedAt": "2026-12-03T13:04:46.375Z",
   "stories": [
+    {
+      "id": "https://kotaku.com/nintendo-kirby-world-beyond-game-key-card-physical-media-costs-2001002789",
+      "title": "Why Even Nintendo Is Releasing Games On Game Key Cards",
+      "summary": "We have new insight into costs thanks to Game File",
+      "url": "https://kotaku.com/nintendo-kirby-world-beyond-game-key-card-physical-media-costs-2001002789",
+      "source": "Kotaku",
+      "date": "Thu, 03 Dec 2026 11:30:42 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-03T13:04:46.376Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/granblue-fantasy-relink-switch-2-update-and-new-outfits-now-available-here-are-all-the-details",
       "title": "Granblue Fantasy: Relink Switch 2 Update & New Outfits Now Available, Here Are All The Details",
@@ -2090,20 +2104,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-01T00:49:48.147Z"
-    },
-    {
-      "id": "https://fortnitenews.com/fortnite-infinite-second-map-teaser-revealed/",
-      "title": "Fortnite Infinite: Second Map Teaser Revealed",
-      "summary": "Fortnite has officially shared the second teaser video for Fortnite Infinite: Season 1, giving us another look at the new map. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by clicking here ! The teaser has been unlocked on the Fortnite Infinite website , titled",
-      "url": "https://fortnitenews.com/fortnite-infinite-second-map-teaser-revealed/",
-      "source": "Fortnite News",
-      "date": "Mon, 30 Nov 2026 23:34:59 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-11-30T23:42:35.065Z"
     }
   ],
   "sourceStatus": [
@@ -2149,6 +2149,7 @@
     }
   ],
   "newStoryIds": [
+    "https://kotaku.com/nintendo-kirby-world-beyond-game-key-card-physical-media-costs-2001002789",
     "https://www.nintendolife.com/news/2026/12/granblue-fantasy-relink-switch-2-update-and-new-outfits-now-available-here-are-all-the-details",
     "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
     "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port",
@@ -2223,10 +2224,8 @@
     "https://x.com/HYPEX/status/2128120391574950378",
     "https://www.nintendolife.com/guides/last-chance-to-check-out-these-43-switch-1-and-2-games-in-nintendos-adventure-awaits-eshop-sale-us",
     "https://x.com/HYPEX/status/2128111661248664063",
-    "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
-    "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
     "https://nitter.cf/HYPEX/status/2127989823386571092"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-03T10:43:21.690Z"
+  "collectedAt": "2026-12-03T13:04:46.376Z"
 }
