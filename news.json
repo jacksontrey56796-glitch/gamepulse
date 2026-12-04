@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-04T19:42:50.554Z",
+  "updatedAt": "2026-12-04T20:34:06.277Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2128945327000498221",
+      "title": "DRAKE GETS 3x FORTNITE SKINS TOMORROW NIGHT • BUNDLE #1 → 2 Skins & 1 Emote • BUNDLE #2 → 1 Skin & 1 Emote • 3x Backblings, 2x Pickaxes, 2x…",
+      "summary": "DRAKE GETS 3x FORTNITE SKINS TOMORROW NIGHT • BUNDLE #1 → 2 Skins & 1 Emote • BUNDLE #2 → 1 Skin & 1 Emote • 3x Backblings, 2x Pickaxes, 2x Jam Tracks [VIA @ShiinaBR]",
+      "url": "https://x.com/HYPEX/status/2128945327000498221",
+      "source": "HYPEX",
+      "date": "Fri, 04 Dec 2026 20:11:34 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-04T20:34:06.277Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2128941992998756636",
+      "title": "Fortnite has began adding the \"Winterfest\" tag to cosmetics for the new 'Seasonal Locker Filter' feature that drops this Winterfest Startin…",
+      "summary": "Fortnite has began adding the \"Winterfest\" tag to cosmetics for the new 'Seasonal Locker Filter' feature that drops this Winterfest Starting with these cosmetics:",
+      "url": "https://x.com/HYPEX/status/2128941992998756636",
+      "source": "HYPEX",
+      "date": "Fri, 04 Dec 2026 19:58:19 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-04T20:34:06.277Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2128928780995703083",
       "title": "NEW FORTNITE LEGO MINI-PASS TOMORROW Winterfest \"S.P.E.E.D Team Racer\" Skin",
@@ -2073,34 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-02T16:33:12.969Z"
-    },
-    {
-      "id": "https://fortnitenews.com/fortnite-now-available-on-linux/",
-      "title": "Fortnite Now Available on Linux",
-      "summary": "Fortnite is now available on Linux in beta, running the Windows version of the game through Proton. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! The official Fortnite Status account confirmed the news earlier today , saying players can install",
-      "url": "https://fortnitenews.com/fortnite-now-available-on-linux/",
-      "source": "Fortnite News",
-      "date": "Wed, 02 Dec 2026 14:29:41 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-02T16:33:12.969Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2128132211299799130",
-      "title": "FORTNITE IS STILL NOT ON STEAM DECK / STEAM MACHINE Epic Games says it's up to Valve now → \"Steam Deck and Steam Machine do not currently s…",
-      "summary": "FORTNITE IS STILL NOT ON STEAM DECK / STEAM MACHINE Epic Games says it's up to Valve now → \"Steam Deck and Steam Machine do not currently support the Secure Boot features that Easy Anti-Cheat v2 relies on. Fortnite will support Steam’s devices if they support Secure Boot in their BIOS settings and sign SteamOS, or help deliver an alternate solution",
-      "url": "https://x.com/HYPEX/status/2128132211299799130",
-      "source": "HYPEX",
-      "date": "Wed, 02 Dec 2026 14:20:32 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-02T16:33:12.969Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,8 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2128945327000498221",
+    "https://x.com/HYPEX/status/2128941992998756636",
     "https://x.com/HYPEX/status/2128928780995703083",
     "https://fortnitenews.com/fortnite-infinite-new-weapons-revealed/",
     "https://x.com/HYPEX/status/2128924278431310018",
@@ -2216,5 +2218,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2128187771001229344#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-04T19:42:50.555Z"
+  "collectedAt": "2026-12-04T20:34:06.277Z"
 }
