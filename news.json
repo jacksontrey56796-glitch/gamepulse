@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-04T16:23:02.205Z",
+  "updatedAt": "2026-12-04T17:30:04.828Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2128896480433803529",
+      "title": "NEW 'FORTNITE INFINITE' BATTLE ROYALE KEY ART",
+      "summary": "NEW 'FORTNITE INFINITE' BATTLE ROYALE KEY ART",
+      "url": "https://x.com/HYPEX/status/2128896480433803529",
+      "source": "HYPEX",
+      "date": "Fri, 04 Dec 2026 16:57:28 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-04T17:30:04.829Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2128893814547054827",
+      "title": "Drake x Fortnite announcement has already reached 2 Million likes & 33 Million views on Instagram",
+      "summary": "Drake x Fortnite announcement has already reached 2 Million likes & 33 Million views on Instagram",
+      "url": "https://x.com/HYPEX/status/2128893814547054827",
+      "source": "HYPEX",
+      "date": "Fri, 04 Dec 2026 16:46:52 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-04T17:30:04.829Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada",
+      "title": "Nintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
+      "summary": "Gotta get those Christmas sales. Nintendo and financial technology firm Klarna have today announced a new partnership to bring more flexible payment options to customers in the US and Canada. With Christmas around the corner, the companies will be offering customers the option to split their purchase of a Switch 2 console into four interest-free pa",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada",
+      "source": "Nintendo Life",
+      "date": "Fri, 04 Dec 2026 16:45:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-04T17:30:04.829Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2128883160884605306",
       "title": "NEXT FORTNITE PORTAL TEASER IS ON DECEMBER 27 👀 Could be a placeholder or something for Winterfest",
@@ -2059,48 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-02T14:08:33.273Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2128111661248664063",
-      "title": "FUBUKI & PEKORA ARE COMING TO FORTNITE SOON",
-      "summary": "FUBUKI & PEKORA ARE COMING TO FORTNITE SOON",
-      "url": "https://x.com/HYPEX/status/2128111661248664063",
-      "source": "HYPEX",
-      "date": "Wed, 02 Dec 2026 12:58:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-02T14:08:33.273Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
-      "title": "Panzer Dragoon Zwei: Remake Finally Gets A Release Date, Moves To Switch 2",
-      "summary": "It's been 84 years... After literal years at this point, Panzer Dragoon Zwei: Remake has finally received a release date, and it'll be taking flight on 21st January 2027 . In addition, publisher Forever Entertainment has confirmed that the game will now launch on Switch 2, abandoning the original Switch eShop for the more capable console. The trail",
-      "url": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
-      "source": "Nintendo Life",
-      "date": "Wed, 02 Dec 2026 11:45:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-02T11:52:53.901Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
-      "title": "Review: Rayman Legends Retold (Switch 2) - One Of The Best 2D Platformers Ever, Again",
-      "summary": "Ray-t good, man. Since its announcement, Rayman Legends Retold has faced an uphill battle. Remakes have to justify their existence, and in the case of something like Zelda: Ocarina of Time , which revamps a 28-year-old N64 classic for modern hardware, it’s easy to see why it was made. With Legends Retold, it’s a little more difficult. The original ",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
-      "source": "Nintendo Life",
-      "date": "Wed, 02 Dec 2026 11:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-02T11:52:53.901Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,9 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2128896480433803529",
+    "https://x.com/HYPEX/status/2128893814547054827",
+    "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada",
     "https://x.com/HYPEX/status/2128883160884605306",
     "https://x.com/HYPEX/status/2128882787155337715",
     "https://x.com/HYPEX/status/2128870055794631025",
@@ -2216,5 +2219,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2128127259429212524#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-04T16:23:02.206Z"
+  "collectedAt": "2026-12-04T17:30:04.829Z"
 }
