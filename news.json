@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:27:45.692Z",
+  "updatedAt": "2026-12-05T10:29:46.818Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
@@ -1654,12 +1654,12 @@
       "addedAt": "2026-12-03T15:31:00.583Z"
     },
     {
-      "id": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
-      "title": "Japanese Charts: Switch 2 Makes A Comeback, But Zelda Can&#039;t Reclaim The Top Spot",
-      "summary": "GT Slay. Famitsu has given us our latest look at the Japanese gaming charts, and what do you know, Rockstar is still dominating the software side of things. Surprising absolutely nobody, Grand Theft Auto 6 is still at the top of the chart, pulling in an additional ~48,000 on top of last week's 200,000+. Zelda: Ocarina of Time is still holding in th",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
-      "source": "Nintendo Life",
-      "date": "Thu, 03 Dec 2026 14:45:00 GMT",
+      "id": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
+      "title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
+      "summary": "Nintendo is currently facing an ongoing battle with how it chooses to distribute games. As major platform-holders like Sony ready themselves for a controversial 'all digital future' , Nintendo is experimenting with a variety of methods to thread the needle between physical and digital distribution. Over the past few days, Nintendo attracted the fur",
+      "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
+      "source": "Eurogamer",
+      "date": "Thu, 03 Dec 2026 14:45:00 +0000",
       "games": [
         "nintendo"
       ],
@@ -1668,12 +1668,12 @@
       "addedAt": "2026-12-03T15:31:00.583Z"
     },
     {
-      "id": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
-      "title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
-      "summary": "Nintendo is currently facing an ongoing battle with how it chooses to distribute games. As major platform-holders like Sony ready themselves for a controversial 'all digital future' , Nintendo is experimenting with a variety of methods to thread the needle between physical and digital distribution. Over the past few days, Nintendo attracted the fur",
-      "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
-      "source": "Eurogamer",
-      "date": "Thu, 03 Dec 2026 14:45:00 +0000",
+      "id": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
+      "title": "Japanese Charts: Switch 2 Makes A Comeback, But Zelda Can&#039;t Reclaim The Top Spot",
+      "summary": "GT Slay. Famitsu has given us our latest look at the Japanese gaming charts, and what do you know, Rockstar is still dominating the software side of things. Surprising absolutely nobody, Grand Theft Auto 6 is still at the top of the chart, pulling in an additional ~48,000 on top of last week's 200,000+. Zelda: Ocarina of Time is still holding in th",
+      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
+      "source": "Nintendo Life",
+      "date": "Thu, 03 Dec 2026 14:45:00 GMT",
       "games": [
         "nintendo"
       ],
@@ -2213,13 +2213,8 @@
     "https://x.com/HYPEX/status/2128857231009468441",
     "https://x.com/HYPEX/status/2128854643434201571",
     "https://x.com/HYPEX/status/2128853267119567091",
-    "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
-    "http://nitter.mizuki.st/Fortnite/status/2128680344622887138#m",
-    "http://nitter.mizuki.st/Avengers/status/2128615329777758339#m",
-    "http://nitter.mizuki.st/Fortnite/status/2128551387428794407#m",
-    "http://nitter.mizuki.st/Fortnite/status/2128535019631374419#m",
-    "http://nitter.mizuki.st/Fortnite/status/2128293210372092054#m"
+    "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-05T09:27:45.693Z"
+  "collectedAt": "2026-12-05T10:29:46.820Z"
 }
