@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-05T18:30:49.636Z",
+  "updatedAt": "2026-12-05T19:30:23.549Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2129297234273636354",
+      "title": "FORTNITE JONESY CRYING TO DRAKE 😭",
+      "summary": "FORTNITE JONESY CRYING TO DRAKE 😭 Media",
+      "url": "https://x.com/HYPEX/status/2129297234273636354",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 19:29:55 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-05T19:30:23.550Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2129296565353300153",
+      "title": "ABSOLUTE CINEMA ONCE AGAIN @FORTNITE",
+      "summary": "ABSOLUTE CINEMA ONCE AGAIN @FORTNITE",
+      "url": "https://x.com/HYPEX/status/2129296565353300153",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 19:27:16 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-05T19:30:23.550Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2129283299482714407",
+      "title": "went the whole season without finding the pirate token or any gold skin..",
+      "summary": "went the whole season without finding the pirate token or any gold skin.. Media",
+      "url": "https://x.com/HYPEX/status/2129283299482714407",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 18:34:33 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-05T19:30:23.550Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2129281175680143539",
       "title": "FORTNITE PRE-EVENT LOBBY",
@@ -2058,48 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-03T15:31:00.583Z"
-    },
-    {
-      "id": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
-      "title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
-      "summary": "Nintendo is currently facing an ongoing battle with how it chooses to distribute games. As major platform-holders like Sony ready themselves for a controversial 'all digital future' , Nintendo is experimenting with a variety of methods to thread the needle between physical and digital distribution. Over the past few days, Nintendo attracted the fur",
-      "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
-      "source": "Eurogamer",
-      "date": "Thu, 03 Dec 2026 14:45:00 +0000",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-03T15:31:00.583Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
-      "title": "Japanese Charts: Switch 2 Makes A Comeback, But Zelda Can&#039;t Reclaim The Top Spot",
-      "summary": "GT Slay. Famitsu has given us our latest look at the Japanese gaming charts, and what do you know, Rockstar is still dominating the software side of things. Surprising absolutely nobody, Grand Theft Auto 6 is still at the top of the chart, pulling in an additional ~48,000 on top of last week's 200,000+. Zelda: Ocarina of Time is still holding in th",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
-      "source": "Nintendo Life",
-      "date": "Thu, 03 Dec 2026 14:45:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-03T15:31:00.583Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2128490577884782687",
-      "title": "NEW FORTNITE INFINITE TEASER (Possibly Cyclops) [Spotted by @EpicMada]",
-      "summary": "NEW FORTNITE INFINITE TEASER (Possibly Cyclops) [Spotted by @EpicMada] Media",
-      "url": "https://x.com/HYPEX/status/2128490577884782687",
-      "source": "HYPEX",
-      "date": "Thu, 03 Dec 2026 14:04:33 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-03T15:31:00.583Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,9 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2129297234273636354",
+    "https://x.com/HYPEX/status/2129296565353300153",
+    "https://x.com/HYPEX/status/2129283299482714407",
     "https://x.com/HYPEX/status/2129281175680143539",
     "https://x.com/Fortnite/status/2129279639986266571",
     "https://fortnitenews.com/fortnite-winterfest-2026-leaked-cabin-confirmed/",
@@ -2226,5 +2229,5 @@
     "https://nitter.cf/HYPEX/status/2128893814547054827"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-05T18:30:49.637Z"
+  "collectedAt": "2026-12-05T19:30:23.550Z"
 }
