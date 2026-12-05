@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-05T15:16:42.863Z",
+  "updatedAt": "2026-12-05T16:04:14.776Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+      "title": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game",
+      "summary": "Did you realise? Today marks one month since the Ocarina remake arrived and took us back in time. Well, some of us, at least. For others, it's been an entirely new adventure. What an absolute treat! And it's to you new players that I'm directing this little question today - and only for those of you who have finished the game. Technically, you don'",
+      "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+      "source": "Nintendo Life",
+      "date": "Sat, 05 Dec 2026 16:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-05T16:04:14.777Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2129233836160712751",
+      "title": "Catch the final Treasure Hours from 11:20 AM - 1:20 PM ET that will have 30x Gold Outfits boosted drop rate 🪎",
+      "summary": "Catch the final Treasure Hours from 11:20 AM - 1:20 PM ET that will have 30x Gold Outfits boosted drop rate 🪎 Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
+      "url": "https://x.com/Fortnite/status/2129233836160712751",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 05 Dec 2026 15:18:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-05T16:04:14.777Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2129233041784758665",
       "title": "GOLD OUTFITS WILL BE BOOSTED 30x IN TODAY's TREASURE HOURS • 10x Pirate Token, 30x Gold Outfits • Today @ 11:20am ET / 4:20pm UTC • Lasts f…",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-03T03:08:27.850Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2128278272576553113",
-      "title": "CORTIS \"RED RED\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPa…",
-      "summary": "CORTIS \"RED RED\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner Media",
-      "url": "https://x.com/HYPEX/status/2128278272576553113",
-      "source": "HYPEX",
-      "date": "Thu, 03 Dec 2026 00:00:56 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-03T00:30:05.929Z"
-    },
-    {
-      "id": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-zero-chill-program",
-      "title": "Madden NFL 27 - Welcome to Zero Chill",
-      "summary": "span class=\"Typography_typography__BbhVA generated_button3__dxsoT Typography_margins__Rl7Bs\"> <div class=\"Card_card__I6XOq Card_featured__A0EYt Card_cardHoverEffectAnimated__NR_KV\" style=\"--orientation-sm:column;--orientation-md:column;--orientation-lg:row;--orientation-xl:row;--body-vertical-align-sm:start;--body-vertical-align-md:start;--body-ver",
-      "url": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-zero-chill-program",
-      "source": "Madden NFL 27 (EA)",
-      "date": "2026-12-03T00:00:00.000Z",
-      "games": [
-        "madden"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-03T00:00:00.000Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+    "https://x.com/Fortnite/status/2129233836160712751",
     "https://x.com/HYPEX/status/2129233041784758665",
     "https://fortnitenews.com/how-to-get-the-free-solid-gold-jonesy-outfit-in-fortnite/",
     "https://x.com/HYPEX/status/2129227879871365623",
@@ -2224,5 +2226,5 @@
     "https://x.com/HYPEX/status/2128870055794631025"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-05T15:16:42.864Z"
+  "collectedAt": "2026-12-05T16:04:14.777Z"
 }
