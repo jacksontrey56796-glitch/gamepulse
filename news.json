@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-06T18:00:34.996Z",
+  "updatedAt": "2026-12-06T18:50:21.212Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2129647427225571612",
+      "title": "What are your thoughts on Fortnite INFINITE Season 1 so far? List your biggest complaints, favorite things, and what you'd want Epic to cha…",
+      "summary": "What are your thoughts on Fortnite INFINITE Season 1 so far? List your biggest complaints, favorite things, and what you'd want Epic to change/nerf 👇",
+      "url": "https://x.com/HYPEX/status/2129647427225571612",
+      "source": "HYPEX",
+      "date": "Sun, 06 Dec 2026 18:41:28 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T18:50:21.212Z"
+    },
     {
       "id": "https://x.com/Fortnite/status/2129637078174753257",
       "title": "Rosie, your way ✨Unlock the highly customizable Rosie Outfit instantly with the Infinite Battle Pass, then keep leveling up for more!",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T16:52:17.485Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129250656200667161",
-      "title": "FORTNITE SERVERS ARE FIGHTING FOR THEIR LIFE ‼️",
-      "summary": "FORTNITE SERVERS ARE FIGHTING FOR THEIR LIFE ‼️",
-      "url": "https://x.com/HYPEX/status/2129250656200667161",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 16:24:50 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T16:52:17.485Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2129647427225571612",
     "https://x.com/Fortnite/status/2129637078174753257",
     "https://x.com/HYPEX/status/2129636840051519882",
     "https://x.com/Fortnite/status/2129622071668060487",
@@ -2281,14 +2282,11 @@
     "https://x.com/HYPEX/status/2129297234273636354",
     "https://x.com/HYPEX/status/2129296565353300153",
     "https://x.com/HYPEX/status/2129283299482714407",
-    "https://x.com/HYPEX/status/2129281175680143539",
-    "https://x.com/Fortnite/status/2129279639986266571",
     "http://nitter.mie.foundation/Fortnite/status/2129279639986266571#m",
     "http://nitter.mizuki.st/Fortnite/status/2129279639986266571#m",
     "http://nitter.mie.foundation/Fortnite/status/2129259647739859226#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129259647739859226#m",
-    "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer"
+    "http://nitter.mizuki.st/Fortnite/status/2129259647739859226#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-06T18:00:34.998Z"
+  "collectedAt": "2026-12-06T18:50:21.212Z"
 }
