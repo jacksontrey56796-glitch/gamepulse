@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-06T02:41:30.506Z",
+  "updatedAt": "2026-12-06T03:42:28.758Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2129406124860580047",
+      "title": "Fortnite actually cooked and this is the most innovative they've EVER been.. Seamlessly teleporting straight into another live BATTLE ROYAL…",
+      "summary": "Fortnite actually cooked and this is the most innovative they've EVER been.. Seamlessly teleporting straight into another live BATTLE ROYALE(!) match is genuinely crazy.. I've never seen any BR experiment this much and have it work this smoothly",
+      "url": "https://x.com/HYPEX/status/2129406124860580047",
+      "source": "HYPEX",
+      "date": "Sun, 06 Dec 2026 02:42:37 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T03:42:28.759Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2129404013036830922",
       "title": "added to https://fortnite.bot/map • Extraction Sites • Infinite Chests • Infinite Vaults • Infinite Towers • Guaranteed Chests (made them p…",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-04T21:26:40.436Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2128958020008972763",
-      "title": "can I get a pirate token? we added a 10x multiplier from 11:20 AM ET to 1:20 PM ET, we’re rooting for you💖",
-      "summary": "can I get a pirate token? we added a 10x multiplier from 11:20 AM ET to 1:20 PM ET, we’re rooting for you💖",
-      "url": "https://x.com/Fortnite/status/2128958020008972763",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 04 Dec 2026 21:02:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-04T22:27:57.785Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2129406124860580047",
     "https://x.com/HYPEX/status/2129404013036830922",
     "https://x.com/Fortnite/status/2129399179952975923",
     "https://x.com/HYPEX/status/2129392474737242416",
@@ -2272,7 +2273,6 @@
     "https://x.com/HYPEX/status/2129197317689368985",
     "https://x.com/HYPEX/status/2129195996433269139",
     "https://x.com/HYPEX/status/2129195096168079837",
-    "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
     "https://nitter.cf/HYPEX/status/2129021994608066665",
     "https://nitter.cf/HYPEX/status/2129003450784465046",
     "https://nitter.cf/HYPEX/status/2129003395050553438",
@@ -2283,5 +2283,5 @@
     "https://nitter.cf/HYPEX/status/2128961825354223702"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-06T02:41:30.508Z"
+  "collectedAt": "2026-12-06T03:42:28.759Z"
 }
