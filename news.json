@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:40:08.168Z",
+  "updatedAt": "2026-12-06T10:40:19.704Z",
   "stories": [
     {
       "id": "https://x.com/HYPEX/status/2129431678296916007",
@@ -16,20 +16,6 @@
       "addedAt": "2026-12-06T04:49:42.669Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129406124860580047",
-      "title": "Fortnite actually cooked and this is the most innovative they&#x27;ve EVER been.. Seamlessly teleporting straight into another live BATTLE ROYAL…",
-      "summary": "Fortnite actually cooked and this is the most innovative they've EVER been.. Seamlessly teleporting straight into another live BATTLE ROYALE(!) match is genuinely crazy.. I've never seen any BR experiment this much and have it work this smoothly",
-      "url": "https://nitter.cf/HYPEX/status/2129406124860580047",
-      "source": "HYPEX",
-      "date": "Sun, 06 Dec 2026 02:42:37 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-06T09:40:08.169Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2129406124860580047",
       "title": "Fortnite actually cooked and this is the most innovative they've EVER been.. Seamlessly teleporting straight into another live BATTLE ROYAL…",
       "summary": "Fortnite actually cooked and this is the most innovative they've EVER been.. Seamlessly teleporting straight into another live BATTLE ROYALE(!) match is genuinely crazy.. I've never seen any BR experiment this much and have it work this smoothly",
@@ -42,6 +28,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-06T03:42:28.759Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2129406124860580047",
+      "title": "Fortnite actually cooked and this is the most innovative they&#x27;ve EVER been.. Seamlessly teleporting straight into another live BATTLE ROYAL…",
+      "summary": "Fortnite actually cooked and this is the most innovative they've EVER been.. Seamlessly teleporting straight into another live BATTLE ROYALE(!) match is genuinely crazy.. I've never seen any BR experiment this much and have it work this smoothly",
+      "url": "https://nitter.cf/HYPEX/status/2129406124860580047",
+      "source": "HYPEX",
+      "date": "Sun, 06 Dec 2026 02:42:37 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T09:40:08.169Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2129404013036830922",
@@ -72,20 +72,6 @@
       "addedAt": "2026-12-06T02:41:30.508Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129392474737242416",
-      "title": "PEKORA &amp; FUBUKI&#x27;s FORTNITE SHOP RENDERS Available TOMORROW",
-      "summary": "PEKORA & FUBUKI's FORTNITE SHOP RENDERS Available TOMORROW",
-      "url": "https://nitter.cf/HYPEX/status/2129392474737242416",
-      "source": "HYPEX",
-      "date": "Sun, 06 Dec 2026 01:48:22 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-06T09:40:08.169Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2129392474737242416",
       "title": "PEKORA & FUBUKI's FORTNITE SHOP RENDERS Available TOMORROW",
       "summary": "PEKORA & FUBUKI's FORTNITE SHOP RENDERS Available TOMORROW",
@@ -100,12 +86,12 @@
       "addedAt": "2026-12-06T01:51:30.762Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129382076986368256",
-      "title": "DRAKE SPEAKS ON HIS FORTNITE COLLAB \"We&#x27;ve been working on this for a couple months and Adonis [his son] plays a lot of Fortnite, so it&#x27;s c…",
-      "summary": "DRAKE SPEAKS ON HIS FORTNITE COLLAB \"We've been working on this for a couple months and Adonis [his son] plays a lot of Fortnite, so it's cool to be able to share this moment with him, the team at Epic Games, and fans everywhere.\"",
-      "url": "https://nitter.cf/HYPEX/status/2129382076986368256",
+      "id": "https://nitter.cf/HYPEX/status/2129392474737242416",
+      "title": "PEKORA &amp; FUBUKI&#x27;s FORTNITE SHOP RENDERS Available TOMORROW",
+      "summary": "PEKORA & FUBUKI's FORTNITE SHOP RENDERS Available TOMORROW",
+      "url": "https://nitter.cf/HYPEX/status/2129392474737242416",
       "source": "HYPEX",
-      "date": "Sun, 06 Dec 2026 01:07:03 GMT",
+      "date": "Sun, 06 Dec 2026 01:48:22 GMT",
       "games": [
         "fortnite"
       ],
@@ -126,6 +112,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-06T01:51:30.762Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2129382076986368256",
+      "title": "DRAKE SPEAKS ON HIS FORTNITE COLLAB \"We&#x27;ve been working on this for a couple months and Adonis [his son] plays a lot of Fortnite, so it&#x27;s c…",
+      "summary": "DRAKE SPEAKS ON HIS FORTNITE COLLAB \"We've been working on this for a couple months and Adonis [his son] plays a lot of Fortnite, so it's cool to be able to share this moment with him, the team at Epic Games, and fans everywhere.\"",
+      "url": "https://nitter.cf/HYPEX/status/2129382076986368256",
+      "source": "HYPEX",
+      "date": "Sun, 06 Dec 2026 01:07:03 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T09:40:08.169Z"
     },
     {
       "id": "https://x.com/Fortnite/status/2129380611169415381",
@@ -212,20 +212,6 @@
       "addedAt": "2026-12-06T00:30:54.075Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129369002807878140",
-      "title": "OVER 19,000,000 PEOPLE ATTENDED THE EVENT \"Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnit…",
-      "summary": "OVER 19,000,000 PEOPLE ATTENDED THE EVENT \"Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history\"",
-      "url": "https://nitter.cf/HYPEX/status/2129369002807878140",
-      "source": "HYPEX",
-      "date": "Sun, 06 Dec 2026 00:15:06 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-06T09:40:08.169Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2129369002807878140",
       "title": "OVER 19,000,000 PEOPLE ATTENDED THE EVENT \"Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnit…",
       "summary": "OVER 19,000,000 PEOPLE ATTENDED THE EVENT \"Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history\"",
@@ -238,6 +224,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-06T00:30:54.075Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2129369002807878140",
+      "title": "OVER 19,000,000 PEOPLE ATTENDED THE EVENT \"Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnit…",
+      "summary": "OVER 19,000,000 PEOPLE ATTENDED THE EVENT \"Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history\"",
+      "url": "https://nitter.cf/HYPEX/status/2129369002807878140",
+      "source": "HYPEX",
+      "date": "Sun, 06 Dec 2026 00:15:06 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T09:40:08.169Z"
     },
     {
       "id": "https://x.com/Fortnite/status/2129368227650400569",
@@ -268,20 +268,6 @@
       "addedAt": "2026-12-05T23:44:38.182Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129358596936778040",
-      "title": "LEAKED FORTNITE SHOP TONIGHT",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT",
-      "url": "https://nitter.cf/HYPEX/status/2129358596936778040",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 23:33:45 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-06T09:40:08.169Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2129358596936778040",
       "title": "LEAKED FORTNITE SHOP TONIGHT",
       "summary": "LEAKED FORTNITE SHOP TONIGHT",
@@ -296,12 +282,12 @@
       "addedAt": "2026-12-05T23:44:38.182Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129357946606023155",
-      "title": "FORTNITE INFINITE INTERACTIVE MAP 👉 https://t.co/OSl36gQmTW Still in development (NPC icons, etc..), so let me know if you see any bugs or …",
-      "summary": "FORTNITE INFINITE INTERACTIVE MAP 👉 https://nitter.cf/t.co/OSl36gQmTW Still in development (NPC icons, etc..), so let me know if you see any bugs or want any other features in the near future.",
-      "url": "https://nitter.cf/HYPEX/status/2129357946606023155",
+      "id": "https://nitter.cf/HYPEX/status/2129358596936778040",
+      "title": "LEAKED FORTNITE SHOP TONIGHT",
+      "summary": "LEAKED FORTNITE SHOP TONIGHT",
+      "url": "https://nitter.cf/HYPEX/status/2129358596936778040",
       "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 23:31:10 GMT",
+      "date": "Sat, 05 Dec 2026 23:33:45 GMT",
       "games": [
         "fortnite"
       ],
@@ -324,12 +310,12 @@
       "addedAt": "2026-12-05T23:44:38.182Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129357330857013603",
-      "title": "Fortnite Downtime is *estimated* by Epic to end before the Shop 👉 https://t.co/8UhvX7OFd3",
-      "summary": "Fortnite Downtime is *estimated* by Epic to end before the Shop 👉 https://nitter.cf/t.co/8UhvX7OFd3",
-      "url": "https://nitter.cf/HYPEX/status/2129357330857013603",
+      "id": "https://nitter.cf/HYPEX/status/2129357946606023155",
+      "title": "FORTNITE INFINITE INTERACTIVE MAP 👉 https://t.co/OSl36gQmTW Still in development (NPC icons, etc..), so let me know if you see any bugs or …",
+      "summary": "FORTNITE INFINITE INTERACTIVE MAP 👉 https://nitter.cf/t.co/OSl36gQmTW Still in development (NPC icons, etc..), so let me know if you see any bugs or want any other features in the near future.",
+      "url": "https://nitter.cf/HYPEX/status/2129357946606023155",
       "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 23:28:43 GMT",
+      "date": "Sat, 05 Dec 2026 23:31:10 GMT",
       "games": [
         "fortnite"
       ],
@@ -352,6 +338,20 @@
       "addedAt": "2026-12-05T23:44:38.182Z"
     },
     {
+      "id": "https://nitter.cf/HYPEX/status/2129357330857013603",
+      "title": "Fortnite Downtime is *estimated* by Epic to end before the Shop 👉 https://t.co/8UhvX7OFd3",
+      "summary": "Fortnite Downtime is *estimated* by Epic to end before the Shop 👉 https://nitter.cf/t.co/8UhvX7OFd3",
+      "url": "https://nitter.cf/HYPEX/status/2129357330857013603",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 23:28:43 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T09:40:08.169Z"
+    },
+    {
       "id": "https://fortnitenews.com/patch-notes-for-fortnite-v44-00-fortnite-infinite/",
       "title": "Patch Notes for Fortnite v44.00 - Infinite Season 1",
       "summary": "The Fortnite v44.00 update is now live, launching Fortnite Infinite: Season 1 on the brand new Barrier Bay Island. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! Barrier Bay Barrier Bay is Fortnite's new Island. It&",
@@ -363,6 +363,20 @@
       ],
       "isHypex": false,
       "isLeak": false,
+      "addedAt": "2026-12-05T23:44:38.182Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2129350863403585715",
+      "title": "FORTNITE OG IS STAYING ON SEASON X UNTIL LATER 2027 Without the Zero Point or Meteor - Spotted by @PokeasyFN",
+      "summary": "FORTNITE OG IS STAYING ON SEASON X UNTIL LATER 2027 Without the Zero Point or Meteor - Spotted by @PokeasyFN",
+      "url": "https://x.com/HYPEX/status/2129350863403585715",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 23:03:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
       "addedAt": "2026-12-05T23:44:38.182Z"
     },
     {
@@ -380,20 +394,6 @@
       "addedAt": "2026-12-06T09:40:08.169Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2129350863403585715",
-      "title": "FORTNITE OG IS STAYING ON SEASON X UNTIL LATER 2027 Without the Zero Point or Meteor - Spotted by @PokeasyFN",
-      "summary": "FORTNITE OG IS STAYING ON SEASON X UNTIL LATER 2027 Without the Zero Point or Meteor - Spotted by @PokeasyFN",
-      "url": "https://x.com/HYPEX/status/2129350863403585715",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 23:03:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:44:38.182Z"
-    },
-    {
       "id": "https://www.ign.com/articles/best-deals-for-december-5-2026",
       "title": "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More",
       "summary": "Although Black Friday and Cyber Monday have passed, you can still find plenty of great deals this weekend. Today, you can save big on Nintendo Switch 2, Saros, Onimusha: Way of the Sword, Metaphor: ReFantazio, and more. Check out our top picks for Saturday, December 5, below. Save on Nintendo Switch 2 Consoles Amazon has the Nintendo Switch 2 + Mar",
@@ -405,20 +405,6 @@
       ],
       "isHypex": false,
       "isLeak": false,
-      "addedAt": "2026-12-05T23:02:00.047Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129340657953050960",
-      "title": "ALL NEW FORTNITE SKINS ADDED TODAY",
-      "summary": "ALL NEW FORTNITE SKINS ADDED TODAY",
-      "url": "https://nitter.cf/HYPEX/status/2129340657953050960",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:22:28 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
       "addedAt": "2026-12-05T23:02:00.047Z"
     },
     {
@@ -436,6 +422,20 @@
       "addedAt": "2026-12-05T23:44:38.182Z"
     },
     {
+      "id": "https://nitter.cf/HYPEX/status/2129340657953050960",
+      "title": "ALL NEW FORTNITE SKINS ADDED TODAY",
+      "summary": "ALL NEW FORTNITE SKINS ADDED TODAY",
+      "url": "https://nitter.cf/HYPEX/status/2129340657953050960",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 22:22:28 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-05T23:02:00.047Z"
+    },
+    {
       "id": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
       "title": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
       "summary": "Fortnite has broken a world record after an unbelievable 19 million players joined Drake's Out of Time concert.",
@@ -447,20 +447,6 @@
       ],
       "isHypex": false,
       "isLeak": false,
-      "addedAt": "2026-12-05T23:02:00.047Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129337308289577165",
-      "title": "SONIC x FORTNITE UEFN IS IN THE WORKS • Character Spawner device for Sonic, Shadow, Knuckles & Dr. Eggman Guard NPCs (with their Pickaxes) …",
-      "summary": "SONIC x FORTNITE UEFN IS IN THE WORKS • Character Spawner device for Sonic, Shadow, Knuckles & Dr. Eggman Guard NPCs (with their Pickaxes) • Green Hill Zone terrain, loops, bridges, props & Zone Tiles • Sonic Boosters & Springs (& Power Sneakers) still early in development, so they could add more",
-      "url": "https://nitter.cf/HYPEX/status/2129337308289577165",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:09:10 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
       "addedAt": "2026-12-05T23:02:00.047Z"
     },
     {
@@ -478,12 +464,12 @@
       "addedAt": "2026-12-05T23:44:38.182Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129335875758608701",
-      "title": "NEW FORTNITE INFINITE AR",
-      "summary": "NEW FORTNITE INFINITE AR",
-      "url": "https://nitter.cf/HYPEX/status/2129335875758608701",
+      "id": "https://nitter.cf/HYPEX/status/2129337308289577165",
+      "title": "SONIC x FORTNITE UEFN IS IN THE WORKS • Character Spawner device for Sonic, Shadow, Knuckles & Dr. Eggman Guard NPCs (with their Pickaxes) …",
+      "summary": "SONIC x FORTNITE UEFN IS IN THE WORKS • Character Spawner device for Sonic, Shadow, Knuckles & Dr. Eggman Guard NPCs (with their Pickaxes) • Green Hill Zone terrain, loops, bridges, props & Zone Tiles • Sonic Boosters & Springs (& Power Sneakers) still early in development, so they could add more",
+      "url": "https://nitter.cf/HYPEX/status/2129337308289577165",
       "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:03:28 GMT",
+      "date": "Sat, 05 Dec 2026 22:09:10 GMT",
       "games": [
         "fortnite"
       ],
@@ -506,12 +492,12 @@
       "addedAt": "2026-12-05T22:09:10.895Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129335603254993246",
-      "title": "NEW FORTNITE INFINITE DMR",
-      "summary": "NEW FORTNITE INFINITE DMR",
-      "url": "https://nitter.cf/HYPEX/status/2129335603254993246",
+      "id": "https://nitter.cf/HYPEX/status/2129335875758608701",
+      "title": "NEW FORTNITE INFINITE AR",
+      "summary": "NEW FORTNITE INFINITE AR",
+      "url": "https://nitter.cf/HYPEX/status/2129335875758608701",
       "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:02:23 GMT",
+      "date": "Sat, 05 Dec 2026 22:03:28 GMT",
       "games": [
         "fortnite"
       ],
@@ -534,12 +520,12 @@
       "addedAt": "2026-12-05T22:09:10.895Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129335394051518779",
-      "title": "NEW FORTNITE INFINITE SMG, AR &amp; PISTOL STATS",
-      "summary": "NEW FORTNITE INFINITE SMG, AR & PISTOL STATS",
-      "url": "https://nitter.cf/HYPEX/status/2129335394051518779",
+      "id": "https://nitter.cf/HYPEX/status/2129335603254993246",
+      "title": "NEW FORTNITE INFINITE DMR",
+      "summary": "NEW FORTNITE INFINITE DMR",
+      "url": "https://nitter.cf/HYPEX/status/2129335603254993246",
       "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:01:33 GMT",
+      "date": "Sat, 05 Dec 2026 22:02:23 GMT",
       "games": [
         "fortnite"
       ],
@@ -562,12 +548,12 @@
       "addedAt": "2026-12-05T22:09:10.895Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129334788255330618",
-      "title": "FORTNITE INFINITE&#x27;s SHOTGUNS STATS",
-      "summary": "FORTNITE INFINITE's SHOTGUNS STATS",
-      "url": "https://nitter.cf/HYPEX/status/2129334788255330618",
+      "id": "https://nitter.cf/HYPEX/status/2129335394051518779",
+      "title": "NEW FORTNITE INFINITE SMG, AR &amp; PISTOL STATS",
+      "summary": "NEW FORTNITE INFINITE SMG, AR & PISTOL STATS",
+      "url": "https://nitter.cf/HYPEX/status/2129335394051518779",
       "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:59:09 GMT",
+      "date": "Sat, 05 Dec 2026 22:01:33 GMT",
       "games": [
         "fortnite"
       ],
@@ -588,6 +574,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T22:09:10.895Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2129334788255330618",
+      "title": "FORTNITE INFINITE&#x27;s SHOTGUNS STATS",
+      "summary": "FORTNITE INFINITE's SHOTGUNS STATS",
+      "url": "https://nitter.cf/HYPEX/status/2129334788255330618",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 21:59:09 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-05T23:02:00.047Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2129333321037467653",
@@ -842,20 +842,6 @@
       "addedAt": "2026-12-05T21:21:41.370Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2129310981553529224",
-      "title": "RT @HYPEX (by @HYPEX): FULL FORTNITE INFINITE BATTLE PASS SHOWCASE HD QUALITY 👉 https://t.co/N4UU2EV8x2",
-      "summary": "FULL FORTNITE INFINITE BATTLE PASS SHOWCASE HD QUALITY 👉 https://nitter.cf/t.co/N4UU2EV8x2 Video",
-      "url": "https://nitter.cf/HYPEX/status/2129310981553529224",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 20:24:33 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2129310981553529224",
       "title": "FULL FORTNITE INFINITE BATTLE PASS SHOWCASE HD QUALITY 👉 https://youtu.be/L46wFyySYkY",
       "summary": "FULL FORTNITE INFINITE BATTLE PASS SHOWCASE HD QUALITY 👉 https://youtu.be/L46wFyySYkY Media",
@@ -868,6 +854,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2129310981553529224",
+      "title": "RT @HYPEX (by @HYPEX): FULL FORTNITE INFINITE BATTLE PASS SHOWCASE HD QUALITY 👉 https://t.co/N4UU2EV8x2",
+      "summary": "FULL FORTNITE INFINITE BATTLE PASS SHOWCASE HD QUALITY 👉 https://nitter.cf/t.co/N4UU2EV8x2 Video",
+      "url": "https://nitter.cf/HYPEX/status/2129310981553529224",
+      "source": "HYPEX",
+      "date": "Sat, 05 Dec 2026 20:24:33 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-05T23:02:00.047Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2129307746688508072",
@@ -2146,47 +2146,47 @@
   ],
   "newStoryIds": [
     "https://x.com/HYPEX/status/2129431678296916007",
-    "https://nitter.cf/HYPEX/status/2129406124860580047",
     "https://x.com/HYPEX/status/2129406124860580047",
+    "https://nitter.cf/HYPEX/status/2129406124860580047",
     "https://x.com/HYPEX/status/2129404013036830922",
     "https://x.com/Fortnite/status/2129399179952975923",
-    "https://nitter.cf/HYPEX/status/2129392474737242416",
     "https://x.com/HYPEX/status/2129392474737242416",
-    "https://nitter.cf/HYPEX/status/2129382076986368256",
+    "https://nitter.cf/HYPEX/status/2129392474737242416",
     "https://x.com/HYPEX/status/2129382076986368256",
+    "https://nitter.cf/HYPEX/status/2129382076986368256",
     "https://x.com/Fortnite/status/2129380611169415381",
     "https://fortnitenews.com/fortnite-infinite-every-new-sprite/",
     "https://x.com/HYPEX/status/2129375004127273124",
     "https://nitter.cf/HYPEX/status/2129373246361334213",
     "https://x.com/HYPEX/status/2129373246361334213",
     "https://fortnitenews.com/fortnite-out-of-time-live-event-recap/",
-    "https://nitter.cf/HYPEX/status/2129369002807878140",
     "https://x.com/HYPEX/status/2129369002807878140",
+    "https://nitter.cf/HYPEX/status/2129369002807878140",
     "https://x.com/Fortnite/status/2129368227650400569",
     "https://fortnitenews.com/blue-team-leader-returning-to-fortnite-as-a-crew-reward/",
-    "https://nitter.cf/HYPEX/status/2129358596936778040",
     "https://x.com/HYPEX/status/2129358596936778040",
-    "https://nitter.cf/HYPEX/status/2129357946606023155",
+    "https://nitter.cf/HYPEX/status/2129358596936778040",
     "https://x.com/HYPEX/status/2129357946606023155",
-    "https://nitter.cf/HYPEX/status/2129357330857013603",
+    "https://nitter.cf/HYPEX/status/2129357946606023155",
     "https://x.com/HYPEX/status/2129357330857013603",
+    "https://nitter.cf/HYPEX/status/2129357330857013603",
     "https://fortnitenews.com/patch-notes-for-fortnite-v44-00-fortnite-infinite/",
-    "https://nitter.cf/HYPEX/status/2129350863403585715",
     "https://x.com/HYPEX/status/2129350863403585715",
+    "https://nitter.cf/HYPEX/status/2129350863403585715",
     "https://www.ign.com/articles/best-deals-for-december-5-2026",
-    "https://nitter.cf/HYPEX/status/2129340657953050960",
     "https://x.com/HYPEX/status/2129340657953050960",
+    "https://nitter.cf/HYPEX/status/2129340657953050960",
     "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
-    "https://nitter.cf/HYPEX/status/2129337308289577165",
     "https://x.com/HYPEX/status/2129337308289577165",
-    "https://nitter.cf/HYPEX/status/2129335875758608701",
+    "https://nitter.cf/HYPEX/status/2129337308289577165",
     "https://x.com/HYPEX/status/2129335875758608701",
-    "https://nitter.cf/HYPEX/status/2129335603254993246",
+    "https://nitter.cf/HYPEX/status/2129335875758608701",
     "https://x.com/HYPEX/status/2129335603254993246",
-    "https://nitter.cf/HYPEX/status/2129335394051518779",
+    "https://nitter.cf/HYPEX/status/2129335603254993246",
     "https://x.com/HYPEX/status/2129335394051518779",
-    "https://nitter.cf/HYPEX/status/2129334788255330618",
+    "https://nitter.cf/HYPEX/status/2129335394051518779",
     "https://x.com/HYPEX/status/2129334788255330618",
+    "https://nitter.cf/HYPEX/status/2129334788255330618",
     "https://x.com/HYPEX/status/2129333321037467653",
     "https://nitter.cf/HYPEX/status/2129333321037467653",
     "https://x.com/HYPEX/status/2129331066771275784",
@@ -2205,8 +2205,8 @@
     "https://nitter.cf/HYPEX/status/2129314489724018878",
     "https://x.com/HYPEX/status/2129314152225161351",
     "https://x.com/Fortnite/status/2129312360284541047",
-    "https://nitter.cf/HYPEX/status/2129310981553529224",
     "https://x.com/HYPEX/status/2129310981553529224",
+    "https://nitter.cf/HYPEX/status/2129310981553529224",
     "https://x.com/HYPEX/status/2129307746688508072",
     "https://nitter.cf/HYPEX/status/2129307746688508072",
     "https://x.com/HYPEX/status/2129307677071151112",
@@ -2285,5 +2285,5 @@
     "https://x.com/HYPEX/status/2129195096168079837"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-06T09:40:08.169Z"
+  "collectedAt": "2026-12-06T10:40:19.706Z"
 }
