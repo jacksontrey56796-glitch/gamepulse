@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-06T03:42:28.758Z",
+  "updatedAt": "2026-12-06T04:49:42.668Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2129431678296916007",
+      "title": "added Sprite Chest locations too.. they have a 35% spawn chance good night",
+      "summary": "added Sprite Chest locations too.. they have a 35% spawn chance good night added to https://fortnite.bot/map • Extraction Sites • Infinite Chests • Infinite Vaults • Infinite Towers • Guaranteed Chests (made them purple to stand out)",
+      "url": "https://x.com/HYPEX/status/2129431678296916007",
+      "source": "HYPEX",
+      "date": "Sun, 06 Dec 2026 04:24:09 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T04:49:42.669Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2129406124860580047",
       "title": "Fortnite actually cooked and this is the most innovative they've EVER been.. Seamlessly teleporting straight into another live BATTLE ROYAL…",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-04T22:27:57.785Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2128958241216537024#m",
-      "title": "is Captain X who we think it is? lol maybe",
-      "summary": "is Captain X who we think it is? lol maybe",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2128958241216537024#m",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 04 Dec 2026 21:02:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-04T21:26:40.436Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2129431678296916007",
     "https://x.com/HYPEX/status/2129406124860580047",
     "https://x.com/HYPEX/status/2129404013036830922",
     "https://x.com/Fortnite/status/2129399179952975923",
@@ -2272,16 +2273,8 @@
     "https://x.com/HYPEX/status/2129203271910772990",
     "https://x.com/HYPEX/status/2129197317689368985",
     "https://x.com/HYPEX/status/2129195996433269139",
-    "https://x.com/HYPEX/status/2129195096168079837",
-    "https://nitter.cf/HYPEX/status/2129021994608066665",
-    "https://nitter.cf/HYPEX/status/2129003450784465046",
-    "https://nitter.cf/HYPEX/status/2129003395050553438",
-    "https://nitter.cf/HYPEX/status/2128996997168611659",
-    "https://nitter.cf/HYPEX/status/2128995519771144269",
-    "https://nitter.cf/HYPEX/status/2128989585933799764",
-    "https://nitter.cf/HYPEX/status/2128970242324107642",
-    "https://nitter.cf/HYPEX/status/2128961825354223702"
+    "https://x.com/HYPEX/status/2129195096168079837"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-06T03:42:28.759Z"
+  "collectedAt": "2026-12-06T04:49:42.669Z"
 }
