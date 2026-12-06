@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-06T12:29:23.426Z",
+  "updatedAt": "2026-12-06T13:39:07.846Z",
   "stories": [
+    {
+      "id": "https://fortnitenews.com/fortnite-breaks-live-event-player-record-with-out-of-time/",
+      "title": "Fortnite Breaks Live Event Player Record With Out of Time",
+      "summary": "Fortnite has&#xA0; revealed &#xA0;that over 19 million players made Out of Time and Drake's concert the largest live event in Fortnite history. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! The official Fortnite account shared",
+      "url": "https://fortnitenews.com/fortnite-breaks-live-event-player-record-with-out-of-time/",
+      "source": "Fortnite News",
+      "date": "Sun, 06 Dec 2026 12:52:21 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T13:39:07.847Z"
+    },
     {
       "id": "https://x.com/Fortnite/status/2129546439621820886",
       "title": "8 new Battle Pass Outfits. Our most detailed ever, and just the start of bringing this level of detail to more Outfits across Fortnite! Gif…",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T02:01:58.266Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129021994608066665",
-      "title": "DRAKE POSTS BEHIND THE SCENES OF HIS FORTNITE CONCERT TOMORROW ⌛",
-      "summary": "DRAKE POSTS BEHIND THE SCENES OF HIS FORTNITE CONCERT TOMORROW ⌛",
-      "url": "https://nitter.cf/HYPEX/status/2129021994608066665",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 01:16:13 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T04:00:41.540Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://fortnitenews.com/fortnite-breaks-live-event-player-record-with-out-of-time/",
     "https://x.com/Fortnite/status/2129546439621820886",
     "https://x.com/HYPEX/status/2129431678296916007",
     "https://x.com/HYPEX/status/2129406124860580047",
@@ -2294,5 +2295,5 @@
     "https://x.com/HYPEX/status/2129195096168079837"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-06T12:29:23.427Z"
+  "collectedAt": "2026-12-06T13:39:07.847Z"
 }
