@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-06T01:51:30.760Z",
+  "updatedAt": "2026-12-06T02:41:30.506Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2129404013036830922",
+      "title": "added to https://fortnite.bot/map • Extraction Sites • Infinite Chests • Infinite Vaults • Infinite Towers • Guaranteed Chests (made them p…",
+      "summary": "added to https://fortnite.bot/map • Extraction Sites • Infinite Chests • Infinite Vaults • Infinite Towers • Guaranteed Chests (made them purple to stand out)",
+      "url": "https://x.com/HYPEX/status/2129404013036830922",
+      "source": "HYPEX",
+      "date": "Sun, 06 Dec 2026 02:34:13 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-06T02:41:30.508Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2129399179952975923",
+      "title": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
+      "summary": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
+      "url": "https://x.com/Fortnite/status/2129399179952975923",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 02:15:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T02:41:30.508Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2129392474737242416",
       "title": "PEKORA & FUBUKI's FORTNITE SHOP RENDERS Available TOMORROW",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-04T22:27:57.785Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2128958020008972763#m",
-      "title": "can I get a pirate token? we added a 10x multiplier from 11:20 AM ET to 1:20 PM ET, we’re rooting for you💖",
-      "summary": "can I get a pirate token? we added a 10x multiplier from 11:20 AM ET to 1:20 PM ET, we’re rooting for you💖",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2128958020008972763#m",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 04 Dec 2026 21:02:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-04T21:26:40.436Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2128957840937349592",
-      "title": "what do I get for attending the event? one GUARANTEED Gold Captain Outfit you don’t own!",
-      "summary": "what do I get for attending the event? one GUARANTEED Gold Captain Outfit you don’t own!",
-      "url": "https://x.com/Fortnite/status/2128957840937349592",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 04 Dec 2026 21:01:18 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-04T22:27:57.785Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2129404013036830922",
+    "https://x.com/Fortnite/status/2129399179952975923",
     "https://x.com/HYPEX/status/2129392474737242416",
     "https://x.com/HYPEX/status/2129382076986368256",
     "https://x.com/Fortnite/status/2129380611169415381",
@@ -2271,9 +2273,7 @@
     "https://x.com/HYPEX/status/2129195996433269139",
     "https://x.com/HYPEX/status/2129195096168079837",
     "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
-    "https://x.com/HYPEX/status/2129021994608066665",
     "https://nitter.cf/HYPEX/status/2129021994608066665",
-    "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
     "https://nitter.cf/HYPEX/status/2129003450784465046",
     "https://nitter.cf/HYPEX/status/2129003395050553438",
     "https://nitter.cf/HYPEX/status/2128996997168611659",
@@ -2283,5 +2283,5 @@
     "https://nitter.cf/HYPEX/status/2128961825354223702"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-06T01:51:30.762Z"
+  "collectedAt": "2026-12-06T02:41:30.508Z"
 }
