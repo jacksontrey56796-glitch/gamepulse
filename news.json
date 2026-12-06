@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-06T16:09:29.671Z",
+  "updatedAt": "2026-12-06T17:07:16.498Z",
   "stories": [
+    {
+      "id": "https://x.com/Fortnite/status/2129622071668060487",
+      "title": "Talk about leveling up 🔥",
+      "summary": "Talk about leveling up 🔥",
+      "url": "https://x.com/Fortnite/status/2129622071668060487",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 17:00:43 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T17:07:16.499Z"
+    },
+    {
+      "id": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
+      "title": "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: &#8216;They’re Not Following Fortnite&#8217;",
+      "summary": "Art Of The Brand hosts Camille Moore and Phillip Millar feel Rockstar is missing out on the 'innovation' of selling out like other popular games",
+      "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
+      "source": "Kotaku",
+      "date": "Sun, 06 Dec 2026 16:30:16 +0000",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T17:07:16.499Z"
+    },
     {
       "id": "https://x.com/Fortnite/status/2129608656849416406",
       "title": "Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-05T16:04:14.777Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2129233836160712751",
-      "title": "Catch the final Treasure Hours from 11:20 AM - 1:20 PM ET that will have 30x Gold Outfits boosted drop rate 🪎",
-      "summary": "Catch the final Treasure Hours from 11:20 AM - 1:20 PM ET that will have 30x Gold Outfits boosted drop rate 🪎 Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2x Golden Week Boost)",
-      "url": "https://x.com/Fortnite/status/2129233836160712751",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 05 Dec 2026 15:18:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-05T16:04:14.777Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2129233836160712751#m",
-      "title": "Catch the final Treasure Hours from 11:20 AM - 1:20 PM ET that will have 30x Gold Outfits boosted drop rate 🪎",
-      "summary": "Catch the final Treasure Hours from 11:20 AM - 1:20 PM ET that will have 30x Gold Outfits boosted drop rate 🪎 Fortnite (@Fortnite) Jump in for the final Treasure Hours two hours before the Out of Time live event doors open! 🗓️ Saturday December 5 | 11:20am - 1:20pm ET 🏴‍☠️ 10x Pirate Shop Access 🚕 10x Gold Vehicles 💛 20x Gold Outfits (10x w/ 2",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2129233836160712751#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 05 Dec 2026 15:18:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T15:19:37.346Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/Fortnite/status/2129622071668060487",
+    "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
     "https://x.com/Fortnite/status/2129608656849416406",
     "https://x.com/Fortnite/status/2129592028086587641",
     "http://nitter.mie.foundation/Fortnite/status/2129592028086587641#m",
@@ -2286,14 +2288,8 @@
     "https://x.com/Fortnite/status/2129259647739859226",
     "http://nitter.mie.foundation/Fortnite/status/2129259647739859226#m",
     "http://nitter.mizuki.st/Fortnite/status/2129259647739859226#m",
-    "https://x.com/HYPEX/status/2129256392506937658",
-    "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
-    "https://fortnitenews.com/fortnite-accidentally-sells-2-700-v-bucks-for-0-08/",
-    "https://x.com/HYPEX/status/2129251873345409253",
-    "https://x.com/HYPEX/status/2129250656200667161",
-    "https://x.com/HYPEX/status/2129248655324443097",
-    "http://nitter.mie.foundation/Fortnite/status/2129233836160712751#m"
+    "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-06T16:09:29.672Z"
+  "collectedAt": "2026-12-06T17:07:16.499Z"
 }
