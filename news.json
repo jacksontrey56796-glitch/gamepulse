@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T16:36:19.305Z",
+  "updatedAt": "2026-12-07T17:35:59.615Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
+      "title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
+      "summary": "Darling, it's better, down where it's wetter. Ever since Stardew Valley launched about 10 (!) years ago, farm sims have seen something of a resurgence as player interest in the cosy genre expanded. Some, such as Atomicrops or Graveyard Keeper , endeavour to take the traditional gameplay in an innovative and weird new direction, while others like My",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
+      "source": "Nintendo Life",
+      "date": "Mon, 07 Dec 2026 17:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T17:35:59.617Z"
+    },
     {
       "id": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
       "title": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T20:22:52.864Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129302760021782645",
-      "title": "FORTNITE REWORKED VICTORY CROWNS • You can no longer carry or wear a Victory Crown this season • Picking one up now uses it immediately and…",
-      "summary": "FORTNITE REWORKED VICTORY CROWNS • You can no longer carry or wear a Victory Crown this season • Picking one up now uses it immediately and fully restores your Health & Shield",
-      "url": "https://x.com/HYPEX/status/2129302760021782645",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:51:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T21:21:41.370Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
     "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
     "https://x.com/Fortnite/status/2129961891619545547",
     "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
@@ -2178,10 +2179,8 @@
     "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
     "http://nitter.mie.foundation/Fortnite/status/2129637078174753257#m",
     "https://x.com/HYPEX/status/2129636840051519882",
-    "https://x.com/Fortnite/status/2129622071668060487",
     "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
     "http://nitter.mie.foundation/Fortnite/status/2129622071668060487#m",
-    "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
     "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
     "http://nitter.mie.foundation/Fortnite/status/2129608656849416406#m",
     "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
@@ -2189,5 +2188,5 @@
     "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-07T16:36:19.306Z"
+  "collectedAt": "2026-12-07T17:35:59.617Z"
 }
