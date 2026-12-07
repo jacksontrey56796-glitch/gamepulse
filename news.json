@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-07T15:29:06.811Z",
+  "updatedAt": "2026-12-07T16:36:19.305Z",
   "stories": [
+    {
+      "id": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+      "title": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware",
+      "summary": "Spend enough money at some Nintendo store locations and you'll even get a free gift, too",
+      "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+      "source": "Kotaku",
+      "date": "Mon, 07 Dec 2026 16:00:50 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T16:36:19.306Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2129961891619545547",
+      "title": "The new Fortnite Crew is here! ‼️Exclusive N.E.K.O out for members ✅ Bonus V-Bucks that grow with your membership 💥 XP Boosts for you AND …",
+      "summary": "The new Fortnite Crew is here! ‼️Exclusive N.E.K.O out for members ✅ Bonus V-Bucks that grow with your membership 💥 XP Boosts for you AND your squad 🔑 Music Pass, LEGO Pass, and Rocket Pass Premium, unlocked Day 1 every season",
+      "url": "https://x.com/Fortnite/status/2129961891619545547",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 07 Dec 2026 15:31:02 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T16:36:19.306Z"
+    },
     {
       "id": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
       "title": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
@@ -2072,34 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129302760021782645",
-      "title": "FORTNITE REWORKED VICTORY CROWNS • You can no longer carry or wear a Victory Crown this season • Picking one up now uses it immediately an…",
-      "summary": "FORTNITE REWORKED VICTORY CROWNS • You can no longer carry or wear a Victory Crown this season • Picking one up now uses it immediately and fully restores your Health & Shield",
-      "url": "https://nitter.cf/HYPEX/status/2129302760021782645",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:51:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T20:22:52.864Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129302410413662671",
-      "title": "FIRST-PERSON BATTLE ROYALE IS OFFICIALLY HERE • 100-player Zero Build LTM, first time ever playing Battle Royale fully in first person • Sl…",
-      "summary": "FIRST-PERSON BATTLE ROYALE IS OFFICIALLY HERE • 100-player Zero Build LTM, first time ever playing Battle Royale fully in first person • Sliding, mantling, ADS, and becoming an Infinite all carry over in first person",
-      "url": "https://x.com/HYPEX/status/2129302410413662671",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:50:29 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T21:21:41.370Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+    "https://x.com/Fortnite/status/2129961891619545547",
     "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
     "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
     "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
@@ -2180,14 +2182,12 @@
     "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
     "http://nitter.mie.foundation/Fortnite/status/2129622071668060487#m",
     "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
-    "https://x.com/Fortnite/status/2129608656849416406",
     "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
     "http://nitter.mie.foundation/Fortnite/status/2129608656849416406#m",
-    "https://x.com/Fortnite/status/2129592028086587641",
     "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
     "http://nitter.mizuki.st/Fortnite/status/2129576763043012919#m",
     "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-07T15:29:06.813Z"
+  "collectedAt": "2026-12-07T16:36:19.306Z"
 }
