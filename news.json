@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-07T14:10:07.362Z",
+  "updatedAt": "2026-12-07T15:29:06.811Z",
   "stories": [
+    {
+      "id": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
+      "title": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
+      "summary": "Nintendo's Black Friday Switch 2 bundle may be gone, but the company has now announced another holiday bundle for the console, and it's coming very soon. From December 13-19, Nintendo will offer a bundle that includes a Switch 2 and Nintendo Switch Sports Resort for $500, which is $30 off its normal price. Nintendo is offering a range of discounts ",
+      "url": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
+      "source": "GameSpot",
+      "date": "Mon, 07 Dec 2026 15:01:10 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T15:29:06.813Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
+      "title": "Nintendo Discounts Another Switch 2 Bundle Just In Time For Christmas (US)",
+      "summary": "Select games have also been discounted. Nintendo has announced that it is discounting another Switch 2 console bundle in the US ahead of Christmas. This time, you can save $30 on the Nintendo Switch 2 + Nintendo Switch Sports Resort bundle, with retailers selling it for $499.99 . With a suggested retail price of $529.99, Nintendo states that this i",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
+      "source": "Nintendo Life",
+      "date": "Mon, 07 Dec 2026 14:30:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T15:29:06.813Z"
+    },
+    {
+      "id": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
+      "title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
+      "summary": "Epic Games CEO Tim Sweeney has responded to a rumor that the Fortnite studio is planning to change its pro-AI stance for game development, saying that's not true whatsoever. He made these comments as more people speak out to voice their displeasure with Epic's stance on AI. At the same time, Fortnite just hit an all-time peak concurrent player coun",
+      "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
+      "source": "GameSpot",
+      "date": "Mon, 07 Dec 2026 14:05:19 +0000",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T15:29:06.813Z"
+    },
     {
       "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work",
       "title": "Review: Mouse Work (Switch 2) - Co-Op Or Solo, This Mouse Mode Cheesefest Oozes Charm",
@@ -18,7 +60,7 @@
     {
       "id": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
       "title": "As New Fortnite Skins Slammed With AI Accusations, Tim Sweeney Says Tough Sh*t",
-      "summary": "'Epic is all in on AI' said the boss in response to the suggestion it might not be helping",
+      "summary": "'Epic is all in on AI,' said the boss in response to the suggestion it might not be helping",
       "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
       "source": "Kotaku",
       "date": "Mon, 07 Dec 2026 13:33:05 +0000",
@@ -42,6 +84,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-07T14:10:07.363Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2129924012373668158",
+      "title": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home.",
+      "summary": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home. Media",
+      "url": "https://x.com/Fortnite/status/2129924012373668158",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 07 Dec 2026 13:00:31 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T15:29:06.813Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2129924012373668158#m",
@@ -156,20 +212,6 @@
       "addedAt": "2026-12-07T01:12:28.658Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129731392766681231#m",
-      "title": "INCOMING 🥕 Shirakami Fubuki and Usada Pekora have entered the Shop! The vehicle decal drops on the 17th 💨",
-      "summary": "INCOMING 🥕 Shirakami Fubuki and Usada Pekora have entered the Shop! The vehicle decal drops on the 17th 💨 Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129731392766681231#m",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 07 Dec 2026 00:15:07 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129731392766681231",
       "title": "INCOMING 🥕 Shirakami Fubuki and Usada Pekora have entered the Shop! The vehicle decal drops on the 17th 💨",
       "summary": "INCOMING 🥕 Shirakami Fubuki and Usada Pekora have entered the Shop! The vehicle decal drops on the 17th 💨 Media",
@@ -182,6 +224,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-07T01:12:28.658Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129731392766681231#m",
+      "title": "INCOMING 🥕 Shirakami Fubuki and Usada Pekora have entered the Shop! The vehicle decal drops on the 17th 💨",
+      "summary": "INCOMING 🥕 Shirakami Fubuki and Usada Pekora have entered the Shop! The vehicle decal drops on the 17th 💨 Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129731392766681231#m",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 07 Dec 2026 00:15:07 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2129728780360896735",
@@ -240,20 +296,6 @@
       "addedAt": "2026-12-07T00:04:12.369Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129697441540895118#m",
-      "title": "It can only mean one thing. Drake’s Hotline Bling Emote is now in the Shop.",
-      "summary": "It can only mean one thing. Drake’s Hotline Bling Emote is now in the Shop. Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129697441540895118#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 22:00:12 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129697441540895118",
       "title": "It can only mean one thing. Drake’s Hotline Bling Emote is now in the Shop.",
       "summary": "It can only mean one thing. Drake’s Hotline Bling Emote is now in the Shop. Media",
@@ -266,6 +308,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T22:23:41.202Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129697441540895118#m",
+      "title": "It can only mean one thing. Drake’s Hotline Bling Emote is now in the Shop.",
+      "summary": "It can only mean one thing. Drake’s Hotline Bling Emote is now in the Shop. Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129697441540895118#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 22:00:12 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2129693488342077846",
@@ -324,20 +380,6 @@
       "addedAt": "2026-12-06T18:50:21.212Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
-      "title": "Rosie, your way ✨Unlock the highly customizable Rosie Outfit instantly with the Infinite Battle Pass, then keep leveling up for more!",
-      "summary": "Rosie, your way ✨Unlock the highly customizable Rosie Outfit instantly with the Infinite Battle Pass, then keep leveling up for more!",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 18:00:20 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129637078174753257",
       "title": "Rosie, your way ✨Unlock the highly customizable Rosie Outfit instantly with the Infinite Battle Pass, then keep leveling up for more!",
       "summary": "Rosie, your way ✨Unlock the highly customizable Rosie Outfit instantly with the Infinite Battle Pass, then keep leveling up for more!",
@@ -350,6 +392,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T18:00:34.998Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
+      "title": "Rosie, your way ✨Unlock the highly customizable Rosie Outfit instantly with the Infinite Battle Pass, then keep leveling up for more!",
+      "summary": "Rosie, your way ✨Unlock the highly customizable Rosie Outfit instantly with the Infinite Battle Pass, then keep leveling up for more!",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 18:00:20 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129637078174753257#m",
@@ -380,20 +436,6 @@
       "addedAt": "2026-12-06T18:00:34.998Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
-      "title": "Talk about leveling up 🔥",
-      "summary": "Talk about leveling up 🔥",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 17:00:43 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129622071668060487",
       "title": "Talk about leveling up 🔥",
       "summary": "Talk about leveling up 🔥",
@@ -406,6 +448,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T17:07:16.499Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
+      "title": "Talk about leveling up 🔥",
+      "summary": "Talk about leveling up 🔥",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 17:00:43 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129622071668060487#m",
@@ -436,20 +492,6 @@
       "addedAt": "2026-12-06T17:07:16.499Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
-      "title": "Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
-      "summary": "Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 16:07:24 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129608656849416406",
       "title": "Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
       "summary": "Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
@@ -462,6 +504,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T16:09:29.672Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
+      "title": "Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
+      "summary": "Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 16:07:24 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129608656849416406#m",
@@ -478,20 +534,6 @@
       "addedAt": "2026-12-06T19:40:07.347Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
-      "title": "Bigger benefits for the longer you stay. This is the new Fortnite Crew.",
-      "summary": "Bigger benefits for the longer you stay. This is the new Fortnite Crew. Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 15:01:20 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129592028086587641",
       "title": "Bigger benefits for the longer you stay. This is the new Fortnite Crew.",
       "summary": "Bigger benefits for the longer you stay. This is the new Fortnite Crew. Media",
@@ -504,6 +546,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T16:09:29.672Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
+      "title": "Bigger benefits for the longer you stay. This is the new Fortnite Crew.",
+      "summary": "Bigger benefits for the longer you stay. This is the new Fortnite Crew. Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 15:01:20 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129592028086587641#m",
@@ -548,20 +604,6 @@
       "addedAt": "2026-12-06T14:30:56.294Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129576763043012919#m",
-      "title": "POV: It’s actually your POV",
-      "summary": "POV: It’s actually your POV Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129576763043012919#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 14:00:40 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129576763043012919",
       "title": "POV: It’s actually your POV",
       "summary": "POV: It’s actually your POV Media",
@@ -574,6 +616,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T14:30:56.294Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129576763043012919#m",
+      "title": "POV: It’s actually your POV",
+      "summary": "POV: It’s actually your POV Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129576763043012919#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 14:00:40 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129576763043012919#m",
@@ -618,20 +674,6 @@
       "addedAt": "2026-12-06T13:39:07.847Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m",
-      "title": "8 new Battle Pass Outfits. Our most detailed ever, and just the start of bringing this level of detail to more Outfits across Fortnite! Gift the Battle Pass to a pal and you both get Wall Warden Peely 🍌",
-      "summary": "8 new Battle Pass Outfits. Our most detailed ever, and just the start of bringing this level of detail to more Outfits across Fortnite! Gift the Battle Pass to a pal and you both get Wall Warden Peely 🍌",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 12:00:10 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129546439621820886",
       "title": "8 new Battle Pass Outfits. Our most detailed ever, and just the start of bringing this level of detail to more Outfits across Fortnite! Gif…",
       "summary": "8 new Battle Pass Outfits. Our most detailed ever, and just the start of bringing this level of detail to more Outfits across Fortnite! Gift the Battle Pass to a pal and you both get Wall Warden Peely 🍌",
@@ -644,6 +686,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T12:29:23.427Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m",
+      "title": "8 new Battle Pass Outfits. Our most detailed ever, and just the start of bringing this level of detail to more Outfits across Fortnite! Gift the Battle Pass to a pal and you both get Wall Warden Peely 🍌",
+      "summary": "8 new Battle Pass Outfits. Our most detailed ever, and just the start of bringing this level of detail to more Outfits across Fortnite! Gift the Battle Pass to a pal and you both get Wall Warden Peely 🍌",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 12:00:10 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T14:10:07.363Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129546439621820886#m",
@@ -716,20 +772,6 @@
       "addedAt": "2026-12-06T02:41:30.508Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129399179952975923#m",
-      "title": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
-      "summary": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129399179952975923#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 02:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T11:37:15.274Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129399179952975923",
       "title": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
       "summary": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
@@ -742,6 +784,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T02:41:30.508Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129399179952975923#m",
+      "title": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
+      "summary": "You’ve heard of Elf on the Shelf, now get ready for… The Elf on the Shelf (in Fortnite). Available now! 🎁",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129399179952975923#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 02:15:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T11:37:15.274Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129399179952975923#m",
@@ -814,20 +870,6 @@
       "addedAt": "2026-12-06T09:40:08.169Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129380611169415381#m",
-      "title": "Game time. Drizzy Drake has officially landed in Fortnite.",
-      "summary": "Game time. Drizzy Drake has officially landed in Fortnite.",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129380611169415381#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 01:01:14 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T11:37:15.274Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129380611169415381",
       "title": "Game time. Drizzy Drake has officially landed in Fortnite.",
       "summary": "Game time. Drizzy Drake has officially landed in Fortnite.",
@@ -840,6 +882,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T01:51:30.762Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129380611169415381#m",
+      "title": "Game time. Drizzy Drake has officially landed in Fortnite.",
+      "summary": "Game time. Drizzy Drake has officially landed in Fortnite.",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129380611169415381#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 01:01:14 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T11:37:15.274Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129380611169415381#m",
@@ -982,20 +1038,6 @@
       "addedAt": "2026-12-06T09:40:08.169Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129368227650400569#m",
-      "title": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
-      "summary": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129368227650400569#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 00:12:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T11:37:15.274Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129368227650400569",
       "title": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breakin…",
       "summary": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
@@ -1008,6 +1050,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T00:30:54.075Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129368227650400569#m",
+      "title": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
+      "summary": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129368227650400569#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 06 Dec 2026 00:12:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T11:37:15.274Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129368227650400569#m",
@@ -1598,20 +1654,6 @@
       "addedAt": "2026-12-05T21:21:41.370Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129312360284541047#m",
-      "title": "A new Battle Pass built for an Infinite being 🏆 Win a Victory Royale, become an Infinite, and drop straight into a live match with the loadout you just won with!",
-      "summary": "A new Battle Pass built for an Infinite being 🏆 Win a Victory Royale, become an Infinite, and drop straight into a live match with the loadout you just won with!",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129312360284541047#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 05 Dec 2026 20:30:02 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T11:37:15.274Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129312360284541047",
       "title": "A new Battle Pass built for an Infinite being 🏆 Win a Victory Royale, become an Infinite, and drop straight into a live match with the loa…",
       "summary": "A new Battle Pass built for an Infinite being 🏆 Win a Victory Royale, become an Infinite, and drop straight into a live match with the loadout you just won with!",
@@ -1624,6 +1666,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-05T21:21:41.370Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129312360284541047#m",
+      "title": "A new Battle Pass built for an Infinite being 🏆 Win a Victory Royale, become an Infinite, and drop straight into a live match with the loadout you just won with!",
+      "summary": "A new Battle Pass built for an Infinite being 🏆 Win a Victory Royale, become an Infinite, and drop straight into a live match with the loadout you just won with!",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129312360284541047#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 05 Dec 2026 20:30:02 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T11:37:15.274Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129312360284541047#m",
@@ -1850,20 +1906,6 @@
       "addedAt": "2026-12-05T20:22:52.864Z"
     },
     {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129304883396530233#m",
-      "title": "The next era of Battle Royale.",
-      "summary": "The next era of Battle Royale.",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129304883396530233#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 05 Dec 2026 20:00:19 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T11:37:15.274Z"
-    },
-    {
       "id": "https://x.com/Fortnite/status/2129304883396530233",
       "title": "The next era of Battle Royale.",
       "summary": "The next era of Battle Royale.",
@@ -1876,6 +1918,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-05T20:22:52.864Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2129304883396530233#m",
+      "title": "The next era of Battle Royale.",
+      "summary": "The next era of Battle Royale.",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2129304883396530233#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 05 Dec 2026 20:00:19 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-06T11:37:15.274Z"
     },
     {
       "id": "http://nitter.mie.foundation/Fortnite/status/2129304883396530233#m",
@@ -2044,62 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129302410413662671",
-      "title": "FIRST-PERSON BATTLE ROYALE IS OFFICIALLY HERE • 100-player Zero Build LTM, first time ever playing Battle Royale fully in first person • S…",
-      "summary": "FIRST-PERSON BATTLE ROYALE IS OFFICIALLY HERE • 100-player Zero Build LTM, first time ever playing Battle Royale fully in first person • Sliding, mantling, ADS, and becoming an Infinite all carry over in first person",
-      "url": "https://nitter.cf/HYPEX/status/2129302410413662671",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:50:29 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T20:22:52.864Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129302141332295778",
-      "title": "FORTNITE HEALS UPDATE • Mini Shields are no longer capped at 50 Shield • Bandages are no longer capped at 75 Health",
-      "summary": "FORTNITE HEALS UPDATE • Mini Shields are no longer capped at 50 Shield • Bandages are no longer capped at 75 Health",
-      "url": "https://x.com/HYPEX/status/2129302141332295778",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:49:25 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129302141332295778",
-      "title": "FORTNITE HEALS UPDATE • Mini Shields are no longer capped at 50 Shield • Bandages are no longer capped at 75 Health",
-      "summary": "FORTNITE HEALS UPDATE • Mini Shields are no longer capped at 50 Shield • Bandages are no longer capped at 75 Health",
-      "url": "https://nitter.cf/HYPEX/status/2129302141332295778",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:49:25 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T20:22:52.864Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129301189992866155",
-      "title": "FORTNITE INFINITE POI IMAGES",
-      "summary": "FORTNITE INFINITE POI IMAGES",
-      "url": "https://x.com/HYPEX/status/2129301189992866155",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:45:38 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T21:21:41.370Z"
     }
   ],
   "sourceStatus": [
@@ -2145,9 +2145,13 @@
     }
   ],
   "newStoryIds": [
+    "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
+    "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
+    "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work",
     "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
     "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-update-improves-switch-2-performance-here-are-the-full-patch-notes",
+    "https://x.com/Fortnite/status/2129924012373668158",
     "http://nitter.mizuki.st/Fortnite/status/2129924012373668158#m",
     "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
     "https://www.ign.com/articles/pokemon-tcg-30th-celebration-mini-tins-amazon-restock",
@@ -2156,47 +2160,34 @@
     "https://x.com/HYPEX/status/2129760465257648186",
     "https://x.com/HYPEX/status/2129755669578346660",
     "https://x.com/FNBRunderground/status/2129739022524412093",
-    "http://nitter.mizuki.st/Fortnite/status/2129731392766681231#m",
     "https://x.com/Fortnite/status/2129731392766681231",
+    "http://nitter.mizuki.st/Fortnite/status/2129731392766681231#m",
     "https://x.com/HYPEX/status/2129728780360896735",
     "https://x.com/HYPEX/status/2129728320530952192",
     "https://x.com/HYPEX/status/2129720854942724240",
     "https://x.com/HYPEX/status/2129720646519144481",
-    "http://nitter.mizuki.st/Fortnite/status/2129697441540895118#m",
     "https://x.com/Fortnite/status/2129697441540895118",
+    "http://nitter.mizuki.st/Fortnite/status/2129697441540895118#m",
     "https://x.com/HYPEX/status/2129693488342077846",
     "https://x.com/HYPEX/status/2129685070189375571",
     "https://www.ign.com/articles/best-deals-for-december-6-2026",
     "https://x.com/HYPEX/status/2129647427225571612",
-    "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
     "https://x.com/Fortnite/status/2129637078174753257",
+    "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
     "http://nitter.mie.foundation/Fortnite/status/2129637078174753257#m",
     "https://x.com/HYPEX/status/2129636840051519882",
-    "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
     "https://x.com/Fortnite/status/2129622071668060487",
+    "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
     "http://nitter.mie.foundation/Fortnite/status/2129622071668060487#m",
     "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
-    "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
     "https://x.com/Fortnite/status/2129608656849416406",
+    "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
     "http://nitter.mie.foundation/Fortnite/status/2129608656849416406#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
     "https://x.com/Fortnite/status/2129592028086587641",
-    "http://nitter.mie.foundation/Fortnite/status/2129592028086587641#m",
-    "https://x.com/HYPEX/status/2129578274426605936",
-    "https://x.com/HYPEX/status/2129577107768647931",
+    "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
     "http://nitter.mizuki.st/Fortnite/status/2129576763043012919#m",
-    "https://x.com/Fortnite/status/2129576763043012919",
-    "http://nitter.mie.foundation/Fortnite/status/2129576763043012919#m",
-    "https://x.com/HYPEX/status/2129576665734938855",
-    "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129546439621820886#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129399179952975923#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129380611169415381#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129377977175785860#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129368227650400569#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129312360284541047#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129304883396530233#m"
+    "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-07T14:10:07.363Z"
+  "collectedAt": "2026-12-07T15:29:06.813Z"
 }
