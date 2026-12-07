@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T09:30:40.894Z",
+  "updatedAt": "2026-12-07T10:47:32.655Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2",
+      "title": "Atlus Nearly Gave Up On Porting Persona 4 Revival To The Switch 2",
+      "summary": "Devs explain why it's arriving later. If you're anything like us, then chances are you were up in arms regarding the apparent lack of Persona 4 Revival on Switch 2 after its initial announcement. Thankfully, the remake is coming to Nintendo's latest console after all, but it seems the process hasn't been easy for developer Atlus. In fact, the compa",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2",
+      "source": "Nintendo Life",
+      "date": "Mon, 07 Dec 2026 10:15:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T10:47:32.656Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2129760465257648186",
       "title": "Everyone reply with what u want me to talk about.. I will wake up tomorrow and tweet the biggest community concerns in 1 tweet tagging Fort…",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129297234273636354",
-      "title": "FORTNITE JONESY CRYING TO DRAKE 😭",
-      "summary": "FORTNITE JONESY CRYING TO DRAKE 😭 Media",
-      "url": "https://x.com/HYPEX/status/2129297234273636354",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:29:55 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T19:30:23.550Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2",
     "https://x.com/HYPEX/status/2129760465257648186",
     "https://x.com/HYPEX/status/2129755669578346660",
     "https://x.com/FNBRunderground/status/2129739022524412093",
@@ -2176,28 +2177,19 @@
     "https://fortnitenews.com/fortnite-breaks-live-event-player-record-with-out-of-time/",
     "https://x.com/Fortnite/status/2129546439621820886",
     "http://nitter.mie.foundation/Fortnite/status/2129546439621820886#m",
-    "https://nitter.cf/HYPEX/status/2129406124860580047",
     "http://nitter.mie.foundation/Fortnite/status/2129399179952975923#m",
     "http://nitter.mizuki.st/Fortnite/status/2129399179952975923#m",
-    "https://nitter.cf/HYPEX/status/2129392474737242416",
-    "https://nitter.cf/HYPEX/status/2129382076986368256",
     "http://nitter.mie.foundation/Fortnite/status/2129380611169415381#m",
     "http://nitter.mizuki.st/Fortnite/status/2129380611169415381#m",
     "http://nitter.mie.foundation/Fortnite/status/2129377977175785860#m",
     "http://nitter.mizuki.st/Fortnite/status/2129377977175785860#m",
-    "https://nitter.cf/HYPEX/status/2129373246361334213",
-    "https://nitter.cf/HYPEX/status/2129369002807878140",
     "http://nitter.mie.foundation/Fortnite/status/2129368227650400569#m",
     "http://nitter.mizuki.st/Fortnite/status/2129368227650400569#m",
-    "https://nitter.cf/HYPEX/status/2129358596936778040",
-    "https://nitter.cf/HYPEX/status/2129357946606023155",
-    "https://nitter.cf/HYPEX/status/2129357330857013603",
-    "https://nitter.cf/HYPEX/status/2129350863403585715",
     "http://nitter.mie.foundation/Fortnite/status/2129312360284541047#m",
     "http://nitter.mizuki.st/Fortnite/status/2129312360284541047#m",
     "http://nitter.mie.foundation/Fortnite/status/2129304883396530233#m",
     "http://nitter.mizuki.st/Fortnite/status/2129304883396530233#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-07T09:30:40.895Z"
+  "collectedAt": "2026-12-07T10:47:32.656Z"
 }
