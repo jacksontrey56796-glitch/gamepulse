@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-07T17:35:59.615Z",
+  "updatedAt": "2026-12-07T18:34:08.429Z",
   "stories": [
+    {
+      "id": "https://fortnitenews.com/tim-sweeney-says-epic-is-all-in-on-ai/",
+      "title": "Tim Sweeney Says Epic is All in on AI",
+      "summary": "Epic Games CEO Tim Sweeney has responded to the backlash over AI in Fortnite Infinite, saying Epic is \"all in on AI\". &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! Since Fortnite Infinite Season 1 launched on",
+      "url": "https://fortnitenews.com/tim-sweeney-says-epic-is-all-in-on-ai/",
+      "source": "Fortnite News",
+      "date": "Mon, 07 Dec 2026 18:18:35 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T18:34:08.430Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2129998098244251956",
+      "title": "Double the XP. Double the Dust. ♾️ Mastery Monday is on, with boosted Sprite Chests and more Sprites to find.",
+      "summary": "Double the XP. Double the Dust. ♾️ Mastery Monday is on, with boosted Sprite Chests and more Sprites to find. Start the new season strong: Mastery Monday is here tomorrow. ♾️ Earn 2x Sprite XP and Dust and crack open boosted Sprite Chests.",
+      "url": "https://x.com/Fortnite/status/2129998098244251956",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 07 Dec 2026 17:54:54 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T18:34:08.430Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+      "title": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
+      "summary": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
+      "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+      "source": "IGN Games",
+      "date": "Mon, 7 Dec 2026 17:24:38 +0000",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T18:34:08.430Z"
+    },
     {
       "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
       "title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
@@ -2058,48 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129303235618070793",
-      "title": "DRAKE&#x27;s FORTNITE SKINS • ICEMAN • FOR ALL THE DOGS • VIEWS [VIA @ShiinaBR &amp; @FNBRintel]",
-      "summary": "DRAKE's FORTNITE SKINS • ICEMAN • FOR ALL THE DOGS • VIEWS [VIA @ShiinaBR & @FNBRintel]",
-      "url": "https://nitter.cf/HYPEX/status/2129303235618070793",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:53:46 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T20:22:52.864Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129302961197093276",
-      "title": "HUGE FORTNITE PERFORMANCE UPDATE (PC) • Switch rendering mode in Video settings without restarting the game • Advanced Shader Delivery: dow…",
-      "summary": "HUGE FORTNITE PERFORMANCE UPDATE (PC) • Switch rendering mode in Video settings without restarting the game • Advanced Shader Delivery: downloads ready-made shaders for less compiling and lower CPU load (especially with Nanite & Lumen, rolling out to select devices first) • Lower CPU usage when using DX12 on Windows • Active keyboard layout (AZERTY",
-      "url": "https://x.com/HYPEX/status/2129302961197093276",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:52:41 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129302961197093276",
-      "title": "HUGE FORTNITE PERFORMANCE UPDATE (PC) • Switch rendering mode in Video settings without restarting the game • Advanced Shader Delivery: do…",
-      "summary": "HUGE FORTNITE PERFORMANCE UPDATE (PC) • Switch rendering mode in Video settings without restarting the game • Advanced Shader Delivery: downloads ready-made shaders for less compiling and lower CPU load (especially with Nanite & Lumen, rolling out to select devices first) • Lower CPU usage when using DX12 on Windows • Active keyboard layout (AZERTY",
-      "url": "https://nitter.cf/HYPEX/status/2129302961197093276",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 19:52:41 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T20:22:52.864Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,9 @@
     }
   ],
   "newStoryIds": [
+    "https://fortnitenews.com/tim-sweeney-says-epic-is-all-in-on-ai/",
+    "https://x.com/Fortnite/status/2129998098244251956",
+    "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
     "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
     "https://x.com/Fortnite/status/2129961891619545547",
@@ -2175,10 +2178,8 @@
     "https://x.com/HYPEX/status/2129685070189375571",
     "https://www.ign.com/articles/best-deals-for-december-6-2026",
     "https://x.com/HYPEX/status/2129647427225571612",
-    "https://x.com/Fortnite/status/2129637078174753257",
     "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
     "http://nitter.mie.foundation/Fortnite/status/2129637078174753257#m",
-    "https://x.com/HYPEX/status/2129636840051519882",
     "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
     "http://nitter.mie.foundation/Fortnite/status/2129622071668060487#m",
     "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
@@ -2188,5 +2189,5 @@
     "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-07T17:35:59.617Z"
+  "collectedAt": "2026-12-07T18:34:08.430Z"
 }
