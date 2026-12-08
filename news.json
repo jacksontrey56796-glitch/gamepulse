@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T10:35:01.091Z",
+  "updatedAt": "2026-12-08T11:34:09.370Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser",
+      "title": "Upcoming Pokémon TCG Movie Continues To Look Weird And Wonderful In New Teaser",
+      "summary": "Mimikyute! Back at the World Championships closing ceremony in August, TPC shared our first look at Pokémon Wild Card , an upcoming animated movie based on the Trading Card Game. It was only a brief peek at what was to come at the time, but today the studio has shared another 30-second teaser for the 2027 film, and it looks... mysterious. Read the ",
+      "url": "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser",
+      "source": "Nintendo Life",
+      "date": "Tue, 08 Dec 2026 11:30:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-08T11:34:09.372Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed",
       "title": "Metroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129322671972184107",
-      "title": "FORTNITE INFINITE SPRITES BATCH 1",
-      "summary": "FORTNITE INFINITE SPRITES BATCH 1",
-      "url": "https://nitter.cf/HYPEX/status/2129322671972184107",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:11:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser",
     "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed",
     "https://www.nintendolife.com/news/2026/12/nintendo-musics-personalised-2026-year-in-review-is-now-live",
     "https://x.com/HYPEX/status/2130093557528875343",
@@ -2182,7 +2183,6 @@
     "http://nitter.mizuki.st/Fortnite/status/2129924012373668158#m",
     "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
     "https://www.ign.com/articles/pokemon-tcg-30th-celebration-mini-tins-amazon-restock",
-    "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2",
     "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
     "https://nitter.cf/HYPEX/status/2129760465257648186",
     "https://nitter.cf/HYPEX/status/2129755669578346660",
@@ -2206,5 +2206,5 @@
     "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T10:35:01.092Z"
+  "collectedAt": "2026-12-08T11:34:09.372Z"
 }
