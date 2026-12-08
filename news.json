@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-08T20:27:50.838Z",
+  "updatedAt": "2026-12-08T21:25:10.231Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2130409233774432410",
+      "title": "Fortnite has \"an exciting\" announcement at The Game Awards on December 10",
+      "summary": "Fortnite has \"an exciting\" announcement at The Game Awards on December 10",
+      "url": "https://x.com/HYPEX/status/2130409233774432410",
+      "source": "HYPEX",
+      "date": "Tue, 08 Dec 2026 21:08:37 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-08T21:25:10.232Z"
+    },
+    {
+      "id": "https://x.com/thegameawards/status/2130407066992865531",
+      "title": "The next era of Battle Royale continues. Join us on Thursday for an exciting announcement from @Fortnite #TheGameAwards",
+      "summary": "The next era of Battle Royale continues. Join us on Thursday for an exciting announcement from @Fortnite #TheGameAwards",
+      "url": "https://x.com/thegameawards/status/2130407066992865531",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 08 Dec 2026 21:00:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-08T21:25:10.232Z"
+    },
     {
       "id": "https://fortnitenews.com/how-to-get-the-free-doomsday-accessories-in-fortnite/",
       "title": "How to Get the Free Doomsday Accessories in Fortnite",
@@ -2072,34 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T23:02:00.047Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129335603254993246",
-      "title": "NEW FORTNITE INFINITE DMR",
-      "summary": "NEW FORTNITE INFINITE DMR",
-      "url": "https://x.com/HYPEX/status/2129335603254993246",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:02:23 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T22:09:10.895Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129335603254993246",
-      "title": "NEW FORTNITE INFINITE DMR",
-      "summary": "NEW FORTNITE INFINITE DMR",
-      "url": "https://nitter.cf/HYPEX/status/2129335603254993246",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:02:23 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2130409233774432410",
+    "https://x.com/thegameawards/status/2130407066992865531",
     "https://fortnitenews.com/how-to-get-the-free-doomsday-accessories-in-fortnite/",
     "https://x.com/Fortnite/status/2130392156007518212",
     "https://fortnitenews.com/kung-fu-panda-coming-to-fortnite/",
@@ -2170,25 +2172,19 @@
     "https://fortnitenews.com/fortnite-limits-infinite-team-invasions-in-solo-duos/",
     "https://x.com/HYPEX/status/2130055988531331080",
     "https://nitter.cf/HYPEX/status/2130055988531331080",
-    "https://x.com/HYPEX/status/2130043514075619632",
     "https://nitter.cf/HYPEX/status/2130043514075619632",
     "https://nitter.cf/HYPEX/status/2130009756983316908",
-    "http://nitter.mie.foundation/Fortnite/status/2129998098244251956#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129961891619545547#m",
-    "http://nitter.mie.foundation/Fortnite/status/2129924012373668158#m",
     "https://nitter.cf/HYPEX/status/2129760465257648186",
     "https://nitter.cf/HYPEX/status/2129755669578346660",
     "https://nitter.cf/FNBRunderground/status/2129739022524412093",
-    "http://nitter.mie.foundation/Fortnite/status/2129731392766681231#m",
     "https://nitter.cf/HYPEX/status/2129728320530952192",
     "https://nitter.cf/HYPEX/status/2129720854942724240",
     "https://nitter.cf/HYPEX/status/2129720646519144481",
-    "http://nitter.mie.foundation/Fortnite/status/2129697441540895118#m",
     "https://nitter.cf/HYPEX/status/2129693488342077846",
     "https://nitter.cf/HYPEX/status/2129685070189375571",
     "https://nitter.cf/HYPEX/status/2129647427225571612",
     "https://nitter.cf/HYPEX/status/2129636840051519882"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T20:27:50.839Z"
+  "collectedAt": "2026-12-08T21:25:10.232Z"
 }
