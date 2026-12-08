@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T15:03:41.763Z",
+  "updatedAt": "2026-12-08T16:06:23.747Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
+      "title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
+      "summary": "Not a hella lot to get excited about. Scale is something that video games have long been obsessed with, in terms of the size of their open worlds and the voluminousness of their content, but it does seem an underutilised concept when it comes to the main character being either very big or very small. Ant-Man, with his ability to be either, would pr",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
+      "source": "Nintendo Life",
+      "date": "Tue, 08 Dec 2026 15:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-08T16:06:23.748Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2130303064968135030",
       "title": "KUNG FU PANDA x FORTNITE OFFICIAL REVEAL • Po • Tigress • Tai Lung / Kai • Master Shifu Sidekick",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T23:02:00.047Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129323856582299818",
-      "title": "DRAKE x FORTNITE EMOTES • HOTLINE BLING • BURNING BRIDGES",
-      "summary": "DRAKE x FORTNITE EMOTES • HOTLINE BLING • BURNING BRIDGES Media",
-      "url": "https://x.com/HYPEX/status/2129323856582299818",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:15:42 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T21:21:41.370Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
     "https://x.com/HYPEX/status/2130303064968135030",
     "https://www.nintendolife.com/news/2026/12/despite-being-invite-only-zelda-playable-and-electric-ocarinas-sell-out-in-minutes-europe",
     "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
@@ -2176,10 +2177,6 @@
     "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
     "https://x.com/Fortnite/status/2129961891619545547",
     "http://nitter.mie.foundation/Fortnite/status/2129961891619545547#m",
-    "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
-    "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
-    "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
-    "https://x.com/Fortnite/status/2129924012373668158",
     "http://nitter.mie.foundation/Fortnite/status/2129924012373668158#m",
     "https://nitter.cf/HYPEX/status/2129760465257648186",
     "https://nitter.cf/HYPEX/status/2129755669578346660",
@@ -2195,5 +2192,5 @@
     "https://nitter.cf/HYPEX/status/2129636840051519882"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T15:03:41.764Z"
+  "collectedAt": "2026-12-08T16:06:23.748Z"
 }
