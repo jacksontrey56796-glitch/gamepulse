@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T14:00:05.916Z",
+  "updatedAt": "2026-12-08T15:03:41.763Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2130303064968135030",
+      "title": "KUNG FU PANDA x FORTNITE OFFICIAL REVEAL • Po • Tigress • Tai Lung / Kai • Master Shifu Sidekick",
+      "summary": "KUNG FU PANDA x FORTNITE OFFICIAL REVEAL • Po • Tigress • Tai Lung / Kai • Master Shifu Sidekick",
+      "url": "https://x.com/HYPEX/status/2130303064968135030",
+      "source": "HYPEX",
+      "date": "Tue, 08 Dec 2026 14:06:44 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-08T15:03:41.764Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/despite-being-invite-only-zelda-playable-and-electric-ocarinas-sell-out-in-minutes-europe",
       "title": "Despite Being Invite Only, Zelda Playable & Electric Ocarinas Sell Out In Minutes (Europe)",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129323856582299818",
-      "title": "DRAKE x FORTNITE EMOTES • HOTLINE BLING • BURNING BRIDGES",
-      "summary": "DRAKE x FORTNITE EMOTES • HOTLINE BLING • BURNING BRIDGES Video",
-      "url": "https://nitter.cf/HYPEX/status/2129323856582299818",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:15:42 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2130303064968135030",
     "https://www.nintendolife.com/news/2026/12/despite-being-invite-only-zelda-playable-and-electric-ocarinas-sell-out-in-minutes-europe",
     "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
     "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes",
@@ -2178,33 +2179,21 @@
     "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
     "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
     "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
-    "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work",
-    "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
-    "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-update-improves-switch-2-performance-here-are-the-full-patch-notes",
     "https://x.com/Fortnite/status/2129924012373668158",
     "http://nitter.mie.foundation/Fortnite/status/2129924012373668158#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129924012373668158#m",
     "https://nitter.cf/HYPEX/status/2129760465257648186",
     "https://nitter.cf/HYPEX/status/2129755669578346660",
     "https://nitter.cf/FNBRunderground/status/2129739022524412093",
     "http://nitter.mie.foundation/Fortnite/status/2129731392766681231#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129731392766681231#m",
     "https://nitter.cf/HYPEX/status/2129728320530952192",
     "https://nitter.cf/HYPEX/status/2129720854942724240",
     "https://nitter.cf/HYPEX/status/2129720646519144481",
     "http://nitter.mie.foundation/Fortnite/status/2129697441540895118#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129697441540895118#m",
     "https://nitter.cf/HYPEX/status/2129693488342077846",
     "https://nitter.cf/HYPEX/status/2129685070189375571",
     "https://nitter.cf/HYPEX/status/2129647427225571612",
-    "http://nitter.mizuki.st/Fortnite/status/2129637078174753257#m",
-    "https://nitter.cf/HYPEX/status/2129636840051519882",
-    "http://nitter.mizuki.st/Fortnite/status/2129622071668060487#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129608656849416406#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129592028086587641#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129576763043012919#m",
-    "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m"
+    "https://nitter.cf/HYPEX/status/2129636840051519882"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T14:00:05.918Z"
+  "collectedAt": "2026-12-08T15:03:41.764Z"
 }
