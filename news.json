@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-08T21:25:10.231Z",
+  "updatedAt": "2026-12-08T22:29:54.164Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
+      "title": "Nintendo Misses Out On BAFTA 2027 Best Game Longlist",
+      "summary": "Ocarina of Time, Pokopia, and Nintendo Switch Sports Resort get noms elsewhere. BAFTA has announced the 2027 BAFTA Game Awards longlist , but there's a small surprise in store for Switch owners — no Nintendo games have made the Best Game list. Obviously, the big one is Zelda: Ocarina of Time , but as per BAFTA's own rules , remakes aren't eligible ",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
+      "source": "Nintendo Life",
+      "date": "Tue, 08 Dec 2026 22:00:00 GMT",
+      "games": [
+        "pokemon",
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-08T22:29:54.165Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2130409233774432410",
       "title": "Fortnite has \"an exciting\" announcement at The Game Awards on December 10",
@@ -2086,20 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T22:09:10.895Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129335875758608701",
-      "title": "NEW FORTNITE INFINITE AR",
-      "summary": "NEW FORTNITE INFINITE AR",
-      "url": "https://nitter.cf/HYPEX/status/2129335875758608701",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 22:03:28 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
     "https://x.com/HYPEX/status/2130409233774432410",
     "https://x.com/thegameawards/status/2130407066992865531",
     "https://fortnitenews.com/how-to-get-the-free-doomsday-accessories-in-fortnite/",
@@ -2170,7 +2172,6 @@
     "https://nitter.cf/HYPEX/status/2130082777127379175",
     "https://fortnitenews.com/fortnite-quietly-mutes-elimination-announcer-voicelines/",
     "https://fortnitenews.com/fortnite-limits-infinite-team-invasions-in-solo-duos/",
-    "https://x.com/HYPEX/status/2130055988531331080",
     "https://nitter.cf/HYPEX/status/2130055988531331080",
     "https://nitter.cf/HYPEX/status/2130043514075619632",
     "https://nitter.cf/HYPEX/status/2130009756983316908",
@@ -2186,5 +2187,5 @@
     "https://nitter.cf/HYPEX/status/2129636840051519882"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T21:25:10.232Z"
+  "collectedAt": "2026-12-08T22:29:54.165Z"
 }
