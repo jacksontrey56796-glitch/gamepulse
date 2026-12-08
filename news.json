@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T05:43:34.407Z",
+  "updatedAt": "2026-12-08T06:48:13.154Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed",
+      "title": "Metroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed",
+      "summary": "Available in France. Metroid Ravenous is out next month for the Switch 2, and more retailers are beginning to hype this anticipated release with pre-order bonuses. Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed",
+      "source": "Nintendo Life",
+      "date": "Tue, 08 Dec 2026 06:05:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-08T06:48:13.156Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-musics-personalised-2026-year-in-review-is-now-live",
       "title": "Nintendo Music&#039;s Personalised 2026 &#039;Year In Review&#039; Is Now Live",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T21:21:41.370Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129307677071151112",
-      "title": "NEW FORTNITE CREW TAB UPDATE",
-      "summary": "NEW FORTNITE CREW TAB UPDATE",
-      "url": "https://nitter.cf/HYPEX/status/2129307677071151112",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 20:11:25 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T20:22:52.864Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed",
     "https://www.nintendolife.com/news/2026/12/nintendo-musics-personalised-2026-year-in-review-is-now-live",
     "https://x.com/HYPEX/status/2130093557528875343",
     "https://x.com/HYPEX/status/2130090261610934424",
@@ -2190,5 +2191,5 @@
     "http://nitter.mizuki.st/Fortnite/status/2129546439621820886#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T05:43:34.409Z"
+  "collectedAt": "2026-12-08T06:48:13.156Z"
 }
