@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T17:15:56.469Z",
+  "updatedAt": "2026-12-08T18:08:51.156Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2130357069362434077",
+      "title": "AVENGERS DOOMSDAY x FORTNITE REWARDS INFO • Only Backbling & Spray - Out Now • Claimed as a code from Disney+ Perks • Requires an active Di…",
+      "summary": "AVENGERS DOOMSDAY x FORTNITE REWARDS INFO • Only Backbling & Spray - Out Now • Claimed as a code from Disney+ Perks • Requires an active Disney+, Hulu, or ESPN sub (18+) • Disney+ Perks are NOT available in many regions 💔 [Thanks @DrewDisneyDude for letting me know]",
+      "url": "https://x.com/HYPEX/status/2130357069362434077",
+      "source": "HYPEX",
+      "date": "Tue, 08 Dec 2026 17:41:20 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-08T18:08:51.158Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2130339931415597147",
       "title": "AVENGERS DOOMSDAY x FORTNITE REWARD BACKBLING Still no idea how to earn it, will be announced very soon",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T22:09:10.895Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129334788255330618",
-      "title": "FORTNITE INFINITE&#x27;s SHOTGUNS STATS",
-      "summary": "FORTNITE INFINITE's SHOTGUNS STATS",
-      "url": "https://nitter.cf/HYPEX/status/2129334788255330618",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:59:09 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2130357069362434077",
     "https://x.com/HYPEX/status/2130339931415597147",
     "https://x.com/HYPEX/status/2130339589239816484",
     "https://x.com/HYPEX/status/2130336547484368906",
@@ -2177,7 +2178,6 @@
     "https://x.com/Fortnite/status/2129998098244251956",
     "http://nitter.mie.foundation/Fortnite/status/2129998098244251956#m",
     "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
-    "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
     "http://nitter.mie.foundation/Fortnite/status/2129961891619545547#m",
     "http://nitter.mie.foundation/Fortnite/status/2129924012373668158#m",
     "https://nitter.cf/HYPEX/status/2129760465257648186",
@@ -2194,5 +2194,5 @@
     "https://nitter.cf/HYPEX/status/2129636840051519882"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T17:15:56.470Z"
+  "collectedAt": "2026-12-08T18:08:51.158Z"
 }
