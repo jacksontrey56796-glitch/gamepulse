@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-08T16:06:23.747Z",
+  "updatedAt": "2026-12-08T17:15:56.469Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2130339931415597147",
+      "title": "AVENGERS DOOMSDAY x FORTNITE REWARD BACKBLING Still no idea how to earn it, will be announced very soon",
+      "summary": "AVENGERS DOOMSDAY x FORTNITE REWARD BACKBLING Still no idea how to earn it, will be announced very soon",
+      "url": "https://x.com/HYPEX/status/2130339931415597147",
+      "source": "HYPEX",
+      "date": "Tue, 08 Dec 2026 16:33:14 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-08T17:15:56.470Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2130339589239816484",
+      "title": "NEW AVENGERS DOOMSDAY x FORTNITE COSMETICS Backbling & Spray Rewards, no idea how they're earned",
+      "summary": "NEW AVENGERS DOOMSDAY x FORTNITE COSMETICS Backbling & Spray Rewards, no idea how they're earned",
+      "url": "https://x.com/HYPEX/status/2130339589239816484",
+      "source": "HYPEX",
+      "date": "Tue, 08 Dec 2026 16:31:52 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-08T17:15:56.470Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2130336547484368906",
+      "title": "KUNG FU PANDA x FORTNITE DROPS THIS WEEKEND",
+      "summary": "KUNG FU PANDA x FORTNITE DROPS THIS WEEKEND",
+      "url": "https://x.com/HYPEX/status/2130336547484368906",
+      "source": "HYPEX",
+      "date": "Tue, 08 Dec 2026 16:19:47 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-08T17:15:56.470Z"
+    },
     {
       "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
       "title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
@@ -154,6 +196,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-08T01:12:19.831Z"
+    },
+    {
+      "id": "https://www.jwthegame.com/news/update-95/",
+      "title": "News Update 95",
+      "summary": ":\"category\",\"field\":\"slug\",\"terms\":[\"news\",\"release-notes\"]},\"relation\":\"AND\"},\"action\":\"post_infinite_load\",\"max_num_pages\":5,\"found_posts\":37,\"taxonomies\":\"category:news, category:release-notes\",\"style\":\"grid-modern\",\"pagination\":\"pagination\",\"count\":9,\"metro_layout\":\"%5B%7B%22size%22%3A%222%3A2%22%7D%2C%7B%22size%22%3A%221%3A1%22%7D%2C%7B%22size",
+      "url": "https://www.jwthegame.com/news/update-95/",
+      "source": "Jurassic World: The Game",
+      "date": "2026-12-08T00:00:00.000Z",
+      "games": [
+        "jwtg"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-08T17:15:56.470Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2130082777127379175",
@@ -2044,62 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-05T23:02:00.047Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129333321037467653",
-      "title": "ALL NEW FORTNITE INFINITE SPECIAL ITEMS",
-      "summary": "ALL NEW FORTNITE INFINITE SPECIAL ITEMS",
-      "url": "https://x.com/HYPEX/status/2129333321037467653",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:53:19 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T22:09:10.895Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129333321037467653",
-      "title": "ALL NEW FORTNITE INFINITE SPECIAL ITEMS",
-      "summary": "ALL NEW FORTNITE INFINITE SPECIAL ITEMS",
-      "url": "https://nitter.cf/HYPEX/status/2129333321037467653",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:53:19 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129331066771275784",
-      "title": "KUNG FU PANDA IS *LIKELY* COMING TO FORTNITE SOON Po, Tigress, Tai Lung/Kai & Master Shifu Sidekick [VIA @ShiinaBR]",
-      "summary": "KUNG FU PANDA IS *LIKELY* COMING TO FORTNITE SOON Po, Tigress, Tai Lung/Kai & Master Shifu Sidekick [VIA @ShiinaBR]",
-      "url": "https://x.com/HYPEX/status/2129331066771275784",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:44:22 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T22:09:10.895Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129331066771275784",
-      "title": "KUNG FU PANDA IS *LIKELY* COMING TO FORTNITE SOON Po, Tigress, Tai Lung/Kai &amp; Master Shifu Sidekick [VIA @ShiinaBR]",
-      "summary": "KUNG FU PANDA IS *LIKELY* COMING TO FORTNITE SOON Po, Tigress, Tai Lung/Kai & Master Shifu Sidekick [VIA @ShiinaBR]",
-      "url": "https://nitter.cf/HYPEX/status/2129331066771275784",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 21:44:22 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:02:00.047Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,9 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2130339931415597147",
+    "https://x.com/HYPEX/status/2130339589239816484",
+    "https://x.com/HYPEX/status/2130336547484368906",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
     "https://x.com/HYPEX/status/2130303064968135030",
     "https://www.nintendolife.com/news/2026/12/despite-being-invite-only-zelda-playable-and-electric-ocarinas-sell-out-in-minutes-europe",
@@ -2156,6 +2159,7 @@
     "https://x.com/HYPEX/status/2130093557528875343",
     "https://nitter.cf/HYPEX/status/2130093557528875343",
     "https://x.com/HYPEX/status/2130090261610934424",
+    "https://www.jwthegame.com/news/update-95/",
     "https://x.com/HYPEX/status/2130082777127379175",
     "https://nitter.cf/HYPEX/status/2130082777127379175",
     "https://fortnitenews.com/fortnite-quietly-mutes-elimination-announcer-voicelines/",
@@ -2174,8 +2178,6 @@
     "http://nitter.mie.foundation/Fortnite/status/2129998098244251956#m",
     "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
-    "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
-    "https://x.com/Fortnite/status/2129961891619545547",
     "http://nitter.mie.foundation/Fortnite/status/2129961891619545547#m",
     "http://nitter.mie.foundation/Fortnite/status/2129924012373668158#m",
     "https://nitter.cf/HYPEX/status/2129760465257648186",
@@ -2192,5 +2194,5 @@
     "https://nitter.cf/HYPEX/status/2129636840051519882"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-08T16:06:23.748Z"
+  "collectedAt": "2026-12-08T17:15:56.470Z"
 }
