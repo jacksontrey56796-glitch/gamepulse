@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-09T10:30:55.584Z",
+  "updatedAt": "2026-12-09T12:09:19.901Z",
   "stories": [
+    {
+      "id": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good",
+      "summary": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better. According to a new report from software developer and Nintendo dataminer 'OatmealDome', the as-yet-unannounced tech is a \"neural network-based spatial upscaler\" that has been purpose-built for Switch 2, and is part of th",
+      "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "source": "Eurogamer",
+      "date": "Wed, 09 Dec 2026 10:54:00 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-09T12:09:19.902Z"
+    },
     {
       "id": "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
       "title": "Guide: How To Get The Item-Search Upgrade In Pokémon Pokopia",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T00:30:54.075Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129368227650400569#m",
-      "title": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
-      "summary": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129368227650400569#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 00:12:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T11:37:15.274Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
     "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
     "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
     "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
@@ -2177,10 +2178,9 @@
     "https://www.nintendolife.com/news/2026/12/despite-being-invite-only-zelda-playable-and-electric-ocarinas-sell-out-in-minutes-europe",
     "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
     "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes",
-    "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser",
     "http://nitter.mizuki.st/Fortnite/status/2129998098244251956#m",
     "http://nitter.mizuki.st/Fortnite/status/2129961891619545547#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-09T10:30:55.585Z"
+  "collectedAt": "2026-12-09T12:09:19.902Z"
 }
