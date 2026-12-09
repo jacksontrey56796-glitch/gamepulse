@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-09T08:52:08.805Z",
+  "updatedAt": "2026-12-09T10:30:55.584Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
+      "title": "Guide: How To Get The Item-Search Upgrade In Pokémon Pokopia",
+      "summary": "Finders keepers. The Item-Search Upgrade arrived alongside the Dazzling Decorations DLC update for Pokémon Pokopia in December 2026. Available for all players who have downloaded the 3.0.0 patch, it allows you to search your Collection for previously collected items you may have misplaced. Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
+      "source": "Nintendo Life",
+      "date": "Wed, 09 Dec 2026 10:15:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-09T10:30:55.585Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
+      "title": "Guide: How To Start The Dazzling Decorations DLC In Pokémon Pokopia",
+      "summary": "Style it out. Dazzling Decorations is the second major DLC update for Pokémon Pokopia. Available for those with the Pokémon Pokopia Expansion Pass from December 2026, it introduces accessories for Pokémon to wear, as well as stages you can arrange for themed photos. There are also a number of quality of life touches, including new camera options, s",
+      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
+      "source": "Nintendo Life",
+      "date": "Wed, 09 Dec 2026 10:14:58 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-09T10:30:55.585Z"
+    },
+    {
+      "id": "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
+      "title": "Collectibles Now Make Up More Than Half Of GameStop&#8217;s Retail Sales",
+      "summary": "GameStop has just released its third-quarter earnings results, posting higher-than-expected sales thanks to a huge surge in collectible sales. The category, which includes trading cards, increased 47% since last year and now makes up just over half of GameStop's net sales. The results mark a turning point in GameStop's business, if an unsurprising ",
+      "url": "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
+      "source": "GameSpot",
+      "date": "Wed, 09 Dec 2026 09:49:11 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-09T10:30:55.585Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
       "title": "Minecraft&#039;s &#039;Deep Freeze&#039; Content Drop Adds Two Welcome Updates On Switch 2",
@@ -2059,48 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-06T11:37:15.274Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2129368227650400569#m",
-      "title": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
-      "summary": "Over 19 million players made “Out of Time” and Drake’s concert the largest live event in Fortnite history ❤️ Thank you for a record-breaking day. The Next Era of Fortnite lands soon ♾️",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2129368227650400569#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 06 Dec 2026 00:12:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-06T15:19:37.346Z"
-    },
-    {
-      "id": "https://fortnitenews.com/blue-team-leader-returning-to-fortnite-as-a-crew-reward/",
-      "title": "Blue Team Leader Returning to Fortnite as a Crew Reward",
-      "summary": "Blue Team Leader is returning to Fortnite as a reward for eligible Fortnite Crew subscribers, according to a notification sent to PlayStation players. &#x1F4A1; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! The Blue Team Pack includes the Blue Team",
-      "url": "https://fortnitenews.com/blue-team-leader-returning-to-fortnite-as-a-crew-reward/",
-      "source": "Fortnite News",
-      "date": "Sat, 05 Dec 2026 23:40:04 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-05T23:44:38.182Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129358596936778040",
-      "title": "LEAKED FORTNITE SHOP TONIGHT",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT",
-      "url": "https://x.com/HYPEX/status/2129358596936778040",
-      "source": "HYPEX",
-      "date": "Sat, 05 Dec 2026 23:33:45 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-05T23:44:38.182Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,9 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
+    "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
+    "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
     "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
     "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
@@ -2179,5 +2182,5 @@
     "http://nitter.mizuki.st/Fortnite/status/2129961891619545547#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-09T08:52:08.806Z"
+  "collectedAt": "2026-12-09T10:30:55.585Z"
 }
