@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-10T16:00:20.676Z",
+  "updatedAt": "2026-12-10T17:33:51.944Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
+      "title": "Here Are All The Games Coming To The eShop This Week (10th December)",
+      "summary": "The last bit of steam. It's time for North America's Nintendo Download update and our Switch eShop round-up for December 10th . The end of the year is fast approaching, and if you're like us, you're probably heading back to Pokémon Pokopia for Part 2 of the Expansion Pass , Dazzling Decorations. Also on deck this week, Professor Layton makes his gr",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
+      "source": "Nintendo Life",
+      "date": "Thu, 10 Dec 2026 16:30:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-10T17:33:51.944Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131057536891752608",
+      "title": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop wi…",
+      "summary": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop with Cyclops’ Visor 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Every elimination, assist, chest, and ammo box levels",
+      "url": "https://x.com/Fortnite/status/2131057536891752608",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 10 Dec 2026 16:04:44 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-10T17:33:51.944Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2131048803210002782",
       "title": "MASTER SHIFU's FORTNITE VOICELINES",
@@ -2073,34 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-07T15:29:06.813Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129924012373668158#m",
-      "title": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home.",
-      "summary": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home. Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129924012373668158#m",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 07 Dec 2026 13:00:31 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2129924012373668158#m",
-      "title": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home.",
-      "summary": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home. Video",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2129924012373668158#m",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 07 Dec 2026 13:00:31 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T20:57:29.088Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
+    "https://x.com/Fortnite/status/2131057536891752608",
     "https://x.com/HYPEX/status/2131048803210002782",
     "https://fortnitenews.com/fortnite-nerfs-crown-holder-ar-buffs-mjolnir/",
     "https://www.nintendolife.com/news/2026/12/japanese-charts-dragon-quest-monsters-destroys-gta-6-and-legend-of-zelda-ocarina-of-time",
@@ -2185,15 +2187,8 @@
     "https://x.com/HYPEX/status/2130721425682002357",
     "https://nitter.cf/HYPEX/status/2130721425682002357",
     "https://kotaku.com/pokemon-mewtwo-card-mountain-lion-los-angeles-news-kid-2001006673",
-    "https://fortnitenews.com/epic-executives-fire-back-at-fortnite-ai-critics/",
-    "https://www.gamespot.com/articles/google-reveals-top-trending-games-of-2026-and-you-can-guess-what-was-no-1/",
-    "https://x.com/HYPEX/status/2130697809053528224",
     "https://nitter.cf/HYPEX/status/2130697809053528224",
-    "https://www.nintendolife.com/reviews/nintendo-switch-2/well-dweller",
-    "https://www.gamespot.com/articles/pornhubs-top-10-most-searched-video-game-characters-of-2026-includes-gta-6s-lucia-but-not-jason/",
-    "https://x.com/HYPEX/status/2130691541563772965",
     "https://nitter.cf/HYPEX/status/2130691541563772965",
-    "https://www.ign.com/articles/the-best-strategy-or-simulation-game-of-2026",
     "https://nitter.cf/HYPEX/status/2130681673687707876",
     "https://nitter.cf/HYPEX/status/2130677073551208722",
     "https://nitter.cf/HYPEX/status/2130673088341955057",
@@ -2206,5 +2201,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2130392156007518212#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-10T16:00:20.678Z"
+  "collectedAt": "2026-12-10T17:33:51.944Z"
 }
