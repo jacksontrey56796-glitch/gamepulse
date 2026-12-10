@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-10T17:33:51.944Z",
+  "updatedAt": "2026-12-10T18:54:02.524Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2131088951322825198",
+      "title": "Epic confirmed that they saw this post & shared it internally Some things are being worked on, while other feedback will take longer to fig…",
+      "summary": "Epic confirmed that they saw this post & shared it internally Some things are being worked on, while other feedback will take longer to figure out Hey @Fortnite, here are the biggest concerns & feedback from the community right now, starting with the main stuff we'd love to see addressed, then QoL & bugs at the bottom: GOLD SKINS & PIRATE TOKEN: • ",
+      "url": "https://x.com/HYPEX/status/2131088951322825198",
+      "source": "HYPEX",
+      "date": "Thu, 10 Dec 2026 18:09:34 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-10T18:54:02.525Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
       "title": "Here Are All The Games Coming To The eShop This Week (10th December)",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-07T14:10:07.363Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2129924012373668158",
-      "title": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home.",
-      "summary": "LET’S GO! Unlock Shakira in the Battle Pass and bring the Dai Dai Emote home. Media",
-      "url": "https://x.com/Fortnite/status/2129924012373668158",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 07 Dec 2026 13:00:31 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T15:29:06.813Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2131088951322825198",
     "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
     "https://x.com/Fortnite/status/2131057536891752608",
     "https://x.com/HYPEX/status/2131048803210002782",
@@ -2183,17 +2184,7 @@
     "https://x.com/Fortnite/status/2130754504861876239",
     "http://nitter.mizuki.st/Fortnite/status/2130754504861876239#m",
     "http://nitter.mie.foundation/Fortnite/status/2130754504861876239#m",
-    "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
     "https://x.com/HYPEX/status/2130721425682002357",
-    "https://nitter.cf/HYPEX/status/2130721425682002357",
-    "https://kotaku.com/pokemon-mewtwo-card-mountain-lion-los-angeles-news-kid-2001006673",
-    "https://nitter.cf/HYPEX/status/2130697809053528224",
-    "https://nitter.cf/HYPEX/status/2130691541563772965",
-    "https://nitter.cf/HYPEX/status/2130681673687707876",
-    "https://nitter.cf/HYPEX/status/2130677073551208722",
-    "https://nitter.cf/HYPEX/status/2130673088341955057",
-    "https://nitter.cf/HYPEX/status/2130672168421978590",
-    "https://nitter.cf/HYPEX/status/2130671635028230439",
     "http://nitter.mizuki.st/Fortnite/status/2130663976451309569#m",
     "http://nitter.mie.foundation/Fortnite/status/2130663976451309569#m",
     "http://nitter.mie.foundation/SouthPark/status/2130427179041181833#m",
@@ -2201,5 +2192,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2130392156007518212#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-10T17:33:51.944Z"
+  "collectedAt": "2026-12-10T18:54:02.525Z"
 }
