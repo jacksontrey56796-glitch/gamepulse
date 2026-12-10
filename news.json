@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-10T08:35:38.625Z",
+  "updatedAt": "2026-12-10T10:27:37.816Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
+      "title": "Digital Foundry Delivers Its Tech Review For Xenoblade Chronicles 3 On Switch 2",
+      "summary": "A \"substantial\" upgrade. The tech experts over at Digital Foundry have offered up their verdict on Xenoblade Chronicles 3 - Nintendo Switch 2 Edition , to see just how much of an upgrade this new version is over the original. In short, it's substantial. While impressive on Switch 1, the original suffered from frequent frame rate drops into the 20s ",
+      "url": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
+      "source": "Nintendo Life",
+      "date": "Thu, 10 Dec 2026 09:45:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-10T10:27:37.817Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
+      "title": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work",
+      "summary": "Titanic mess. Getting into a franchise as well-loved as Attack on Titan so many years after its initial release was always going to be a challenge for a newcomer. With Koei Tecmo's Attack on Titan 3 being a retelling of the entire series, I hoped that it would serve both as a grand introduction to the franchise that would propel me into it like a s",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
+      "source": "Nintendo Life",
+      "date": "Thu, 10 Dec 2026 09:20:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-10T10:27:37.817Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
       "title": "Star Fox Switch 2 Studio Reportedly Working On \"At Least Three Unannounced Games\"",
@@ -2073,34 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-07T00:04:12.369Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2129728320530952192",
-      "title": "NEW \"SKIBIDI\" EMOTE... 🥀🥀🥀🥀 Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://t.co/F53x8ToaIf #EpicPartner",
-      "summary": "NEW \"SKIBIDI\" EMOTE... 🥀🥀🥀🥀 Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToaIf #EpicPartner Video",
-      "url": "https://nitter.cf/HYPEX/status/2129728320530952192",
-      "source": "HYPEX",
-      "date": "Mon, 07 Dec 2026 00:02:54 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-08T08:14:16.338Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2129720854942724240",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Pekora & Fubuki • ICON Emotes Refresh",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Pekora & Fubuki • ICON Emotes Refresh",
-      "url": "https://x.com/HYPEX/status/2129720854942724240",
-      "source": "HYPEX",
-      "date": "Sun, 06 Dec 2026 23:33:14 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-07T00:04:12.369Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
+    "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
     "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
     "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
     "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
@@ -2200,8 +2202,6 @@
     "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
     "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
     "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
-    "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
-    "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://nitter.cf/HYPEX/status/2130452673849852047",
     "https://nitter.cf/HYPEX/status/2130445398674399375",
     "https://nitter.cf/HYPEX/status/2130430476204597266",
@@ -2216,5 +2216,5 @@
     "https://nitter.cf/HYPEX/status/2130303064968135030"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-10T08:35:38.626Z"
+  "collectedAt": "2026-12-10T10:27:37.817Z"
 }
