@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:27:37.816Z",
+  "updatedAt": "2026-12-10T12:08:46.128Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
@@ -28,6 +28,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-10T10:27:37.817Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
+      "title": "Guide: The Game Awards 2026: Time, Date & How To Watch",
+      "summary": "Don't Geoff up the timing. It's that time again, folks. Yes, it feels like only yesterday that we were all sweltering in the Summer drought, but December is here, which means it's time for The Game Awards 2026 . It should be quite an interesting one in terms of awards, with both Zelda: Ocarina of Time and Grand Theft Auto 6 up for Game of the Year.",
+      "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
+      "source": "Nintendo Life",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-07T12:45:27.836Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
@@ -1935,20 +1949,6 @@
       "addedAt": "2026-12-07T10:47:32.656Z"
     },
     {
-      "id": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
-      "title": "Guide: The Game Awards 2026: Time, Date & How To Watch",
-      "summary": "Don't Geoff up the timing. It's that time again, folks. Yes, it feels like only yesterday that we were all sweltering in the Summer drought, but December is here, which means it's time for The Game Awards 2026 . It should be quite an interesting one in terms of awards, with both Zelda: Ocarina of Time and Grand Theft Auto 6 up for Game of the Year.",
-      "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
-      "source": "Nintendo Life",
-      "date": "Mon, 07 Dec 2026 06:00:00 GMT",
-      "games": [
-        "pokemon"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T12:45:27.836Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2129760465257648186",
       "title": "Everyone reply with what u want me to talk about.. I will wake up tomorrow and tweet the biggest community concerns in 1 tweet tagging Fort…",
       "summary": "Everyone reply with what u want me to talk about.. I will wake up tomorrow and tweet the biggest community concerns in 1 tweet tagging Fortnite Will compile the most agreed on / liked takes As long as it’s not trolls, harassing devs or the death threats shit (some people went too far with this) I like the season I don’t care much about the token an",
@@ -2199,9 +2199,6 @@
     "http://nitter.mie.foundation/Fortnite/status/2130663976451309569#m",
     "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
     "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
-    "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
-    "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
-    "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
     "https://nitter.cf/HYPEX/status/2130452673849852047",
     "https://nitter.cf/HYPEX/status/2130445398674399375",
     "https://nitter.cf/HYPEX/status/2130430476204597266",
@@ -2216,5 +2213,5 @@
     "https://nitter.cf/HYPEX/status/2130303064968135030"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-10T10:27:37.817Z"
+  "collectedAt": "2026-12-10T12:08:46.130Z"
 }
