@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:29:16.443Z",
+  "updatedAt": "2026-12-10T21:53:38.503Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
@@ -2110,11 +2110,13 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": true
+      "ok": false,
+      "error": "Fortnite X (Official) feed failed: HTTP 429"
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 502"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2186,9 +2188,7 @@
     "https://x.com/EpicTofuChris/status/2130788172745375860",
     "https://kotaku.com/switch-2-takes-the-black-friday-crown-from-ps5-2001006745",
     "http://nitter.mizuki.st/Fortnite/status/2130754504861876239#m",
-    "https://x.com/Fortnite/status/2130754504861876239",
     "http://nitter.mie.foundation/Fortnite/status/2130754504861876239#m",
-    "https://x.com/HYPEX/status/2130721425682002357",
     "http://nitter.mizuki.st/Fortnite/status/2130663976451309569#m",
     "http://nitter.mie.foundation/Fortnite/status/2130663976451309569#m",
     "http://nitter.mie.foundation/SouthPark/status/2130427179041181833#m",
@@ -2196,5 +2196,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2130392156007518212#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-10T20:29:16.444Z"
+  "collectedAt": "2026-12-10T21:53:38.504Z"
 }
