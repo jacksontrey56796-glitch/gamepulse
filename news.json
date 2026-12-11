@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-11T17:28:06.735Z",
+  "updatedAt": "2026-12-11T18:48:23.007Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
+      "title": "Impressions: Pokémon Pokopia&#039;s Dazzling Decorations Has Turned Me Into A Diva",
+      "summary": "Foretress to impress. You know you're too deep into Pokopia 's Dazzling Decorations when you're stressing about what colour top hat to give Hitmonchan, or whether to put a ribbon on Turtwig's head or tail. This is the kind of stuff that Pokopia has been doing to me, and many, for almost all of 2026. Now, instead of noodling over house placements an",
+      "url": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
+      "source": "Nintendo Life",
+      "date": "Fri, 11 Dec 2026 18:00:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T18:48:23.009Z"
+    },
     {
       "id": "https://fortnitenews.com/fortnite-design-director-defends-epics-use-of-ai/",
       "title": "Fortnite Design Director Defends Epic's Use of AI",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-08T20:27:50.839Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2130357069362434077",
-      "title": "AVENGERS DOOMSDAY x FORTNITE REWARDS INFO • Only Backbling & Spray - Out Now • Claimed as a code from Disney+ Perks • Requires an active Di…",
-      "summary": "AVENGERS DOOMSDAY x FORTNITE REWARDS INFO • Only Backbling & Spray - Out Now • Claimed as a code from Disney+ Perks • Requires an active Disney+, Hulu, or ESPN sub (18+) • Disney+ Perks are NOT available in many regions 💔 [Thanks @DrewDisneyDude for letting me know]",
-      "url": "https://x.com/HYPEX/status/2130357069362434077",
-      "source": "HYPEX",
-      "date": "Tue, 08 Dec 2026 17:41:20 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-08T18:08:51.158Z"
     }
   ],
   "sourceStatus": [
@@ -2131,7 +2131,8 @@
     },
     {
       "name": "IGN Games",
-      "ok": true
+      "ok": false,
+      "error": "IGN Games feed failed: Feed returned no matching posts"
     },
     {
       "name": "GameSpot",
@@ -2147,6 +2148,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
     "https://fortnitenews.com/fortnite-design-director-defends-epics-use-of-ai/",
     "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
@@ -2194,12 +2196,10 @@
     "https://x.com/HYPEX/status/2131169912639160633",
     "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
     "https://x.com/HYPEX/status/2131088951322825198",
-    "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
     "http://nitter.mizuki.st/Fortnite/status/2131057536891752608#m",
-    "https://x.com/Fortnite/status/2131057536891752608",
     "http://nitter.mizuki.st/FortniteStatus/status/2131027060042727649#m",
     "http://nitter.mizuki.st/Fortnite/status/2131026489944777125#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-11T17:28:06.736Z"
+  "collectedAt": "2026-12-11T18:48:23.009Z"
 }
