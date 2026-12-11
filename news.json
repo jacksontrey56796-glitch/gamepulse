@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-11T10:58:22.630Z",
+  "updatedAt": "2026-12-11T12:26:42.675Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+      "title": "Guide: Pokémon Pokopia Delibird&#039;s Gift Swap Event Guide, From White & Red Gift Boxes To Party Cake",
+      "summary": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia. And it's a two-parter. Just like previous limited-time events in Pokopia, you meet your new Pokémon (this time Delibird) outside of a Pokémon Center, who's looking for Whit",
+      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+      "source": "Nintendo Life",
+      "date": "Fri, 11 Dec 2026 11:45:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T12:26:42.676Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
       "title": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028",
@@ -2087,20 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-07T23:58:32.006Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2130082777127379175",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Southpark • The Incredibles • SypherPK, FlakesPower • Lucian &amp; Hana Return",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Southpark • The Incredibles • SypherPK, FlakesPower • Lucian & Hana Return",
-      "url": "https://nitter.cf/HYPEX/status/2130082777127379175",
-      "source": "HYPEX",
-      "date": "Mon, 07 Dec 2026 23:31:23 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-08T08:14:16.338Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
     "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
     "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
     "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
@@ -2193,5 +2194,5 @@
     "https://x.com/HYPEX/status/2131020791466917926"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-11T10:58:22.631Z"
+  "collectedAt": "2026-12-11T12:26:42.676Z"
 }
