@@ -1,13 +1,83 @@
 {
-  "updatedAt": "2026-12-11T02:18:51.570Z",
+  "updatedAt": "2026-12-11T03:58:23.592Z",
   "stories": [
+    {
+      "id": "https://fortnitenews.com/final-fantasy-vii-remake-series-coming-to-fortnite/",
+      "title": "Final Fantasy VII Remake Series Coming to Fortnite",
+      "summary": "Fortnite has officially revealed that the FINAL FANTASY VII Remake Series is coming to the game in January 2027. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! The collaboration was unveiled as Fortnite's world premiere at The",
+      "url": "https://fortnitenews.com/final-fantasy-vii-remake-series-coming-to-fortnite/",
+      "source": "Fortnite News",
+      "date": "Fri, 11 Dec 2026 03:05:07 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T03:58:23.592Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+      "title": "Spyro: A Realm Beyond Takes Flight On Switch 2 In April 2027",
+      "summary": "Spyro goes open-world. Activision and Toys for Bob have lifted the lid on Spyro: A Realm Beyond , confirming that the new mainline Spyro adventure will take flight on 2nd April 2027 . The new trailer dives us a proper good look at the upcoming game, but we also sat down with Lou Studdert, Paul Yan, and Josh Nadelberg from Toys for Bob to get the in",
+      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+      "source": "Nintendo Life",
+      "date": "Fri, 11 Dec 2026 03:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T03:58:23.592Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+      "summary": "It's happening! Following rumours and stories, we've now got an official confirmation that The Simpsons Hit & Run will be getting a remaster in summer 2027 . It's arriving for Switch 2 and multiple other platforms and is developed and published by the teams at Activision and Beenox. Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "source": "Nintendo Life",
+      "date": "Fri, 11 Dec 2026 02:35:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T03:58:23.592Z"
+    },
+    {
+      "id": "https://www.gamespot.com/articles/final-fantasy-7-is-coming-sooner-than-we-anticipated-to-fortnite/",
+      "title": "Final Fantasy 7 Is Coming Sooner Than We Anticipated … To Fortnite",
+      "summary": "Just before we saw anything about Final Fantasy 7 Revelation or Kingdom Hearts 4 during The Game Awards , host Geoff Keighley decided to tease us with an earlier Final Fantasy 7 release--but it's not at all what you might think it is. We see our one-winged, silver-haired angel Sephiroth use his enormous Masamune to cut a portal into a new dimension",
+      "url": "https://www.gamespot.com/articles/final-fantasy-7-is-coming-sooner-than-we-anticipated-to-fortnite/",
+      "source": "GameSpot",
+      "date": "Fri, 11 Dec 2026 02:25:20 +0000",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T03:58:23.592Z"
+    },
+    {
+      "id": "https://www.gamespot.com/articles/the-duskbloods-hits-switch-2-on-march-18/",
+      "title": "The Duskbloods Hits Switch 2 On March 18",
+      "summary": "The Switch 2 game The Duskbloods will launch on March 18, 2027, it was announced tonight during The Game Awards . The game was previously set to launch this year before developer From Software pushed it to 2027 . The Duskbloods is a multiplayer PvPvE game that’s directed by From Software’s Hidetaka Miyazaki. Excitement is high for The Duskbloods. A",
+      "url": "https://www.gamespot.com/articles/the-duskbloods-hits-switch-2-on-march-18/",
+      "source": "GameSpot",
+      "date": "Fri, 11 Dec 2026 02:07:29 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T03:58:23.592Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/the-duskbloods-is-officially-arriving-on-switch-2-in-march-2027",
       "title": "The Duskbloods Is Officially Arriving On Switch 2 In March 2027",
       "summary": "It follows a game rating earlier this week. In October, the at talented Japanese developer FromSoftware announced it was shifting the release of its Switch 2 exclusive The Duskbloods from this year to 2027 . According to the same update , the development of the anticipated title was \"at the final adjustment stage\". So, how much longer will we have ",
       "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-is-officially-arriving-on-switch-2-in-march-2027",
       "source": "Nintendo Life",
-      "date": "Fri, 11 Dec 2026 02:30:00 GMT",
+      "date": "Fri, 11 Dec 2026 02:00:00 GMT",
       "games": [
         "nintendo"
       ],
@@ -2031,76 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-07T20:57:29.088Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
-      "title": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
-      "summary": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
-      "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
-      "source": "IGN Games",
-      "date": "Mon, 7 Dec 2026 17:24:38 +0000",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T18:34:08.430Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
-      "title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
-      "summary": "Darling, it's better, down where it's wetter. Ever since Stardew Valley launched about 10 (!) years ago, farm sims have seen something of a resurgence as player interest in the cosy genre expanded. Some, such as Atomicrops or Graveyard Keeper , endeavour to take the traditional gameplay in an innovative and weird new direction, while others like My",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
-      "source": "Nintendo Life",
-      "date": "Mon, 07 Dec 2026 17:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T17:35:59.617Z"
-    },
-    {
-      "id": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
-      "title": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware",
-      "summary": "Spend enough money at some Nintendo store locations and you'll even get a free gift, too",
-      "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
-      "source": "Kotaku",
-      "date": "Mon, 07 Dec 2026 16:00:50 +0000",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T16:36:19.306Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2129961891619545547#m",
-      "title": "The new Fortnite Crew is here! ‼️Exclusive N.E.K.O out for members ✅ Bonus V-Bucks that grow with your membership 💥 XP Boosts for you AND your squad 🔑 Music Pass, LEGO Pass, and Rocket Pass Premium, unlocked Day 1 every season",
-      "summary": "The new Fortnite Crew is here! ‼️Exclusive N.E.K.O out for members ✅ Bonus V-Bucks that grow with your membership 💥 XP Boosts for you AND your squad 🔑 Music Pass, LEGO Pass, and Rocket Pass Premium, unlocked Day 1 every season",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2129961891619545547#m",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 07 Dec 2026 15:31:02 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-09T00:31:09.788Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2129961891619545547",
-      "title": "The new Fortnite Crew is here! ‼️Exclusive N.E.K.O out for members ✅ Bonus V-Bucks that grow with your membership 💥 XP Boosts for you AND …",
-      "summary": "The new Fortnite Crew is here! ‼️Exclusive N.E.K.O out for members ✅ Bonus V-Bucks that grow with your membership 💥 XP Boosts for you AND your squad 🔑 Music Pass, LEGO Pass, and Rocket Pass Premium, unlocked Day 1 every season",
-      "url": "https://x.com/Fortnite/status/2129961891619545547",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 07 Dec 2026 15:31:02 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T16:36:19.306Z"
     }
   ],
   "sourceStatus": [
@@ -2149,6 +2149,11 @@
     }
   ],
   "newStoryIds": [
+    "https://fortnitenews.com/final-fantasy-vii-remake-series-coming-to-fortnite/",
+    "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+    "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+    "https://www.gamespot.com/articles/final-fantasy-7-is-coming-sooner-than-we-anticipated-to-fortnite/",
+    "https://www.gamespot.com/articles/the-duskbloods-hits-switch-2-on-march-18/",
     "https://www.nintendolife.com/news/2026/12/the-duskbloods-is-officially-arriving-on-switch-2-in-march-2027",
     "https://www.nintendolife.com/news/2026/12/frank-west-returns-dead-rising-wreckoning-coming-to-switch-2-in-2028",
     "https://www.nintendolife.com/news/2026/12/tales-of-the-abyss-reprise-brings-a-modern-reimagining-to-switch-2-in-2027",
@@ -2176,14 +2181,10 @@
     "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
     "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
-    "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
-    "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
-    "https://x.com/HYPEX/status/2130833679761170500",
     "http://nitter.mizuki.st/Fortnite/status/2130831227745873947#m",
-    "https://x.com/Fortnite/status/2130831227745873947",
     "http://nitter.mizuki.st/Fortnite/status/2130754504861876239#m",
     "http://nitter.mizuki.st/Fortnite/status/2130663976451309569#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-11T02:18:51.571Z"
+  "collectedAt": "2026-12-11T03:58:23.592Z"
 }
