@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-11T09:16:11.508Z",
+  "updatedAt": "2026-12-11T10:58:22.630Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
+      "title": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028",
+      "summary": "Another one? Hazelight popped up at The Game Awards to announce that it has another co-op game in the works for Switch 2, and it's an It Takes Two sequel! It Takes Another Two will launch in 2028 , and it sees us back in the miniaturised shoes of Cody, who this time teams up with his daughter Rose on another shrunken adventure. Read the full articl",
+      "url": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
+      "source": "Nintendo Life",
+      "date": "Fri, 11 Dec 2026 10:15:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T10:58:22.631Z"
+    },
+    {
+      "id": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+      "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+      "summary": "A limited edition Nintendo Switch 2 themed after The Duskbloods is launching on the same day as FromSoftware's PvPvE multiplayer game, the console maker has announced, alongside a big Collector's Edition and a surprisingly cute amiibo. Read more",
+      "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+      "source": "Eurogamer",
+      "date": "Fri, 11 Dec 2026 09:39:20 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T10:58:22.631Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
+      "title": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+      "summary": "Homeric. The Game Awards 2026 has concluded, and in terms of announcements, it was a pretty darn good show! In addition to Nintendo picking up a few awards (GOTY, predictably, went to GTA 6 ), we got a whole bunch of reveals for Switch 2, perhaps highlighted by the final release date and limited edition console for The Duskbloods . Read the full ar",
+      "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
+      "source": "Nintendo Life",
+      "date": "Fri, 11 Dec 2026 09:15:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T10:58:22.631Z"
+    },
     {
       "id": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
       "title": "The Duskbloods Will Be A Game Key Card, But At Least The Special Edition Switch 2 Looks Cool",
@@ -2059,48 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-08T08:14:16.338Z"
-    },
-    {
-      "id": "https://fortnitenews.com/fortnite-quietly-mutes-elimination-announcer-voicelines/",
-      "title": "Fortnite Quietly Mutes Elimination Announcer Voicelines",
-      "summary": "Epic has muted the announcer voicelines that play when you lose or get eliminated in Fortnite Infinite. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! Every announcer line that plays when your match ends in a loss has now",
-      "url": "https://fortnitenews.com/fortnite-quietly-mutes-elimination-announcer-voicelines/",
-      "source": "Fortnite News",
-      "date": "Mon, 07 Dec 2026 23:12:24 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T23:58:32.006Z"
-    },
-    {
-      "id": "https://fortnitenews.com/fortnite-limits-infinite-team-invasions-in-solo-duos/",
-      "title": "Fortnite Limits Infinite Team Invasions in Solo, Duos",
-      "summary": "Epic has reduced how many Infinite teams can invade Solo and Duo matches in Fortnite. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! Fortnite Status has confirmed that a maximum of two Infinite teams can now drop into a",
-      "url": "https://fortnitenews.com/fortnite-limits-infinite-team-invasions-in-solo-duos/",
-      "source": "Fortnite News",
-      "date": "Mon, 07 Dec 2026 23:03:51 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T23:58:32.006Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2130055988531331080",
-      "title": "Fortnite has decreased the maximum number of Infinite teams that can invade a Solo or Duo match to two \"We’ve decreased the maximum number …",
-      "summary": "Fortnite has decreased the maximum number of Infinite teams that can invade a Solo or Duo match to two \"We’ve decreased the maximum number of Infinite teams that can invade a Solo or Duo match to two, meaning their arrivals will be spread across matches more evenly.\"",
-      "url": "https://x.com/HYPEX/status/2130055988531331080",
-      "source": "HYPEX",
-      "date": "Mon, 07 Dec 2026 21:44:56 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-07T21:59:14.582Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,9 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
+    "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+    "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
     "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
     "https://www.ign.com/articles/best-pokemon-gift-ideas-2026",
     "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
@@ -2187,10 +2190,8 @@
     "https://x.com/HYPEX/status/2131026616071712965",
     "http://nitter.mizuki.st/Fortnite/status/2131026489944777125#m",
     "https://x.com/Fortnite/status/2131026489944777125",
-    "https://x.com/HYPEX/status/2131020791466917926",
-    "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
-    "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3"
+    "https://x.com/HYPEX/status/2131020791466917926"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-11T09:16:11.509Z"
+  "collectedAt": "2026-12-11T10:58:22.631Z"
 }
