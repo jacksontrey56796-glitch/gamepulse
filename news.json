@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-11T20:11:19.358Z",
+  "updatedAt": "2026-12-11T21:29:14.742Z",
   "stories": [
+    {
+      "id": "https://x.com/backbone/status/2131479133167169761",
+      "title": "Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app https://backbone.com/fortnite …",
+      "summary": "Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app https://backbone.com/fortnite for details Media Media Media",
+      "url": "https://x.com/backbone/status/2131479133167169761",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 11 Dec 2026 20:00:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T21:29:14.744Z"
+    },
     {
       "id": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
       "title": "Impressions: Pokémon Pokopia&#039;s Dazzling Decorations Has Turned Me Into A Diva",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-09T00:31:09.788Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2130392156007518212#m",
-      "title": "A new world to explore!",
-      "summary": "A new world to explore!",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2130392156007518212#m",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 08 Dec 2026 20:00:45 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-09T23:29:04.759Z"
     }
   ],
   "sourceStatus": [
@@ -2114,7 +2114,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2147,6 +2148,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/backbone/status/2131479133167169761",
     "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
     "https://x.com/HYPEX/status/2131439513763295577",
     "https://fortnitenews.com/fortnite-design-director-defends-epics-use-of-ai/",
@@ -2193,12 +2195,8 @@
     "https://x.com/HYPEX/status/2131178622451081380",
     "https://x.com/HYPEX/status/2131177966751437122",
     "https://x.com/HYPEX/status/2131177537887990057",
-    "https://x.com/HYPEX/status/2131169912639160633",
-    "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
-    "http://nitter.mizuki.st/Fortnite/status/2131057536891752608#m",
-    "http://nitter.mizuki.st/FortniteStatus/status/2131027060042727649#m",
-    "http://nitter.mizuki.st/Fortnite/status/2131026489944777125#m"
+    "https://x.com/HYPEX/status/2131169912639160633"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-11T20:11:19.359Z"
+  "collectedAt": "2026-12-11T21:29:14.744Z"
 }
