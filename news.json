@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:31:16.650Z",
+  "updatedAt": "2026-12-12T09:00:36.101Z",
   "stories": [
     {
       "id": "https://x.com/HYPEX/status/2131540310056694123",
@@ -2114,7 +2114,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2185,5 +2186,5 @@
     "https://x.com/HYPEX/status/2131169912639160633"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-12T07:31:16.651Z"
+  "collectedAt": "2026-12-12T09:00:36.102Z"
 }
