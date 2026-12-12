@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:53:09.745Z",
+  "updatedAt": "2026-12-12T07:31:16.650Z",
   "stories": [
     {
       "id": "https://x.com/HYPEX/status/2131540310056694123",
@@ -2114,8 +2114,7 @@
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 429"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2168,13 +2167,11 @@
     "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
     "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
     "https://www.ign.com/articles/best-pokemon-gift-ideas-2026",
-    "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
     "https://x.com/HYPEX/status/2131241632108523973",
     "https://x.com/HYPEX/status/2131239881997258846",
     "https://x.com/HYPEX/status/2131235775115378987",
     "https://x.com/HYPEX/status/2131235021558014317",
     "https://x.com/HYPEX/status/2131234715180966034",
-    "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
     "https://x.com/HYPEX/status/2131205895417917860",
     "https://x.com/HYPEX/status/2131202509742264603",
     "https://x.com/Fortnite/status/2131202194905145652",
@@ -2188,5 +2185,5 @@
     "https://x.com/HYPEX/status/2131169912639160633"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-12T05:53:09.746Z"
+  "collectedAt": "2026-12-12T07:31:16.651Z"
 }
