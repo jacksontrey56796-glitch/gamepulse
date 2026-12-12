@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:03:59.043Z",
+  "updatedAt": "2026-12-12T16:07:38.841Z",
   "stories": [
     {
       "id": "https://fortnitenews.com/fortnite-announces-winterfest-2026/",
@@ -2110,7 +2110,7 @@
     {
       "name": "Fortnite X (Official)",
       "ok": false,
-      "error": "Fortnite X (Official) feed failed: HTTP 404"
+      "error": "Fortnite X (Official) feed failed: HTTP 429"
     },
     {
       "name": "HYPEX",
@@ -2162,25 +2162,8 @@
     "https://fortnitenews.com/fortnite-design-director-defends-epics-use-of-ai/",
     "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
-    "https://x.com/Fortnite/status/2131404937687130513",
-    "http://nitter.mizuki.st/Fortnite/status/2131404937687130513#m",
-    "https://x.com/HYPEX/status/2131241632108523973",
-    "https://x.com/HYPEX/status/2131239881997258846",
-    "https://x.com/HYPEX/status/2131235775115378987",
-    "https://x.com/HYPEX/status/2131235021558014317",
-    "https://x.com/HYPEX/status/2131234715180966034",
-    "https://x.com/HYPEX/status/2131205895417917860",
-    "https://x.com/HYPEX/status/2131202509742264603",
-    "https://x.com/Fortnite/status/2131202194905145652",
-    "https://x.com/HYPEX/status/2131202067805184491",
-    "https://x.com/Fortnite/status/2131192288718295387",
-    "https://x.com/HYPEX/status/2131191815583793238",
-    "https://x.com/Fortnite/status/2131180921806287129",
-    "https://x.com/HYPEX/status/2131178622451081380",
-    "https://x.com/HYPEX/status/2131177966751437122",
-    "https://x.com/HYPEX/status/2131177537887990057",
-    "https://x.com/HYPEX/status/2131169912639160633"
+    "http://nitter.mizuki.st/Fortnite/status/2131404937687130513#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-12T15:03:59.044Z"
+  "collectedAt": "2026-12-12T16:07:38.842Z"
 }
