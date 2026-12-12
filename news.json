@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-12T13:55:11.736Z",
+  "updatedAt": "2026-12-12T15:03:59.043Z",
   "stories": [
+    {
+      "id": "https://fortnitenews.com/fortnite-announces-winterfest-2026/",
+      "title": "Fortnite Announces Winterfest 2026",
+      "summary": "Epic Games has officially announced Fortnite's Winterfest 2026 event, set to start on December 17. &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here ! The announcement came alongside a new cinematic trailer, introduced with the message \"Warm",
+      "url": "https://fortnitenews.com/fortnite-announces-winterfest-2026/",
+      "source": "Fortnite News",
+      "date": "Sat, 12 Dec 2026 14:26:10 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-12T15:03:59.044Z"
+    },
     {
       "id": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
       "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
@@ -2086,21 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-09T23:29:04.759Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
-      "title": "Nintendo Misses Out On BAFTA 2027 Best Game Longlist",
-      "summary": "Ocarina of Time, Pokopia, and Nintendo Switch Sports Resort get noms elsewhere. BAFTA has announced the 2027 BAFTA Game Awards longlist , but there's a small surprise in store for Switch owners — no Nintendo games have made the Best Game list. Obviously, the big one is Zelda: Ocarina of Time , but as per BAFTA's own rules , remakes aren't eligible ",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
-      "source": "Nintendo Life",
-      "date": "Tue, 08 Dec 2026 22:00:00 GMT",
-      "games": [
-        "pokemon",
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-08T22:29:54.165Z"
     }
   ],
   "sourceStatus": [
@@ -2110,11 +2109,13 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": true
+      "ok": false,
+      "error": "Fortnite X (Official) feed failed: HTTP 404"
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2146,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://fortnitenews.com/fortnite-announces-winterfest-2026/",
     "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
     "https://x.com/HYPEX/status/2131540310056694123",
     "https://x.com/HYPEX/status/2131532842995790078",
@@ -2180,5 +2182,5 @@
     "https://x.com/HYPEX/status/2131169912639160633"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-12T13:55:11.737Z"
+  "collectedAt": "2026-12-12T15:03:59.044Z"
 }
