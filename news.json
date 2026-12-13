@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-13T22:04:26.162Z",
+  "updatedAt": "2026-12-13T23:07:34.833Z",
   "stories": [
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2132234165966012462#m",
+      "title": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
+      "summary": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2132234165966012462#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 13 Dec 2026 22:00:14 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-13T23:07:34.834Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2132187436801528269#m",
       "title": "December 17 🚨 Doctor Doom lands in Fortnite Reload with a new Marvel map!",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-10T04:30:28.597Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2130663976451309569",
-      "title": "Breaking barriers and hopping into the next journey. Post Malone is landing in Fortnite soon. Watch the full trailer: https://youtu.be/Mbdu…",
-      "summary": "Breaking barriers and hopping into the next journey. Post Malone is landing in Fortnite soon. Watch the full trailer: https://youtu.be/MbdufzrB64A Media",
-      "url": "https://x.com/Fortnite/status/2130663976451309569",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 09 Dec 2026 14:00:52 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-09T14:06:59.429Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "http://nitter.mizuki.st/Fortnite/status/2132234165966012462#m",
     "http://nitter.mizuki.st/Fortnite/status/2132187436801528269#m",
     "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
     "http://nitter.mizuki.st/Fortnite/status/2131905696799338979#m",
@@ -2156,5 +2157,5 @@
     "https://x.com/HYPEX/status/2131894609244770351"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-13T22:04:26.162Z"
+  "collectedAt": "2026-12-13T23:07:34.834Z"
 }
