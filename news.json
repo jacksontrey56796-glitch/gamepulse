@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-14T19:02:36.784Z",
+  "updatedAt": "2026-12-14T20:21:54.093Z",
   "stories": [
+    {
+      "id": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
+      "title": "Nintendo To Copycat Games On The eShop: GTFO",
+      "summary": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop. GameDiscoverCo's Simon Carless shared an image of the new guidelines, which reportedly go into effect on January 6, 2027. Game Developer verified the authenticity of the document, which states that the aim is give users ",
+      "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
+      "source": "GameSpot",
+      "date": "Mon, 14 Dec 2026 18:56:46 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T20:21:54.095Z"
+    },
     {
       "id": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
       "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
@@ -18,7 +32,7 @@
     {
       "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
       "title": "Review: Stage Tour (Switch 2) - Captures Guitar Hero&#039;s Gameplay, But Not Its Soul",
-      "summary": "Fading rock star. One of my most prominent memories of the Wii was spending night after night playing Guitar Hero 3: Legends of Rock . It was my introduction to the series and remains my favourite to this day. I practiced enough that I could nail most songs in expert mode, though I was never able to beat Through the Fire and the Flames – that one w",
+      "summary": "Fading rock star. One of my most prominent memories of the Wii was spending night after night playing Guitar Hero 3: Legends of Rock . It was my introduction to the series and remains my favourite to this day. I practiced enough that I could nail most songs in expert mode, though I was never able to beat Through the Fire and Flames – that one was j",
       "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
       "source": "Nintendo Life",
       "date": "Mon, 14 Dec 2026 18:00:00 GMT",
@@ -56,6 +70,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-14T17:40:47.746Z"
+    },
+    {
+      "id": "http://nitter.mie.foundation/Fortnite/status/2132522806885941496#m",
+      "title": "Deck the halls with lots of Sprites Fa la la la la la la la la",
+      "summary": "Deck the halls with lots of Sprites Fa la la la la la la la la",
+      "url": "http://nitter.mie.foundation/Fortnite/status/2132522806885941496#m",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 14 Dec 2026 17:07:12 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T20:21:54.095Z"
     },
     {
       "id": "https://x.com/Fortnite/status/2132522806885941496",
@@ -100,20 +128,6 @@
       "addedAt": "2026-12-14T17:40:47.746Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2132498347751784847",
-      "title": "Mastery Monday is LIVE NOW in First Person Battle Royale and Battle Royale! Double Sprite Dust and 2x Sprite XP are running, plus extra Spr…",
-      "summary": "Mastery Monday is LIVE NOW in First Person Battle Royale and Battle Royale! Double Sprite Dust and 2x Sprite XP are running, plus extra Sprite chests on the map to find 💫 Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
-      "url": "https://x.com/Fortnite/status/2132498347751784847",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 14 Dec 2026 15:30:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T17:40:47.746Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2132498347751784847#m",
       "title": "Mastery Monday is LIVE NOW in First Person Battle Royale and Battle Royale! Double Sprite Dust and 2x Sprite XP are running, plus extra Sprite chests on the map to find 💫",
       "summary": "Mastery Monday is LIVE NOW in First Person Battle Royale and Battle Royale! Double Sprite Dust and 2x Sprite XP are running, plus extra Sprite chests on the map to find 💫 Fortnite (@Fortnite) Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests — http://nitter.mie.foundati",
@@ -126,6 +140,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T16:05:11.694Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2132498347751784847",
+      "title": "Mastery Monday is LIVE NOW in First Person Battle Royale and Battle Royale! Double Sprite Dust and 2x Sprite XP are running, plus extra Spr…",
+      "summary": "Mastery Monday is LIVE NOW in First Person Battle Royale and Battle Royale! Double Sprite Dust and 2x Sprite XP are running, plus extra Sprite chests on the map to find 💫 Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
+      "url": "https://x.com/Fortnite/status/2132498347751784847",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 14 Dec 2026 15:30:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T17:40:47.746Z"
     },
     {
       "id": "https://www.ign.com/articles/switch-2-console-nintendo-switch-sports-resort-bundle-on-sale-december-2026",
@@ -156,20 +184,6 @@
       "addedAt": "2026-12-14T16:05:11.694Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2132483287901970499",
-      "title": "Unleash Doomsday December 17 🕶️",
-      "summary": "Unleash Doomsday December 17 🕶️",
-      "url": "https://x.com/Fortnite/status/2132483287901970499",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 14 Dec 2026 14:30:10 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T17:40:47.746Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2132483287901970499#m",
       "title": "Unleash Doomsday December 17 🕶️",
       "summary": "Unleash Doomsday December 17 🕶️",
@@ -182,6 +196,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T16:05:11.694Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2132483287901970499",
+      "title": "Unleash Doomsday December 17 🕶️",
+      "summary": "Unleash Doomsday December 17 🕶️",
+      "url": "https://x.com/Fortnite/status/2132483287901970499",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 14 Dec 2026 14:30:10 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T17:40:47.746Z"
     },
     {
       "id": "https://www.gamespot.com/articles/super-mario-galaxy-movie-helps-universal-reach-a-box-office-milestone-for-only-the-second-time/",
@@ -240,20 +268,6 @@
       "addedAt": "2026-12-14T17:40:47.746Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2132477341486268465",
-      "title": "Drop into Doomsday Island and fight alongside the Avengers or Doctor Doom!",
-      "summary": "Drop into Doomsday Island and fight alongside the Avengers or Doctor Doom! Media",
-      "url": "https://x.com/Fortnite/status/2132477341486268465",
-      "source": "Fortnite X (Official)",
-      "date": "Mon, 14 Dec 2026 14:06:32 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T17:40:47.746Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2132477341486268465#m",
       "title": "Drop into Doomsday Island and fight alongside the Avengers or Doctor Doom!",
       "summary": "Drop into Doomsday Island and fight alongside the Avengers or Doctor Doom! Video",
@@ -266,6 +280,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2132477341486268465",
+      "title": "Drop into Doomsday Island and fight alongside the Avengers or Doctor Doom!",
+      "summary": "Drop into Doomsday Island and fight alongside the Avengers or Doctor Doom! Media",
+      "url": "https://x.com/Fortnite/status/2132477341486268465",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 14 Dec 2026 14:06:32 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T17:40:47.746Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2132476558065488191",
@@ -394,20 +422,6 @@
       "addedAt": "2026-12-11T03:58:23.592Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2132234165966012462",
-      "title": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
-      "summary": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
-      "url": "https://x.com/Fortnite/status/2132234165966012462",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 13 Dec 2026 22:00:14 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T02:09:05.139Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2132234165966012462#m",
       "title": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
       "summary": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
@@ -420,6 +434,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2132234165966012462",
+      "title": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
+      "summary": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
+      "url": "https://x.com/Fortnite/status/2132234165966012462",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 13 Dec 2026 22:00:14 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T02:09:05.139Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2132234165966012462#m",
@@ -436,20 +464,6 @@
       "addedAt": "2026-12-13T23:07:34.834Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2132187436801528269",
-      "title": "December 17 🚨 Doctor Doom lands in Fortnite Reload with a new Marvel map!",
-      "summary": "December 17 🚨 Doctor Doom lands in Fortnite Reload with a new Marvel map! Media",
-      "url": "https://x.com/Fortnite/status/2132187436801528269",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 13 Dec 2026 18:54:33 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T02:09:05.139Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2132187436801528269#m",
       "title": "December 17 🚨 Doctor Doom lands in Fortnite Reload with a new Marvel map!",
       "summary": "December 17 🚨 Doctor Doom lands in Fortnite Reload with a new Marvel map! Video",
@@ -462,6 +476,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2132187436801528269",
+      "title": "December 17 🚨 Doctor Doom lands in Fortnite Reload with a new Marvel map!",
+      "summary": "December 17 🚨 Doctor Doom lands in Fortnite Reload with a new Marvel map! Media",
+      "url": "https://x.com/Fortnite/status/2132187436801528269",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 13 Dec 2026 18:54:33 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T02:09:05.139Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2132187436801528269#m",
@@ -576,20 +604,6 @@
       "addedAt": "2026-12-13T02:47:10.881Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131905696799338979",
-      "title": "The Dragon Warrior has arrived. Kung Fu Panda is now in the Shop 🐉",
-      "summary": "The Dragon Warrior has arrived. Kung Fu Panda is now in the Shop 🐉",
-      "url": "https://x.com/Fortnite/status/2131905696799338979",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 13 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-13T00:59:30.688Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131905696799338979#m",
       "title": "The Dragon Warrior has arrived. Kung Fu Panda is now in the Shop 🐉",
       "summary": "The Dragon Warrior has arrived. Kung Fu Panda is now in the Shop 🐉",
@@ -602,6 +616,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131905696799338979",
+      "title": "The Dragon Warrior has arrived. Kung Fu Panda is now in the Shop 🐉",
+      "summary": "The Dragon Warrior has arrived. Kung Fu Panda is now in the Shop 🐉",
+      "url": "https://x.com/Fortnite/status/2131905696799338979",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 13 Dec 2026 00:15:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-13T00:59:30.688Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131905696799338979#m",
@@ -716,20 +744,6 @@
       "addedAt": "2026-12-12T18:25:25.449Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131796458538184919",
-      "title": "Her hips ain’t ever lie 😜 unlock Shakira’s Outfit in the Infinite Battle Pass!",
-      "summary": "Her hips ain’t ever lie 😜 unlock Shakira’s Outfit in the Infinite Battle Pass! Media",
-      "url": "https://x.com/Fortnite/status/2131796458538184919",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 12 Dec 2026 17:00:57 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-12T18:25:25.449Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131796458538184919#m",
       "title": "Her hips ain’t ever lie 😜 unlock Shakira’s Outfit in the Infinite Battle Pass!",
       "summary": "Her hips ain’t ever lie 😜 unlock Shakira’s Outfit in the Infinite Battle Pass! Video",
@@ -742,6 +756,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131796458538184919",
+      "title": "Her hips ain’t ever lie 😜 unlock Shakira’s Outfit in the Infinite Battle Pass!",
+      "summary": "Her hips ain’t ever lie 😜 unlock Shakira’s Outfit in the Infinite Battle Pass! Media",
+      "url": "https://x.com/Fortnite/status/2131796458538184919",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 12 Dec 2026 17:00:57 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-12T18:25:25.449Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131796458538184919#m",
@@ -758,20 +786,6 @@
       "addedAt": "2026-12-12T17:27:01.800Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131778065688920243",
-      "title": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match…",
-      "summary": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to a",
-      "url": "https://x.com/Fortnite/status/2131778065688920243",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 12 Dec 2026 15:47:52 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-12T18:25:25.449Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131778065688920243#m",
       "title": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to all Infinite Sprite variants ⚔️ Loot more Infinite weapons from regular chests ♾️ Earn 2x progress on the Infinite Progression Track",
       "summary": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to a",
@@ -784,6 +798,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131778065688920243",
+      "title": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match…",
+      "summary": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to a",
+      "url": "https://x.com/Fortnite/status/2131778065688920243",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 12 Dec 2026 15:47:52 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-12T18:25:25.449Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131778065688920243#m",
@@ -870,20 +898,6 @@
       "addedAt": "2026-12-12T18:25:25.449Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131751183127826899",
-      "title": "Warm wishes and hot drops on the horizon ❤️❄️🎁 Winterfest begins December 17!",
-      "summary": "Warm wishes and hot drops on the horizon ❤️❄️🎁 Winterfest begins December 17! Media",
-      "url": "https://x.com/Fortnite/status/2131751183127826899",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 12 Dec 2026 14:01:02 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-12T18:25:25.449Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131751183127826899#m",
       "title": "Warm wishes and hot drops on the horizon ❤️❄️🎁 Winterfest begins December 17!",
       "summary": "Warm wishes and hot drops on the horizon ❤️❄️🎁 Winterfest begins December 17! Video",
@@ -896,6 +910,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131751183127826899",
+      "title": "Warm wishes and hot drops on the horizon ❤️❄️🎁 Winterfest begins December 17!",
+      "summary": "Warm wishes and hot drops on the horizon ❤️❄️🎁 Winterfest begins December 17! Media",
+      "url": "https://x.com/Fortnite/status/2131751183127826899",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 12 Dec 2026 14:01:02 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-12T18:25:25.449Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131751183127826899#m",
@@ -1010,20 +1038,6 @@
       "addedAt": "2026-12-11T22:39:45.453Z"
     },
     {
-      "id": "https://x.com/backbone/status/2131479133167169761",
-      "title": "Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app https://backbone.com/fortnite …",
-      "summary": "Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app https://backbone.com/fortnite for details Media Media Media",
-      "url": "https://x.com/backbone/status/2131479133167169761",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 11 Dec 2026 20:00:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T21:29:14.744Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/backbone/status/2131479133167169761#m",
       "title": "RT by @Fortnite: Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app https://backbone.com/fortnite for details",
       "summary": "Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app backbone.com/fortnite for details Video Video Video",
@@ -1036,6 +1050,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/backbone/status/2131479133167169761",
+      "title": "Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app https://backbone.com/fortnite …",
+      "summary": "Unlock Clyde with any Backbone controller 🎁 Already have a Backbone 🎮? Claim your code in the Backbone app https://backbone.com/fortnite for details Media Media Media",
+      "url": "https://x.com/backbone/status/2131479133167169761",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 11 Dec 2026 20:00:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T21:29:14.744Z"
     },
     {
       "id": "http://nitter.mizuki.st/backbone/status/2131479133167169761#m",
@@ -1122,20 +1150,6 @@
       "addedAt": "2026-12-11T17:28:06.736Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131404937687130513",
-      "title": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: D…",
-      "summary": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: Drop with Cyclops' Visor and a Shield Breaker AR 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Every elimination, assi",
-      "url": "https://x.com/Fortnite/status/2131404937687130513",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 11 Dec 2026 15:05:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T15:54:37.362Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131404937687130513#m",
       "title": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: Drop with Cyclops' Visor and a Shield Breaker AR",
       "summary": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: Drop with Cyclops' Visor and a Shield Breaker AR Fortnite (@Fortnite) 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Ev",
@@ -1148,6 +1162,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131404937687130513",
+      "title": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: D…",
+      "summary": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: Drop with Cyclops' Visor and a Shield Breaker AR 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Every elimination, assi",
+      "url": "https://x.com/Fortnite/status/2131404937687130513",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 11 Dec 2026 15:05:11 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T15:54:37.362Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131404937687130513#m",
@@ -1514,20 +1542,6 @@
       "addedAt": "2026-12-11T15:54:37.362Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131202194905145652",
-      "title": "IT’S DESTINED. FINAL FANTASY VII Remake Series comes to Fortnite in 2027.",
-      "summary": "IT’S DESTINED. FINAL FANTASY VII Remake Series comes to Fortnite in 2027. Media",
-      "url": "https://x.com/Fortnite/status/2131202194905145652",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 11 Dec 2026 01:39:33 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T15:54:37.362Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131202194905145652#m",
       "title": "IT’S DESTINED. FINAL FANTASY VII Remake Series comes to Fortnite in 2027.",
       "summary": "IT’S DESTINED. FINAL FANTASY VII Remake Series comes to Fortnite in 2027. Video",
@@ -1540,6 +1554,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131202194905145652",
+      "title": "IT’S DESTINED. FINAL FANTASY VII Remake Series comes to Fortnite in 2027.",
+      "summary": "IT’S DESTINED. FINAL FANTASY VII Remake Series comes to Fortnite in 2027. Media",
+      "url": "https://x.com/Fortnite/status/2131202194905145652",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 11 Dec 2026 01:39:33 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T15:54:37.362Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131202194905145652#m",
@@ -1584,20 +1612,6 @@
       "addedAt": "2026-12-11T02:18:51.571Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131192288718295387",
-      "title": "The very first Infinite Hours of the season land this Saturday! 💫 Hunt Infinites and collect unvaulted Sprite variants in Battle Royale an…",
-      "summary": "The very first Infinite Hours of the season land this Saturday! 💫 Hunt Infinites and collect unvaulted Sprite variants in Battle Royale and First Person BR. 🚍 Drop with the Infinite Stampede SMG ⚡️ Three Shockwaves for everyone off the Bus ⚔️ Infinite weapons added to regular chests 🆕 Four Sprites from Season 3 and their variants are unvaulted ⏰",
-      "url": "https://x.com/Fortnite/status/2131192288718295387",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 11 Dec 2026 01:00:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T15:54:37.362Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131192288718295387#m",
       "title": "The very first Infinite Hours of the season land this Saturday! 💫 Hunt Infinites and collect unvaulted Sprite variants in Battle Royale and First Person BR. 🚍 Drop with the Infinite Stampede SMG ⚡️ Three Shockwaves for everyone off the Bus ⚔️ Infinite weapons added to regular chests 🆕 Four Sprites from Season 3 and their variants are unvaulted ⏰ Dec 12 from 2–4 PM and 9–11 PM ET ♾️ Earn double progress on the Infinite Progression Track",
       "summary": "The very first Infinite Hours of the season land this Saturday! 💫 Hunt Infinites and collect unvaulted Sprite variants in Battle Royale and First Person BR. 🚍 Drop with the Infinite Stampede SMG ⚡️ Three Shockwaves for everyone off the Bus ⚔️ Infinite weapons added to regular chests 🆕 Four Sprites from Season 3 and their variants are unvaulted ⏰",
@@ -1610,6 +1624,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131192288718295387",
+      "title": "The very first Infinite Hours of the season land this Saturday! 💫 Hunt Infinites and collect unvaulted Sprite variants in Battle Royale an…",
+      "summary": "The very first Infinite Hours of the season land this Saturday! 💫 Hunt Infinites and collect unvaulted Sprite variants in Battle Royale and First Person BR. 🚍 Drop with the Infinite Stampede SMG ⚡️ Three Shockwaves for everyone off the Bus ⚔️ Infinite weapons added to regular chests 🆕 Four Sprites from Season 3 and their variants are unvaulted ⏰",
+      "url": "https://x.com/Fortnite/status/2131192288718295387",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 11 Dec 2026 01:00:11 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T15:54:37.362Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131192288718295387#m",
@@ -1654,20 +1682,6 @@
       "addedAt": "2026-12-11T15:54:37.362Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131180921806287129",
-      "title": "Which Posty are you feeling today? The ultra customizable Post Malone is now in the Shop!",
-      "summary": "Which Posty are you feeling today? The ultra customizable Post Malone is now in the Shop!",
-      "url": "https://x.com/Fortnite/status/2131180921806287129",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 11 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T15:54:37.362Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131180921806287129#m",
       "title": "Which Posty are you feeling today? The ultra customizable Post Malone is now in the Shop!",
       "summary": "Which Posty are you feeling today? The ultra customizable Post Malone is now in the Shop!",
@@ -1680,6 +1694,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131180921806287129",
+      "title": "Which Posty are you feeling today? The ultra customizable Post Malone is now in the Shop!",
+      "summary": "Which Posty are you feeling today? The ultra customizable Post Malone is now in the Shop!",
+      "url": "https://x.com/Fortnite/status/2131180921806287129",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 11 Dec 2026 00:15:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T15:54:37.362Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131180921806287129#m",
@@ -1794,20 +1822,6 @@
       "addedAt": "2026-12-10T17:33:51.944Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131057536891752608",
-      "title": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop wi…",
-      "summary": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop with Cyclops’ Visor 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Every elimination, assist, chest, and ammo box levels",
-      "url": "https://x.com/Fortnite/status/2131057536891752608",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 10 Dec 2026 16:04:44 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-10T17:33:51.944Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131057536891752608#m",
       "title": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop with Cyclops’ Visor",
       "summary": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop with Cyclops’ Visor Fortnite (@Fortnite) 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Every elimination, assist, chest",
@@ -1820,6 +1834,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2131057536891752608",
+      "title": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop wi…",
+      "summary": "Eyes up. Level up. 👀 First Person Friday is tomorrow. ⬆️ All day: double XP only in First Person Battle Royale 🕶️ 6 PM – 9 PM ET: Drop with Cyclops’ Visor 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Every elimination, assist, chest, and ammo box levels",
+      "url": "https://x.com/Fortnite/status/2131057536891752608",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 10 Dec 2026 16:04:44 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-10T17:33:51.944Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131057536891752608#m",
@@ -1962,20 +1990,6 @@
       "addedAt": "2026-12-10T14:12:53.844Z"
     },
     {
-      "id": "https://x.com/FortniteStatus/status/2131027060042727649",
-      "title": "Our first Fortnite Infinite ♾️ balance adjustments are live, tuning weapons and items and changing up the pace of the game. Drop in and let…",
-      "summary": "Our first Fortnite Infinite ♾️ balance adjustments are live, tuning weapons and items and changing up the pace of the game. Drop in and let us know how it feels! Changes below: 🔨 Stormbreaker and Mjolnir: Faster flight, plus more lightning damage for Mjolnir. We’ve also reduced the range for Visualized Audio others see when you’re flying. 🃏 Gambi",
-      "url": "https://x.com/FortniteStatus/status/2131027060042727649",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 10 Dec 2026 14:03:38 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-10T16:00:20.678Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/FortniteStatus/status/2131027060042727649#m",
       "title": "RT by @Fortnite: Our first Fortnite Infinite ♾️ balance adjustments are live, tuning weapons and items and changing up the pace of the game. Drop in and let us know how it feels! Changes below: 🔨 Stormbreaker and Mjolnir: Faster flight, plus more lightning damage for Mjolnir. We’ve also reduced the range for Visualized Audio others see when you’re flying. 🃏 Gambit’s Deck: More player and environment damage, better homing, a shorter double jump cooldown, and bigger secondary fire projectiles. 👀 Cyclops’ Visor: More primary fire damage and less secondary fire environment damage. 🔫 Stampede SMG, Lancehead Pistol, and Shield Breaker AR: More environment damage. The Stampede and Lancehead also deal more player damage, and the Stampede fires faster while sprinting. 🌀 Storm: Moves farther in circles 4 through 7 and waits less in 5 through 7 to keep the action going after the Infinites land.. 🎯 Crown Holder AR: Less damage and headshot damage, more hip fire spread, and less damage at range. 🔭 Wall Warden DMR: Less damage up close, but deals higher damage at longer ranges. ♾️ Infinite Crown Holder AR and Infinite Last Gasp Pistol: Less damage and headshot damage. 🗼 Infinite Towers (Vaults): More towers now open at lower invasion levels, and the Infinite Crown Holder AR now appears at higher invasion levels. 💙 Shield Potion: Now restores more shields up front, instead of starting slow and ramping up. 👻 Ghost Sprite and Hired NPCs: Shorter Ghost Reload invisibility with a longer cooldown, and less shield for Heavy and Medic NPCs.",
       "summary": "Our first Fortnite Infinite ♾️ balance adjustments are live, tuning weapons and items and changing up the pace of the game. Drop in and let us know how it feels! Changes below: 🔨 Stormbreaker and Mjolnir: Faster flight, plus more lightning damage for Mjolnir. We’ve also reduced the range for Visualized Audio others see when you’re flying. 🃏 Gambi",
@@ -1988,6 +2002,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T14:15:45.913Z"
+    },
+    {
+      "id": "https://x.com/FortniteStatus/status/2131027060042727649",
+      "title": "Our first Fortnite Infinite ♾️ balance adjustments are live, tuning weapons and items and changing up the pace of the game. Drop in and let…",
+      "summary": "Our first Fortnite Infinite ♾️ balance adjustments are live, tuning weapons and items and changing up the pace of the game. Drop in and let us know how it feels! Changes below: 🔨 Stormbreaker and Mjolnir: Faster flight, plus more lightning damage for Mjolnir. We’ve also reduced the range for Visualized Audio others see when you’re flying. 🃏 Gambi",
+      "url": "https://x.com/FortniteStatus/status/2131027060042727649",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 10 Dec 2026 14:03:38 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-10T16:00:20.678Z"
     },
     {
       "id": "http://nitter.mizuki.st/FortniteStatus/status/2131027060042727649#m",
@@ -2032,20 +2060,6 @@
       "addedAt": "2026-12-10T14:12:53.844Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2131026489944777125",
-      "title": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week!",
-      "summary": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week! Media",
-      "url": "https://x.com/Fortnite/status/2131026489944777125",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 10 Dec 2026 14:01:22 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-10T14:12:53.844Z"
-    },
-    {
       "id": "http://nitter.mie.foundation/Fortnite/status/2131026489944777125#m",
       "title": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week!",
       "summary": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week! Video",
@@ -2060,6 +2074,20 @@
       "addedAt": "2026-12-14T14:15:45.913Z"
     },
     {
+      "id": "https://x.com/Fortnite/status/2131026489944777125",
+      "title": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week!",
+      "summary": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week! Media",
+      "url": "https://x.com/Fortnite/status/2131026489944777125",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 10 Dec 2026 14:01:22 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-10T14:12:53.844Z"
+    },
+    {
       "id": "http://nitter.mizuki.st/Fortnite/status/2131026489944777125#m",
       "title": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week!",
       "summary": "Skadoosh ✊💥 The Kung Fu Panda squad is training up for their Fortnite debut this week! Video",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-10T20:29:16.444Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2131020791466917926",
-      "title": "Fortnite Support's answer to \"Can I exchange the Solid Gold Captain outfit I received in Fortnite?\" [Noticed by @mahdy358]",
-      "summary": "Fortnite Support's answer to \"Can I exchange the Solid Gold Captain outfit I received in Fortnite?\" [Noticed by @mahdy358]",
-      "url": "https://x.com/HYPEX/status/2131020791466917926",
-      "source": "HYPEX",
-      "date": "Thu, 10 Dec 2026 13:38:43 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-10T14:12:53.844Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
-      "title": "Digital Foundry Delivers Its Tech Review For Xenoblade Chronicles 3 On Switch 2",
-      "summary": "A \"substantial\" upgrade. The tech experts over at Digital Foundry have offered up their verdict on Xenoblade Chronicles 3 - Nintendo Switch 2 Edition , to see just how much of an upgrade this new version is over the original. In short, it's substantial. While impressive on Switch 1, the original suffered from frequent frame rate drops into the 20s ",
-      "url": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
-      "source": "Nintendo Life",
-      "date": "Thu, 10 Dec 2026 09:45:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-10T10:27:37.817Z"
     }
   ],
   "sourceStatus": [
@@ -2113,7 +2113,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2145,25 +2146,27 @@
     }
   ],
   "newStoryIds": [
+    "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
     "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
     "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
     "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
     "https://x.com/HYPEX/status/2132522920828399810",
+    "http://nitter.mie.foundation/Fortnite/status/2132522806885941496#m",
     "https://x.com/Fortnite/status/2132522806885941496",
     "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop",
     "https://www.ign.com/articles/duskbloods-limited-edition-nintendo-switch-2-preorders-uk",
-    "https://x.com/Fortnite/status/2132498347751784847",
     "http://nitter.mie.foundation/Fortnite/status/2132498347751784847#m",
+    "https://x.com/Fortnite/status/2132498347751784847",
     "https://www.ign.com/articles/switch-2-console-nintendo-switch-sports-resort-bundle-on-sale-december-2026",
     "https://www.nintendolife.com/news/2026/12/video-heres-how-yooka-laylee-and-the-impossible-lair-performs-on-switch-2",
-    "https://x.com/Fortnite/status/2132483287901970499",
     "http://nitter.mie.foundation/Fortnite/status/2132483287901970499#m",
+    "https://x.com/Fortnite/status/2132483287901970499",
     "https://www.gamespot.com/articles/super-mario-galaxy-movie-helps-universal-reach-a-box-office-milestone-for-only-the-second-time/",
     "https://x.com/HYPEX/status/2132478484681220440",
     "https://x.com/HYPEX/status/2132477701328195752",
     "https://x.com/HYPEX/status/2132477486290096151",
-    "https://x.com/Fortnite/status/2132477341486268465",
     "http://nitter.mie.foundation/Fortnite/status/2132477341486268465#m",
+    "https://x.com/Fortnite/status/2132477341486268465",
     "https://x.com/HYPEX/status/2132476558065488191",
     "https://x.com/HYPEX/status/2132476357200474337",
     "https://x.com/HYPEX/status/2132476213784363414",
@@ -2172,12 +2175,11 @@
     "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-zero-chill",
     "https://x.com/HYPEX/status/2132257030932984304",
     "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
-    "https://x.com/Fortnite/status/2132234165966012462",
     "http://nitter.mie.foundation/Fortnite/status/2132234165966012462#m",
+    "https://x.com/Fortnite/status/2132234165966012462",
     "http://nitter.mizuki.st/Fortnite/status/2132234165966012462#m",
-    "https://x.com/Fortnite/status/2132187436801528269",
     "http://nitter.mie.foundation/Fortnite/status/2132187436801528269#m",
-    "http://nitter.mizuki.st/Fortnite/status/2132187436801528269#m",
+    "https://x.com/Fortnite/status/2132187436801528269",
     "https://x.com/HYPEX/status/2132182652308603130",
     "https://x.com/HYPEX/status/2132181854262526212",
     "https://x.com/HYPEX/status/2132176662276231597",
@@ -2198,5 +2200,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2131026489944777125#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-14T19:02:36.785Z"
+  "collectedAt": "2026-12-14T20:21:54.095Z"
 }
