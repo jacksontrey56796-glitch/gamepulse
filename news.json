@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-14T17:40:47.745Z",
+  "updatedAt": "2026-12-14T19:02:36.784Z",
   "stories": [
+    {
+      "id": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+      "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+      "summary": "Nintendo is seemingly taking steps to block the low-effort, low-quality shovelware and copycat games that have plagued the Switch and Switch 2 eShop for years now. Read more",
+      "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+      "source": "Eurogamer",
+      "date": "Mon, 14 Dec 2026 18:31:00 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T19:02:36.785Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
+      "title": "Review: Stage Tour (Switch 2) - Captures Guitar Hero&#039;s Gameplay, But Not Its Soul",
+      "summary": "Fading rock star. One of my most prominent memories of the Wii was spending night after night playing Guitar Hero 3: Legends of Rock . It was my introduction to the series and remains my favourite to this day. I practiced enough that I could nail most songs in expert mode, though I was never able to beat Through the Fire and the Flames – that one w",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
+      "source": "Nintendo Life",
+      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-14T19:02:36.785Z"
+    },
     {
       "id": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
       "title": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
@@ -102,7 +130,7 @@
     {
       "id": "https://www.ign.com/articles/switch-2-console-nintendo-switch-sports-resort-bundle-on-sale-december-2026",
       "title": "How to Get a Switch 2 Console + Nintendo Switch Sports Resort Bundle for as Little as $400",
-      "summary": "Here’s a fun way to save up to $130 on the Switch 2 + Nintendo Switch Sports Resort bundle. The bundle, which includes the Switch 2 console and a digital pack-in game, normally costs $529.99. However, thanks to Nintendo’s Holiday sale , it’s currently on sale for $499.99. And right now, Nintendo Store credit happens to be on sale at Costco, which m",
+      "summary": "Here’s a fun way to save up to $130 on the Switch 2 + Nintendo Switch Sports Resort bundle . The bundle, which includes the Switch 2 console and a digital pack-in game, normally costs $529.99. However, thanks to Nintendo’s Holiday sale , it’s currently on sale for $499.99. And right now, Nintendo Store credit happens to be on sale at Costco, which ",
       "url": "https://www.ign.com/articles/switch-2-console-nintendo-switch-sports-resort-bundle-on-sale-december-2026",
       "source": "IGN Games",
       "date": "Mon, 14 Dec 2026 15:16:18 +0000",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-10T10:27:37.817Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
-      "title": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work",
-      "summary": "Titanic mess. Getting into a franchise as well-loved as Attack on Titan so many years after its initial release was always going to be a challenge for a newcomer. With Koei Tecmo's Attack on Titan 3 being a retelling of the entire series, I hoped that it would serve both as a grand introduction to the franchise that would propel me into it like a s",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
-      "source": "Nintendo Life",
-      "date": "Thu, 10 Dec 2026 09:20:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-10T10:27:37.817Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
-      "title": "Guide: The Game Awards 2026: Time, Date & How To Watch",
-      "summary": "Don't Geoff up the timing. It's that time again, folks. Yes, it feels like only yesterday that we were all sweltering in the Summer drought, but December is here, which means it's time for The Game Awards 2026 . It should be quite an interesting one in terms of awards, with both Zelda: Ocarina of Time and Grand Theft Auto 6 up for Game of the Year.",
-      "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
-      "source": "Nintendo Life",
-      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "games": [
-        "pokemon"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-07T12:45:27.836Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+    "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
     "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
     "https://x.com/HYPEX/status/2132522920828399810",
     "https://x.com/Fortnite/status/2132522806885941496",
@@ -2196,5 +2198,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2131026489944777125#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-14T17:40:47.746Z"
+  "collectedAt": "2026-12-14T19:02:36.785Z"
 }
