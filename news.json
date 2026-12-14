@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-13T23:07:34.833Z",
+  "updatedAt": "2026-12-14T00:18:02.519Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+      "summary": "Update: \"First look\" scheduled for April. : Following rumours and stories, we've now got an official confirmation that The Simpsons Hit & Run will be getting a remaster in summer 2027 . Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "source": "Nintendo Life",
+      "date": "Sun, 13 Dec 2026 23:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-11T03:58:23.592Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2132234165966012462#m",
       "title": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
@@ -792,20 +806,6 @@
       "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
       "source": "Nintendo Life",
       "date": "Fri, 11 Dec 2026 03:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T03:58:23.592Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-      "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
-      "summary": "It's happening! Following rumours and stories, we've now got an official confirmation that The Simpsons Hit & Run will be getting a remaster in summer 2027 . It's arriving for Switch 2 and multiple other platforms, and is developed and published by the teams at Beenox and Activision. Read the full article on nintendolife.com",
-      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-      "source": "Nintendo Life",
-      "date": "Fri, 11 Dec 2026 02:35:00 GMT",
       "games": [
         "nintendo"
       ],
@@ -2157,5 +2157,5 @@
     "https://x.com/HYPEX/status/2131894609244770351"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-13T23:07:34.834Z"
+  "collectedAt": "2026-12-14T00:18:02.520Z"
 }
