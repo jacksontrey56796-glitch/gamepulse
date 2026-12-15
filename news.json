@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-15T20:55:23.345Z",
+  "updatedAt": "2026-12-15T22:14:40.360Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2132952412231258473",
+      "title": "FORTNITE BROWSER DEMO IS IN THE WORKS Epic is working on letting you play a (small?) demo directly in your browser, without downloading the…",
+      "summary": "FORTNITE BROWSER DEMO IS IN THE WORKS Epic is working on letting you play a (small?) demo directly in your browser, without downloading the game or signing in It might eventually lead to being able to view your Locker & Cosmetics in your browser too",
+      "url": "https://x.com/HYPEX/status/2132952412231258473",
+      "source": "HYPEX",
+      "date": "Tue, 15 Dec 2026 21:34:18 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-15T22:14:40.361Z"
+    },
+    {
+      "id": "https://kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432",
+      "title": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
+      "summary": "Time marches on",
+      "url": "https://kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432",
+      "source": "Kotaku",
+      "date": "Tue, 15 Dec 2026 21:30:45 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-15T22:14:40.361Z"
+    },
     {
       "id": "https://www.ign.com/articles/best-buy-has-the-legend-of-zelda-40th-anniversary-edition-switch-2-available-via-invite",
       "title": "Best Buy Has the Legend of Zelda 40th Anniversary Edition Switch 2 Available via Invite",
@@ -2073,34 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-11T05:37:50.880Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april",
-      "title": "Injustice 3 Brings DC Superhero Battles To Switch 2 Next April",
-      "summary": "The leaks were real. : Mortal Kombat developer NetherRealm Studios announced last year it was shifting focus from MK1 to its \"next project\". Read the full article on nintendolife.com",
-      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april",
-      "source": "Nintendo Life",
-      "date": "Fri, 11 Dec 2026 04:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T05:37:50.880Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2131235775115378987",
-      "title": "PALWORLD x FORTNITE OFFICIAL REVEAL \"Get Palworld on Epic Games Store from December 15 to unlock the Depresso Outfit + Emote starting on De…",
-      "summary": "PALWORLD x FORTNITE OFFICIAL REVEAL \"Get Palworld on Epic Games Store from December 15 to unlock the Depresso Outfit + Emote starting on December 17\"",
-      "url": "https://x.com/HYPEX/status/2131235775115378987",
-      "source": "HYPEX",
-      "date": "Fri, 11 Dec 2026 03:52:59 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-11T15:54:37.362Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2132952412231258473",
+    "https://kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432",
     "https://www.ign.com/articles/best-buy-has-the-legend-of-zelda-40th-anniversary-edition-switch-2-available-via-invite",
     "https://www.nintendolife.com/news/2026/12/cd-projekt-red-says-its-too-early-to-talk-about-the-witcher-4-on-switch-2",
     "https://www.nintendolife.com/news/2026/12/there-are-no-nintendo-goty-nominations-at-this-years-new-york-game-awards",
@@ -2199,5 +2201,5 @@
     "https://nitter.cf/HYPEX/status/2132181854262526212"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-15T20:55:23.346Z"
+  "collectedAt": "2026-12-15T22:14:40.361Z"
 }
