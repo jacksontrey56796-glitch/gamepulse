@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:58:30.612Z",
+  "updatedAt": "2026-12-16T21:38:14.650Z",
   "stories": [
     {
       "id": "https://nitter.cf/HYPEX/status/2133291584234176763",
@@ -2114,7 +2114,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 530"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2188,5 +2189,5 @@
     "https://kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-16T20:58:30.613Z"
+  "collectedAt": "2026-12-16T21:38:14.652Z"
 }
