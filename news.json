@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-15T23:37:45.378Z",
+  "updatedAt": "2026-12-16T00:45:25.711Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
+      "title": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support",
+      "summary": "Good news, Tenno. The team at Digital Extremes has put a lot of effort into the Switch versions of Warframe and the support continues this week with another significant update. The free-to-play has rolled out a new content update called ' Warframe: Tau ', and as part of this, it comes with some enhancements for the title on Switch 1&2. This include",
+      "url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
+      "source": "Nintendo Life",
+      "date": "Wed, 16 Dec 2026 00:30:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-16T00:45:25.712Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2132981776851083428",
       "title": "LEAKED FORTNITE SHOP TONIGHT • REANIMAL • Leelah Returns • David Beckham • FNCS Cate Meowdy",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-11T09:16:11.509Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
-      "title": "The Game Awards 2026 Winners: The Full List",
-      "summary": "Amid the world premieres, surprise announcements and feverish speculation about which long-dormant franchises might be resurrected, it’s easy to forget that The Game Awards is, in fact, an awards show. As well as rounding up every big game reveal, announcement and trailer from the show , we’ve compiled a complete list of the winners of The Game Awa",
-      "url": "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
-      "source": "IGN Games",
-      "date": "Fri, 11 Dec 2026 04:19:54 +0000",
-      "games": [
-        "pokemon"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T07:19:19.121Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
     "https://nitter.cf/HYPEX/status/2132981776851083428",
     "https://nitter.cf/HYPEX/status/2132974871479300188",
     "https://nitter.cf/HYPEX/status/2132974471258784221",
@@ -2183,13 +2184,9 @@
     "http://nitter.mizuki.st/Fortnite/status/2132626718607429790#m",
     "https://x.com/Fortnite/status/2132626718607429790",
     "https://nitter.cf/HYPEX/status/2132619432954605677",
-    "https://x.com/HYPEX/status/2132619432954605677",
     "https://nitter.cf/HYPEX/status/2132605978591764587",
-    "https://x.com/HYPEX/status/2132605978591764587",
     "https://nitter.cf/HYPEX/status/2132604553979740162",
-    "https://x.com/HYPEX/status/2132604553979740162",
     "https://nitter.cf/HYPEX/status/2132600143245709616",
-    "https://x.com/HYPEX/status/2132600143245709616",
     "https://nitter.cf/HYPEX/status/2132522920828399810",
     "https://nitter.cf/HYPEX/status/2132478484681220440",
     "https://nitter.cf/HYPEX/status/2132477701328195752",
@@ -2202,5 +2199,5 @@
     "https://nitter.cf/HYPEX/status/2132181854262526212"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-15T23:37:45.379Z"
+  "collectedAt": "2026-12-16T00:45:25.712Z"
 }
