@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-16T22:53:22.137Z",
+  "updatedAt": "2026-12-16T23:32:20.265Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2133344112355237903",
+      "title": "LEAKED FORTNITE SHOP TONIGHT • MrBeast • ICON Emotes Refresh",
+      "summary": "LEAKED FORTNITE SHOP TONIGHT • MrBeast • ICON Emotes Refresh",
+      "url": "https://nitter.cf/HYPEX/status/2133344112355237903",
+      "source": "HYPEX",
+      "date": "Wed, 16 Dec 2026 23:30:46 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-16T23:32:20.266Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2133291584234176763",
       "title": "FORTNITE WINTERFEST 2026 PRESENTS &amp; FREE SKINS AND YOU CAN MISS UP TO 8 DAYS \"Log in each day starting tomorrow through January 8 to u…",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-12T18:25:25.449Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2131778065688920243#m",
-      "title": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to all Infinite Sprite variants ⚔️ Loot more Infinite weapons from regular chests ♾️ Earn 2x progress on the Infinite Progression Track",
-      "summary": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to a",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2131778065688920243#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 12 Dec 2026 15:47:52 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-12T17:27:01.800Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2133344112355237903",
     "https://nitter.cf/HYPEX/status/2133291584234176763",
     "http://nitter.mizuki.st/Fortnite/status/2133291212409057624#m",
     "https://x.com/Fortnite/status/2133291212409057624",
@@ -2187,5 +2188,5 @@
     "https://nitter.cf/HYPEX/status/2132952412231258473"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-16T22:53:22.138Z"
+  "collectedAt": "2026-12-16T23:32:20.266Z"
 }
