@@ -1,10 +1,66 @@
 {
-  "updatedAt": "2026-12-16T13:55:27.716Z",
+  "updatedAt": "2026-12-16T14:50:21.091Z",
   "stories": [
     {
+      "id": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
+      "title": "EA Is Set To Merge With Saudi Arabia&#039;s Savvy Games Group",
+      "summary": "Proposal is subject to regulatory approval. Saudi Arabia's Public Investment Fund has announced plans to launch Savvy Entertainment, a new media company that combines Savvy Games Group with Electronic Arts. The latter was acquired earlier this year by PIF, Silver Lake, and Affinity Partners, with the former holding a 93.4% stake. As reported by Var",
+      "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
+      "source": "Nintendo Life",
+      "date": "Wed, 16 Dec 2026 14:30:00 GMT",
+      "games": [
+        "pokemongo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-16T14:50:21.092Z"
+    },
+    {
+      "id": "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/",
+      "title": "A Giant Sphere Could Arrive Right By Super Nintendo World",
+      "summary": "New York Knicks owner James Dolan's Sphere Entertainment has announced plans to build the next Sphere venue at Universal Orlando Resort's Epic Universe theme park, which is home to, among other things, Super Nintendo World. To date, just one Sphere venue has been built, and it's in Las Vegas. It opened in 2023 and is Sphere's flagship location, hos",
+      "url": "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/",
+      "source": "GameSpot",
+      "date": "Wed, 16 Dec 2026 14:24:49 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-16T14:50:21.092Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2133200890605560213",
+      "title": "DUNE x FORTNITE WAVE 2 TEASER",
+      "summary": "DUNE x FORTNITE WAVE 2 TEASER Media",
+      "url": "https://x.com/HYPEX/status/2133200890605560213",
+      "source": "HYPEX",
+      "date": "Wed, 16 Dec 2026 14:01:39 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-16T14:50:21.092Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2133200752495800341",
+      "title": "Emperor. Atreides.",
+      "summary": "Emperor. Atreides. Media",
+      "url": "https://x.com/Fortnite/status/2133200752495800341",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 16 Dec 2026 14:01:07 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-16T14:50:21.092Z"
+    },
+    {
       "id": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
-      "title": "EA Changes Forever As It Combines With Saudi Arabia Even More To Become Savvy Entertainment",
-      "summary": "The future of gaming giant Electronic Arts continues to come into focus following the company's acquisition led by Saudi Arabia's Public Investment Fund (PIF) for a record $55 billion . As reports indicated , EA is indeed combining with the PIF's Savvy Games and will henceforth be known as Savvy Entertainment. EA CEO Andrew Wilson will be the boss ",
+      "title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
+      "summary": "The future of gaming giant Electronic Arts continues to take shape following the company's acquisition led by Saudi Arabia's Public Investment Fund (PIF) for a record $55 billion . As reports indicated , EA is indeed combining with the PIF's Savvy Games and will henceforth be known as Savvy Entertainment. EA CEO Andrew Wilson will lead the newly fo",
       "url": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
       "source": "GameSpot",
       "date": "Wed, 16 Dec 2026 13:16:53 +0000",
@@ -2045,62 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-11T20:11:19.359Z"
-    },
-    {
-      "id": "https://fortnitenews.com/fortnite-design-director-defends-epics-use-of-ai/",
-      "title": "Fortnite Design Director Defends Epic's Use of AI",
-      "summary": "Fortnite's senior design director has defended Epic's use of AI in a lengthy post on &#x1D54F;, describing it as \"another tool in our creative toolbox\". &#x1F381; We're giving away V-Bucks, Gift Cards, Robux, Nitro and more! Join now by&#xA0; clicking here",
-      "url": "https://fortnitenews.com/fortnite-design-director-defends-epics-use-of-ai/",
-      "source": "Fortnite News",
-      "date": "Fri, 11 Dec 2026 16:33:29 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T17:28:06.736Z"
-    },
-    {
-      "id": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
-      "title": "The Duskbloods Is Getting A Switch 2 Console, And It Looks Incredible",
-      "summary": "In addition to revealing the release date for the Switch 2-exclusive The Duskbloods, Nintendo has announced a limited-edition console--and it looks pretty great. The system and dock feature designs based on the game, including a blood moon design on the back of the dock, while the Joy-Con controllers are blood-red. Check out some images below. Beho",
-      "url": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
-      "source": "GameSpot",
-      "date": "Fri, 11 Dec 2026 16:21:07 +0000",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T17:28:06.736Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
-      "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can&#039;t Fix Our Pinkwashed Past",
-      "summary": "Girls just wanna have fun, but not like this. Barbie Rewind is complicated, and it made me feel complicated. The collection of 17 Barbie games is aimed at a demographic of women who often don't get catered to when it comes to nostalgia-bait, but even nostalgia's rose-tinted glasses can't soften the sharp edges of sexism inherent in this collection,",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
-      "source": "Nintendo Life",
-      "date": "Fri, 11 Dec 2026 16:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T17:28:06.736Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2131404937687130513",
-      "title": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: D…",
-      "summary": "🚨 Double XP all day in First Person Battle Royale today until 9 AM ET tomorrow ‼️ Drop in and level up twice as fast 🕶️ 6 PM - 9 PM ET: Drop with Cyclops' Visor and a Shield Breaker AR 🚨 ‼️ Double XP is coming to First Person Battle Royale 🗓️ Join \"First Person Friday\" on Dec 11 ⏰ 9 AM ET Friday to 9 AM ET Saturday 🏃‍♂️ Every elimination, assi",
-      "url": "https://x.com/Fortnite/status/2131404937687130513",
-      "source": "Fortnite X (Official)",
-      "date": "Fri, 11 Dec 2026 15:05:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-11T15:54:37.362Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,10 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
+    "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/",
+    "https://x.com/HYPEX/status/2133200890605560213",
+    "https://x.com/Fortnite/status/2133200752495800341",
     "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
     "https://www.ign.com/articles/where-to-buy-pokemon-cards",
     "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes",
@@ -2192,5 +2196,5 @@
     "https://nitter.cf/HYPEX/status/2132181854262526212"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-16T13:55:27.718Z"
+  "collectedAt": "2026-12-16T14:50:21.092Z"
 }
