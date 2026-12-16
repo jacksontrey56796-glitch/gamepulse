@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:38:14.650Z",
+  "updatedAt": "2026-12-16T22:20:31.776Z",
   "stories": [
     {
       "id": "https://nitter.cf/HYPEX/status/2133291584234176763",
@@ -406,6 +406,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-16T01:49:35.253Z"
+    },
+    {
+      "id": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-playoffs",
+      "title": "MCS PRO LEAGUE: PLAYOFFS - EVERYTHING YOU NEED TO KNOW",
+      "summary": "span class=\"Typography_typography__BbhVA generated_button3__dxsoT Typography_margins__Rl7Bs\"> <div class=\"Card_card__I6XOq Card_featured__A0EYt Card_cardHoverEffectAnimated__NR_KV\" style=\"--orientation-sm:column;--orientation-md:column;--orientation-lg:row;--orientation-xl:row;--body-vertical-align-sm:start;--body-vertical-align-md:start;--body-ver",
+      "url": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-playoffs",
+      "source": "Madden NFL 27 (EA)",
+      "date": "2026-12-16T00:00:00.000Z",
+      "games": [
+        "madden"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-16T22:20:31.777Z"
     },
     {
       "id": "https://nitter.cf/HYPEX/status/2132981776851083428",
@@ -1601,7 +1615,7 @@
     {
       "id": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-zero-chill",
       "title": "MCS PRO LEAGUE: ZERO CHILL - EVERYTHING YOU NEED TO KNOW",
-      "summary": "span class=\"Typography_typography__BbhVA generated_button3__dxsoT Typography_margins__Rl7Bs\"> <div class=\"Card_card__I6XOq Card_featured__A0EYt Card_cardHoverEffectAnimated__NR_KV\" style=\"--orientation-sm:column;--orientation-md:column;--orientation-lg:row;--orientation-xl:row;--body-vertical-align-sm:start;--body-vertical-align-md:start;--body-ver",
+      "summary": "oup_tagGroup__nLUgJ generated_utility20__3_5X_ Card_tagWrapper__EeR4D\" style=\"--tag-group-gap:var(--drop-spacing-8)\"> News Article December 16, 2026 MCS PRO LEAGUE: PLAYOFFS - EVERYTHING YOU NEED TO KNOW <div class=\"Card_card__I6XOq Card_cardHoverEffectAnimated__NR_KV\" style=\"--orientation-sm:column;--orientation-md:column;--orientation-lg:column;-",
       "url": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-zero-chill",
       "source": "Madden NFL 27 (EA)",
       "date": "2026-12-14T00:00:00.000Z",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-12T17:27:01.800Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2131778065688920243#m",
-      "title": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to all Infinite Sprite variants ⚔️ Loot more Infinite weapons from regular chests ♾️ Earn 2x progress on the Infinite Progression Track",
-      "summary": "Infinite Hours are here in Battle Royale and First Person Battle Royale 💫 ⏰ Jump in from 2–4 PM and 9–11 PM ET ⛈️ Storm Splits every match 🆕 Four Sprites and Infinite Sprite variants drop in vaults after invaders land 🚍 Drop in with the Infinite SMG + three shockwaves ⏫ All invasions are Level 10 🗝️ Level 10 vaults: all vaults open, access to a",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2131778065688920243#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sat, 12 Dec 2026 15:47:52 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T14:15:45.913Z"
     }
   ],
   "sourceStatus": [
@@ -2114,8 +2114,7 @@
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 530"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2176,6 +2175,7 @@
     "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes",
     "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
     "https://x.com/HYPEX/status/2132989609302786371",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-playoffs",
     "https://nitter.cf/HYPEX/status/2132981776851083428",
     "https://x.com/HYPEX/status/2132981776851083428",
     "https://nitter.cf/HYPEX/status/2132974871479300188",
@@ -2184,10 +2184,8 @@
     "https://x.com/HYPEX/status/2132974471258784221",
     "http://nitter.mizuki.st/Fortnite/status/2132974089606459483#m",
     "https://x.com/Fortnite/status/2132974089606459483",
-    "https://nitter.cf/HYPEX/status/2132952412231258473",
-    "https://x.com/HYPEX/status/2132952412231258473",
-    "https://kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432"
+    "https://nitter.cf/HYPEX/status/2132952412231258473"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-16T21:38:14.652Z"
+  "collectedAt": "2026-12-16T22:20:31.777Z"
 }
