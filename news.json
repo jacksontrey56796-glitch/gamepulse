@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-17T11:55:06.136Z",
+  "updatedAt": "2026-12-17T12:49:10.033Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2133544505022279934",
+      "title": "LORD OF THE RINGS x FORTNITE COSMETICS DETAILS • Gandalf Skin (+ Hat Off style) & Bird/Eagle Glider • Sauron Skin with a unique Emote anima…",
+      "summary": "LORD OF THE RINGS x FORTNITE COSMETICS DETAILS • Gandalf Skin (+ Hat Off style) & Bird/Eagle Glider • Sauron Skin with a unique Emote animation • Aragorn Skin (+ Hood Up & Down styles) • Frodo or Legolas (+ Cloak & Blade) • A Sidekick (most likely Gollum) • 6 Backblings including 2 Capes • 4 Pickaxes, 2 Emotes & 1 Loading Screen",
+      "url": "https://nitter.cf/HYPEX/status/2133544505022279934",
+      "source": "HYPEX",
+      "date": "Thu, 17 Dec 2026 12:47:03 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-17T12:49:10.034Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2133533360010223683",
+      "title": "MURDER DRONES x FORTNITE IS EXPECTED THIS UPDATE 2 Skins with styles + Accessories &amp; Emote - VIA @ShiinaBR",
+      "summary": "MURDER DRONES x FORTNITE IS EXPECTED THIS UPDATE 2 Skins with styles + Accessories & Emote - VIA @ShiinaBR",
+      "url": "https://nitter.cf/HYPEX/status/2133533360010223683",
+      "source": "HYPEX",
+      "date": "Thu, 17 Dec 2026 12:02:46 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-17T12:49:10.034Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
+      "title": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
+      "summary": "Worldwide release unconfirmed yet. Falcom's annual shareholder meeting brought about a bounty of announcements for Trails fans, with the headliner being the reveal of the 14th game in the series. The Legend of Heroes: Trails Beyond the Horizon II will come to Switch 2 in Japan in 2027 (thanks, Gematsu ) and will be the conclusion of the Calvard arc",
+      "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
+      "source": "Nintendo Life",
+      "date": "Thu, 17 Dec 2026 12:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-17T12:49:10.034Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
       "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
@@ -2059,48 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2132257030932984304",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Family Guy • The Simpsons • Typical Gamer & Loserfruit",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Family Guy • The Simpsons • Typical Gamer & Loserfruit",
-      "url": "https://x.com/HYPEX/status/2132257030932984304",
-      "source": "HYPEX",
-      "date": "Sun, 13 Dec 2026 23:31:06 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-14T02:09:05.139Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2132257030932984304",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Family Guy • The Simpsons • Typical Gamer &amp; Loserfruit",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Family Guy • The Simpsons • Typical Gamer & Loserfruit",
-      "url": "https://nitter.cf/HYPEX/status/2132257030932984304",
-      "source": "HYPEX",
-      "date": "Sun, 13 Dec 2026 23:31:06 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-15T16:57:28.218Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
-      "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
-      "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
-      "url": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
-      "source": "IGN Games",
-      "date": "Sun, 13 Dec 2026 23:16:21 +0000",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T02:09:05.139Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,9 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2133544505022279934",
+    "https://nitter.cf/HYPEX/status/2133533360010223683",
+    "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
     "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
     "https://nitter.cf/HYPEX/status/2133521114554831235",
     "http://nitter.mizuki.st/Fortnite/status/2133517730703868024#m",
@@ -2205,5 +2208,5 @@
     "https://www.ign.com/articles/where-to-buy-pokemon-cards"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T11:55:06.137Z"
+  "collectedAt": "2026-12-17T12:49:10.034Z"
 }
