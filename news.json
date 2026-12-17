@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-17T13:44:27.356Z",
+  "updatedAt": "2026-12-17T14:32:04.480Z",
   "stories": [
+    {
+      "id": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
+      "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
+      "summary": "Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out water is wet, but how big was it, exactly? According to new data from Circana's Mat Piscatella, GTA 6--and Nintendo's The Legend of Zelda: Ocarina of Time remake--effectively turned a flat year into a record-breaking holiday season for console gaming in ",
+      "url": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
+      "source": "GameSpot",
+      "date": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-17T14:32:04.482Z"
+    },
+    {
+      "id": "https://kotaku.com/game-freak-anime-girl-weather-game-pokemon-ame-no-chi-hare-onna-2001010076",
+      "title": "Game Freak&#8217;s New Magical Anime Girl Weather Game Is The Result Of Deconstructing Pokémon",
+      "summary": "The company discusses returning to its roots in a mobile game where weather affects how you battle",
+      "url": "https://kotaku.com/game-freak-anime-girl-weather-game-pokemon-ame-no-chi-hare-onna-2001010076",
+      "source": "Kotaku",
+      "date": "Thu, 17 Dec 2026 13:45:46 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-17T14:32:04.482Z"
+    },
     {
       "id": "https://kotaku.com/korean-pokemon-like-open-world-dokev-update-five-years-pearl-abyss-2001010073",
       "title": "Crimson Desert Studio&#8217;s Pokémon-Like Open-World Game Shows Signs Of Life",
@@ -2073,34 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-15T16:57:28.218Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2132476213784363414",
-      "title": "AVENGERS DOOMSDAY x FORTNITE KEY ART",
-      "summary": "AVENGERS DOOMSDAY x FORTNITE KEY ART",
-      "url": "https://x.com/HYPEX/status/2132476213784363414",
-      "source": "HYPEX",
-      "date": "Mon, 14 Dec 2026 14:02:03 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-14T17:40:47.746Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2132476213784363414",
-      "title": "AVENGERS DOOMSDAY x FORTNITE KEY ART",
-      "summary": "AVENGERS DOOMSDAY x FORTNITE KEY ART",
-      "url": "https://nitter.cf/HYPEX/status/2132476213784363414",
-      "source": "HYPEX",
-      "date": "Mon, 14 Dec 2026 14:02:03 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-15T16:57:28.218Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
+    "https://kotaku.com/game-freak-anime-girl-weather-game-pokemon-ame-no-chi-hare-onna-2001010076",
     "https://kotaku.com/korean-pokemon-like-open-world-dokev-update-five-years-pearl-abyss-2001010073",
     "https://nitter.cf/HYPEX/status/2133555263399723096",
     "https://nitter.cf/HYPEX/status/2133546179430351032",
@@ -2206,10 +2208,8 @@
     "https://nitter.cf/HYPEX/status/2133200890605560213",
     "https://x.com/HYPEX/status/2133200890605560213",
     "http://nitter.mizuki.st/Fortnite/status/2133200752495800341#m",
-    "https://x.com/Fortnite/status/2133200752495800341",
-    "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
-    "https://www.ign.com/articles/where-to-buy-pokemon-cards"
+    "https://x.com/Fortnite/status/2133200752495800341"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T13:44:27.358Z"
+  "collectedAt": "2026-12-17T14:32:04.482Z"
 }
