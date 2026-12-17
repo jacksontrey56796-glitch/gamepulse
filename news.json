@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:18:04.131Z",
+  "updatedAt": "2026-12-17T15:57:05.498Z",
   "stories": [
     {
       "id": "https://nitter.cf/HYPEX/status/2133571575165387229",
@@ -14,6 +14,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T14:48:46.979Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
+      "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
+      "summary": "The Switch 2 remake of The Legend of Zelda: Ocarina of Time is a phenomenal new version of a masterpiece. It looks and feels exactly like a modern game, but it’s based on the foundation of a timeless classic. And right now, Walmart has dropped the price of physical copies to the all-time low price of $59.97 . The price shows up once you add it to y",
+      "url": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
+      "source": "IGN Games",
+      "date": "Thu, 17 Dec 2026 14:00:16 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-17T15:57:05.499Z"
     },
     {
       "id": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
@@ -157,7 +171,7 @@
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2133517730703868024#m",
-      "title": "It’s officially the most wonderful time of the year! 14 presents are waiting for you (including two new fits!), along with festive cosmetics, a cozy n cute new Sprite and more ❄️ https://fn.gg/wntrfst-26",
+      "title": "Pinned: It’s officially the most wonderful time of the year! 14 presents are waiting for you (including two new fits!), along with festive cosmetics, a cozy n cute new Sprite and more ❄️ https://fn.gg/wntrfst-26",
       "summary": "It’s officially the most wonderful time of the year! 14 presents are waiting for you (including two new fits!), along with festive cosmetics, a cozy n cute new Sprite and more ❄️ fn.gg/wntrfst-26 Video",
       "url": "http://nitter.mizuki.st/Fortnite/status/2133517730703868024#m",
       "source": "Fortnite X (Official)",
@@ -2087,20 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-15T16:57:28.218Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2132476357200474337",
-      "title": "NEW LOOK AT THE CYCLOPS FORTNITE SKIN",
-      "summary": "NEW LOOK AT THE CYCLOPS FORTNITE SKIN",
-      "url": "https://x.com/HYPEX/status/2132476357200474337",
-      "source": "HYPEX",
-      "date": "Mon, 14 Dec 2026 14:02:37 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-14T17:40:47.746Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,7 @@
   ],
   "newStoryIds": [
     "https://nitter.cf/HYPEX/status/2133571575165387229",
+    "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
     "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
     "https://kotaku.com/game-freak-anime-girl-weather-game-pokemon-ame-no-chi-hare-onna-2001010076",
     "https://kotaku.com/korean-pokemon-like-open-world-dokev-update-five-years-pearl-abyss-2001010073",
@@ -2203,10 +2204,8 @@
     "https://x.com/Fortnite/status/2133246145078202475",
     "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
     "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
-    "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
-    "https://nitter.cf/HYPEX/status/2133200890605560213",
-    "http://nitter.mizuki.st/Fortnite/status/2133200752495800341#m"
+    "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T15:18:04.133Z"
+  "collectedAt": "2026-12-17T15:57:05.499Z"
 }
