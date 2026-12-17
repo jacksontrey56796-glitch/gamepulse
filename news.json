@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-17T16:40:42.255Z",
+  "updatedAt": "2026-12-17T17:20:14.384Z",
   "stories": [
+    {
+      "id": "https://x.com/Fortnite/status/2133608500232413549",
+      "title": "Doctor Doom or Avengers? Jump into Reload now! 😈 Doctor Doom 🗺️ Explore a new Doomsday map ⚔️ Unleash fresh Marvel loot",
+      "summary": "Doctor Doom or Avengers? Jump into Reload now! 😈 Doctor Doom 🗺️ Explore a new Doomsday map ⚔️ Unleash fresh Marvel loot",
+      "url": "https://x.com/Fortnite/status/2133608500232413549",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 17 Dec 2026 17:01:21 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-17T17:20:14.385Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "title": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+      "summary": "Improved performance and mouse mode added. Kitfox Games has announced that a free update for Caves of Qud has been released for those in the Americas region, fully optimising the game for Switch 2. The same update will be released in Europe \"early next year\", so hopefully just a few weeks from now. You can expect improved performance from the updat",
+      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "source": "Nintendo Life",
+      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-17T17:20:14.385Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
       "title": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
@@ -2073,34 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T19:02:36.785Z"
-    },
-    {
-      "id": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
-      "title": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
-      "summary": "New guidelines are seemingly designed to stop asset flips and low-effort garbage from flooding the Switch 2's store",
-      "url": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
-      "source": "Kotaku",
-      "date": "Mon, 14 Dec 2026 17:30:30 +0000",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T17:40:47.746Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2132522920828399810",
-      "title": "FORTNITE WINTERFEST 2026 TEASER DECEMBER 17",
-      "summary": "FORTNITE WINTERFEST 2026 TEASER DECEMBER 17",
-      "url": "https://x.com/HYPEX/status/2132522920828399810",
-      "source": "HYPEX",
-      "date": "Mon, 14 Dec 2026 17:07:39 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-14T17:40:47.746Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/Fortnite/status/2133608500232413549",
+    "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
     "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
     "https://x.com/HYPEX/status/2133596799453851859",
     "https://x.com/HYPEX/status/2133595026617672090",
@@ -2229,9 +2231,8 @@
     "https://x.com/Fortnite/status/2133246145078202475",
     "http://nitter.mizuki.st/Fortnite/status/2133246145078202475#m",
     "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
-    "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
-    "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment"
+    "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T16:40:42.256Z"
+  "collectedAt": "2026-12-17T17:20:14.385Z"
 }
