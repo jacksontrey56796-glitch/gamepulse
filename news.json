@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-17T17:20:14.384Z",
+  "updatedAt": "2026-12-17T17:54:26.770Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2133620986222170502",
+      "title": "Here are all the answers (just this one time) that some people been DYING to know.. be respectful if u got any other serious questions and …",
+      "summary": "Here are all the answers (just this one time) that some people been DYING to know.. be respectful if u got any other serious questions and I'll answer some People actually & genuinely think Epic would secretly hire a guy all the way in Morocco (me) to promote their collabs as leaks & risk getting both of us in legal trouble over undisclosed ads, es",
+      "url": "https://x.com/HYPEX/status/2133620986222170502",
+      "source": "HYPEX",
+      "date": "Thu, 17 Dec 2026 17:50:58 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-17T17:54:26.771Z"
+    },
     {
       "id": "https://x.com/Fortnite/status/2133608500232413549",
       "title": "Doctor Doom or Avengers? Jump into Reload now! 😈 Doctor Doom 🗺️ Explore a new Doomsday map ⚔️ Unleash fresh Marvel loot",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T19:02:36.785Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
-      "title": "Review: Stage Tour (Switch 2) - Captures Guitar Hero&#039;s Gameplay, But Not Its Soul",
-      "summary": "Fading rock star. One of my most prominent memories of the Wii was spending night after night playing Guitar Hero 3: Legends of Rock . It was my introduction to the series and remains my favourite to this day. I practiced enough that I could nail most songs in expert mode, though I was never able to beat Through the Fire and Flames – that one was j",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
-      "source": "Nintendo Life",
-      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T19:02:36.785Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2133620986222170502",
     "https://x.com/Fortnite/status/2133608500232413549",
     "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
     "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
@@ -2229,10 +2230,8 @@
     "https://x.com/Fortnite/status/2133261314491596920",
     "http://nitter.mizuki.st/Fortnite/status/2133261314491596920#m",
     "https://x.com/Fortnite/status/2133246145078202475",
-    "http://nitter.mizuki.st/Fortnite/status/2133246145078202475#m",
-    "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
     "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T17:20:14.385Z"
+  "collectedAt": "2026-12-17T17:54:26.771Z"
 }
