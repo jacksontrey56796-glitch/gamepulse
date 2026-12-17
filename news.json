@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:32:20.265Z",
+  "updatedAt": "2026-12-17T00:01:57.205Z",
   "stories": [
     {
       "id": "https://nitter.cf/HYPEX/status/2133344112355237903",
@@ -433,7 +433,7 @@
       ],
       "isHypex": false,
       "isLeak": false,
-      "addedAt": "2026-12-16T22:20:31.777Z"
+      "addedAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "https://nitter.cf/HYPEX/status/2132981776851083428",
@@ -2114,7 +2114,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: fetch failed"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2176,17 +2177,11 @@
     "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes",
     "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
     "https://x.com/HYPEX/status/2132989609302786371",
-    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-playoffs",
-    "https://nitter.cf/HYPEX/status/2132981776851083428",
     "https://x.com/HYPEX/status/2132981776851083428",
-    "https://nitter.cf/HYPEX/status/2132974871479300188",
     "https://x.com/HYPEX/status/2132974871479300188",
-    "https://nitter.cf/HYPEX/status/2132974471258784221",
     "https://x.com/HYPEX/status/2132974471258784221",
-    "http://nitter.mizuki.st/Fortnite/status/2132974089606459483#m",
-    "https://x.com/Fortnite/status/2132974089606459483",
-    "https://nitter.cf/HYPEX/status/2132952412231258473"
+    "https://x.com/Fortnite/status/2132974089606459483"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-16T23:32:20.266Z"
+  "collectedAt": "2026-12-17T00:01:57.206Z"
 }
