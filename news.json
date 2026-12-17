@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-17T20:04:39.404Z",
+  "updatedAt": "2026-12-17T20:40:55.274Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2133658895478354006",
+      "title": "FORTNITE x @TFUE ICON SKIN REVEALED Dropping December 19",
+      "summary": "FORTNITE x @TFUE ICON SKIN REVEALED Dropping December 19",
+      "url": "https://x.com/HYPEX/status/2133658895478354006",
+      "source": "HYPEX",
+      "date": "Thu, 17 Dec 2026 20:21:36 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-17T20:40:55.275Z"
+    },
     {
       "id": "https://x.com/Fortnite/status/2133653699188912602",
       "title": "From Dec 17–19, log in to earn the Doom Drop Gizmo 🚨 Get a powerful Supply Drop in Battle Royale or First Person Battle Royale!",
@@ -2087,20 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-15T01:35:02.270Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2132627052901888196",
-      "title": "DARA \"BANGARANGA\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://t.co/F53x8ToIxN #EpicPartner",
-      "summary": "DARA \"BANGARANGA\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToIxN #EpicPartner Video",
-      "url": "https://nitter.cf/HYPEX/status/2132627052901888196",
-      "source": "HYPEX",
-      "date": "Tue, 15 Dec 2026 00:01:26 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-15T16:57:28.218Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2133658895478354006",
     "https://x.com/Fortnite/status/2133653699188912602",
     "https://x.com/HYPEX/status/2133624670033457626",
     "https://nitter.cf/HYPEX/status/2133624670033457626",
@@ -2228,12 +2229,9 @@
     "https://x.com/HYPEX/status/2133344112355237903",
     "https://nitter.cf/HYPEX/status/2133344112355237903",
     "https://x.com/HYPEX/status/2133291584234176763",
-    "https://nitter.cf/HYPEX/status/2133291584234176763",
-    "https://x.com/Fortnite/status/2133291212409057624",
     "http://nitter.mizuki.st/Fortnite/status/2133291212409057624#m",
-    "https://nitter.cf/HYPEX/status/2133279943635431637",
     "http://nitter.mizuki.st/Fortnite/status/2133276162172621229#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T20:04:39.405Z"
+  "collectedAt": "2026-12-17T20:40:55.275Z"
 }
