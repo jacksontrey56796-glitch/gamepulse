@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-17T10:27:53.345Z",
+  "updatedAt": "2026-12-17T11:14:30.221Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2133511324449513623",
+      "title": "ALL ORIGINAL FORTNITE SKINS ADDED TODAY Peely is a half-collab with Disney",
+      "summary": "ALL ORIGINAL FORTNITE SKINS ADDED TODAY Peely is a half-collab with Disney",
+      "url": "https://nitter.cf/HYPEX/status/2133511324449513623",
+      "source": "HYPEX",
+      "date": "Thu, 17 Dec 2026 10:35:13 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-17T11:14:30.222Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2133508453351993357",
       "title": "ALL FORTNITE WINTERFEST 2026 PRESENTS OPENED",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-14T02:09:05.139Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2132234165966012462#m",
-      "title": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
-      "summary": "Chat, Mastery Monday is BACK tomorrow. It’s time to level up 👀 ‼️ Double Sprite XP and dust 🪎 Crack open boosted Sprite Chests",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2132234165966012462#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 13 Dec 2026 22:00:14 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-14T14:15:45.913Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2133511324449513623",
     "https://nitter.cf/HYPEX/status/2133508453351993357",
     "https://nitter.cf/HYPEX/status/2133506839346049134",
     "https://nitter.cf/HYPEX/status/2133506108136513672",
@@ -2202,5 +2203,5 @@
     "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T10:27:53.347Z"
+  "collectedAt": "2026-12-17T11:14:30.222Z"
 }
