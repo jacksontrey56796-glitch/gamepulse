@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T17:14:50.209Z",
+  "updatedAt": "2026-12-18T17:49:48.430Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2133975601967137023",
+      "title": "This is the size of Peter Griffin&#x27;s Ostrich Pickaxe compared to regular skins 😭",
+      "summary": "This is the size of Peter Griffin's Ostrich Pickaxe compared to regular skins 😭",
+      "url": "https://nitter.cf/HYPEX/status/2133975601967137023",
+      "source": "HYPEX",
+      "date": "Fri, 18 Dec 2026 17:20:05 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-18T17:49:48.431Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2133974124137459943",
       "title": "PETER GRIFFIN&#x27;s FORTNITE BACKBLING &amp; PICKAXE 😭",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-16T16:59:13.329Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133200890605560213",
-      "title": "DUNE x FORTNITE WAVE 2 TEASER",
-      "summary": "DUNE x FORTNITE WAVE 2 TEASER Media",
-      "url": "https://x.com/HYPEX/status/2133200890605560213",
-      "source": "HYPEX",
-      "date": "Wed, 16 Dec 2026 14:01:39 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-16T14:50:21.092Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2133975601967137023",
     "https://nitter.cf/HYPEX/status/2133974124137459943",
     "https://nitter.cf/HYPEX/status/2133973859389132939",
     "https://nitter.cf/HYPEX/status/2133971860312228039",
@@ -2199,8 +2200,6 @@
     "https://nitter.cf/HYPEX/status/2133620986222170502",
     "https://x.com/HYPEX/status/2133620986222170502",
     "http://nitter.mizuki.st/Fortnite/status/2133608500232413549#m",
-    "https://x.com/Fortnite/status/2133608500232413549",
-    "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
     "https://nitter.cf/HYPEX/status/2133596799453851859",
     "https://nitter.cf/HYPEX/status/2133595026617672090",
     "https://nitter.cf/HYPEX/status/2133593975189598449",
@@ -2209,5 +2208,5 @@
     "https://nitter.cf/HYPEX/status/2133593194977988814"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T17:14:50.210Z"
+  "collectedAt": "2026-12-18T17:49:48.431Z"
 }
