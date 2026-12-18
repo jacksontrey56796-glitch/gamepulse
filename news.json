@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T11:22:17.326Z",
+  "updatedAt": "2026-12-18T11:59:09.493Z",
   "stories": [
+    {
+      "id": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "title": "Fortnite Abruptly Cancels Planned Palworld Collaboration: &#8216;We Messed Something Up&#8217;",
+      "summary": "The partnership was announced just last week via a trailer at The Game Awards",
+      "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source": "Kotaku",
+      "date": "Fri, 18 Dec 2026 11:30:04 +0000",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T11:59:09.494Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
       "title": "Nintendo Music Update Adds Two Mario Picross Albums, Here&#039;s Every Song Included",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-16T03:14:48.290Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2132952412231258473",
-      "title": "FORTNITE BROWSER DEMO IS IN THE WORKS Epic is working on letting you play a (small?) demo directly in your browser, without downloading the…",
-      "summary": "FORTNITE BROWSER DEMO IS IN THE WORKS Epic is working on letting you play a (small?) demo directly in your browser, without downloading the game or signing in It might eventually lead to being able to view your Locker & Cosmetics in your browser too",
-      "url": "https://x.com/HYPEX/status/2132952412231258473",
-      "source": "HYPEX",
-      "date": "Tue, 15 Dec 2026 21:34:18 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-15T22:14:40.361Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
     "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
     "http://nitter.mizuki.st/Fortnite/status/2133759229647630597#m",
     "https://x.com/Fortnite/status/2133759229647630597",
@@ -2212,10 +2213,7 @@
     "https://x.com/HYPEX/status/2133533360010223683",
     "https://nitter.cf/HYPEX/status/2133533360010223683",
     "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-    "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
     "https://x.com/HYPEX/status/2133521114554831235",
-    "https://nitter.cf/HYPEX/status/2133521114554831235",
-    "http://nitter.mizuki.st/Fortnite/status/2133517730703868024#m",
     "https://x.com/HYPEX/status/2133511324449513623",
     "https://x.com/HYPEX/status/2133508453351993357",
     "https://x.com/HYPEX/status/2133506839346049134",
@@ -2230,5 +2228,5 @@
     "https://x.com/HYPEX/status/2133489447463276930"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T11:22:17.327Z"
+  "collectedAt": "2026-12-18T11:59:09.494Z"
 }
