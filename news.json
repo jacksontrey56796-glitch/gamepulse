@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T17:49:48.430Z",
+  "updatedAt": "2026-12-18T18:20:57.309Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+      "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+      "summary": "Steady climbing. Aggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay. The ver. 3.2.0 patch is now available, complete with an FPS Lock option on Switch 2. This should keep things running smoothly at a capped frame rate when summiting dangerous peaks wi",
+      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+      "source": "Nintendo Life",
+      "date": "Fri, 18 Dec 2026 17:45:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T18:20:57.310Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2133975601967137023",
       "title": "This is the size of Peter Griffin&#x27;s Ostrich Pickaxe compared to regular skins 😭",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-16T14:50:21.092Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
-      "title": "EA Merges With Pokémon Go Owner Savvy Games Group to Form Saudi Arabia Public Investment Fund Megacorp, Savvy Entertainment",
-      "summary": "EA has officially merged with Savvy Games Group to form Saudi Arabia’s Public Investment Fund megacorp, Savvy Entertainment.",
-      "url": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
-      "source": "IGN Games",
-      "date": "Wed, 16 Dec 2026 14:04:50 +0000",
-      "games": [
-        "pokemongo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-16T16:59:13.329Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
     "https://nitter.cf/HYPEX/status/2133975601967137023",
     "https://nitter.cf/HYPEX/status/2133974124137459943",
     "https://nitter.cf/HYPEX/status/2133973859389132939",
@@ -2198,7 +2199,6 @@
     "https://x.com/HYPEX/status/2133624670033457626",
     "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers",
     "https://nitter.cf/HYPEX/status/2133620986222170502",
-    "https://x.com/HYPEX/status/2133620986222170502",
     "http://nitter.mizuki.st/Fortnite/status/2133608500232413549#m",
     "https://nitter.cf/HYPEX/status/2133596799453851859",
     "https://nitter.cf/HYPEX/status/2133595026617672090",
@@ -2208,5 +2208,5 @@
     "https://nitter.cf/HYPEX/status/2133593194977988814"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T17:49:48.431Z"
+  "collectedAt": "2026-12-18T18:20:57.310Z"
 }
