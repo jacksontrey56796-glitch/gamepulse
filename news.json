@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T21:11:14.332Z",
+  "updatedAt": "2026-12-18T21:52:03.494Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134042844960534532",
+      "title": "ANGRY BIRDS x FORTNITE SKIN TEASER Angry Birds replied to @GareBearDood with \"👀\" reacting to their bird skins locker, and Fortnite said 2 d…",
+      "summary": "ANGRY BIRDS x FORTNITE SKIN TEASER Angry Birds replied to @GareBearDood with \"👀\" reacting to their bird skins locker, and Fortnite said 2 days ago that there's \"More to come. And then even more..\" when teasing the collab Spotted by @Wensoing",
+      "url": "https://nitter.cf/HYPEX/status/2134042844960534532",
+      "source": "HYPEX",
+      "date": "Fri, 18 Dec 2026 21:47:17 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-18T21:52:03.495Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134015847819530283#m",
       "title": "Tomorrow: double XP all day, plus boosted Sprites in Infinite Hours ✨ ⚡ DOUBLE XP DAY: Make every match count twice as much in Battle Royale, First Person Battle Royale, and Reload ⏰ 9 AM ET Sat to 9 AM ET Sun ♾️ INFINITE HOURS: Drop in with 3 Shockwaves and loot chests with boosted Infinite Variant Sprites in Battle Royale and First Person Battle Royale ⏰ 2-4 PM and 9-11 PM ET",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-16T17:34:18.442Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
-      "title": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
-      "summary": "Fortnite fans are reacting to a new Paul Atreides skin released to coincide with the release of Dune: Part 3.",
-      "url": "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
-      "source": "IGN Games",
-      "date": "Wed, 16 Dec 2026 16:42:15 +0000",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-16T18:08:36.294Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2134042844960534532",
     "http://nitter.mizuki.st/Fortnite/status/2134015847819530283#m",
     "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
     "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
@@ -2191,11 +2192,8 @@
     "https://x.com/Fortnite/status/2133704881894723693",
     "http://nitter.mizuki.st/Fortnite/status/2133683682800275587#m",
     "https://x.com/Fortnite/status/2133683682800275587",
-    "https://nitter.cf/HYPEX/status/2133666547814314237",
-    "https://x.com/HYPEX/status/2133666547814314237",
-    "https://nitter.cf/HYPEX/status/2133658895478354006",
-    "http://nitter.mizuki.st/Fortnite/status/2133653699188912602#m"
+    "https://x.com/HYPEX/status/2133666547814314237"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T21:11:14.333Z"
+  "collectedAt": "2026-12-18T21:52:03.495Z"
 }
