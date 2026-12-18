@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-17T23:59:48.473Z",
+  "updatedAt": "2026-12-18T00:55:03.452Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2133717035372744789",
+      "title": "STRAY FORTNITE SIDEKICK DROPS @ FEB 6, 2027 To get it early: \"Any pre-purchase or purchase of Stray on the Epic Games Store will grant you …",
+      "summary": "STRAY FORTNITE SIDEKICK DROPS @ FEB 6, 2027 To get it early: \"Any pre-purchase or purchase of Stray on the Epic Games Store will grant you The Cat Sidekick in Fortnite from December 17, 2026, 7PM ET\"",
+      "url": "https://nitter.cf/HYPEX/status/2133717035372744789",
+      "source": "HYPEX",
+      "date": "Fri, 18 Dec 2026 00:12:38 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-18T00:55:03.453Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2133713949686472863#m",
+      "title": "The battle wages on 💥 Doctor Doom and Cyclops outfits inspired by Avengers: Doomsday are now in the Shop.",
+      "summary": "The battle wages on 💥 Doctor Doom and Cyclops outfits inspired by Avengers: Doomsday are now in the Shop.",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2133713949686472863#m",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 18 Dec 2026 00:00:22 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T00:55:03.453Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2133706805947580607",
       "title": "Fortnite &#x27;Tuff &amp; Rudy&#x27; Bundle Tonight",
@@ -2073,34 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-15T12:04:29.764Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2",
-      "title": "Stage Tour Updated On \"All Platforms Except Nintendo Switch 2\"",
-      "summary": "Well that's good, isn't it. RedOctane Games has released a hotfix for Stage Tour following a rocky, disappointing launch. The catch, however, is that it's available on \"all platforms except Nintendo Switch 2\". Our assumption is that the team weren't able to get the relevant approval to release the update quickly on Switch 2, so we'd expect at least",
-      "url": "https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2",
-      "source": "Nintendo Life",
-      "date": "Tue, 15 Dec 2026 09:45:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-15T10:27:12.007Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2132673249461014612#m",
-      "title": "FIRST W IN MARVEL STUDIOS’ DOOMSDAY X FORTNITE RELOAD We’ll see you in Reload on December 17, and in theaters on December 18!",
-      "summary": "FIRST W IN MARVEL STUDIOS’ DOOMSDAY X FORTNITE RELOAD We’ll see you in Reload on December 17, and in theaters on December 18! Video Fortnite (@Fortnite) 🚨 LIVE from Marvel Studios’ Avengers: Doomsday World Premiere! 🚨 Watch @CouRageJD and @TypicalGamer drop into the NEW Doomsday x Fortnite Reload map to chase Ws. TUNE IN TODAY @ 5PM PT / 8PM ET \ud83d",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2132673249461014612#m",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 15 Dec 2026 03:05:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-15T03:15:41.901Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2133717035372744789",
+    "http://nitter.mizuki.st/Fortnite/status/2133713949686472863#m",
     "https://nitter.cf/HYPEX/status/2133706805947580607",
     "https://nitter.cf/HYPEX/status/2133706619620102572",
     "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009",
@@ -2239,5 +2241,5 @@
     "https://x.com/HYPEX/status/2133291584234176763"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-17T23:59:48.474Z"
+  "collectedAt": "2026-12-18T00:55:03.453Z"
 }
