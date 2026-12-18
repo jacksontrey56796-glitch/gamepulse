@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T00:55:03.452Z",
+  "updatedAt": "2026-12-18T01:52:21.798Z",
   "stories": [
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2133729023046094923#m",
+      "title": "Feeling festive yet? Get in the Winterfest spirit with the Rudy and Tuff Outfits, available now in the Shop!",
+      "summary": "Feeling festive yet? Get in the Winterfest spirit with the Rudy and Tuff Outfits, available now in the Shop!",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2133729023046094923#m",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 18 Dec 2026 01:00:16 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T01:52:21.799Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2133717035372744789",
       "title": "STRAY FORTNITE SIDEKICK DROPS @ FEB 6, 2027 To get it early: \"Any pre-purchase or purchase of Stray on the Epic Games Store will grant you …",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-15T12:04:29.764Z"
-    },
-    {
-      "id": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-      "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
-      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-      "source": "Eurogamer",
-      "date": "Tue, 15 Dec 2026 11:28:50 +0000",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-15T12:04:29.764Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "http://nitter.mizuki.st/Fortnite/status/2133729023046094923#m",
     "https://nitter.cf/HYPEX/status/2133717035372744789",
     "http://nitter.mizuki.st/Fortnite/status/2133713949686472863#m",
     "https://nitter.cf/HYPEX/status/2133706805947580607",
@@ -2235,11 +2236,8 @@
     "https://x.com/HYPEX/status/2133487694357614906",
     "https://nitter.cf/HYPEX/status/2133487694357614906",
     "https://x.com/HYPEX/status/2133481367212290321",
-    "https://nitter.cf/HYPEX/status/2133481367212290321",
-    "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-    "https://x.com/HYPEX/status/2133344112355237903",
-    "https://x.com/HYPEX/status/2133291584234176763"
+    "https://nitter.cf/HYPEX/status/2133481367212290321"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T00:55:03.453Z"
+  "collectedAt": "2026-12-18T01:52:21.799Z"
 }
