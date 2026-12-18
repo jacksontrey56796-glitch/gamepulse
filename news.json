@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T04:05:37.589Z",
+  "updatedAt": "2026-12-18T04:49:53.837Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+      "title": "Nintendo Music Update Adds Two Mario Picross Albums, Here&#039;s Every Song Included",
+      "summary": "\"Chisel away at these songs\". Nintendo Music has added a lot of albums in 2026, but it's not done just yet. Today the app has been updated with the soundtracks from Mario's Super Picross (SNES) and Mario's Picross (Game Boy). Both of these puzzle titles, developed by Ape and Jupiter, were released in 1995 and were composed by Toshiyuki Ueno. The SN",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+      "source": "Nintendo Life",
+      "date": "Fri, 18 Dec 2026 04:25:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T04:49:53.838Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2133759229647630597#m",
       "title": "One winner, ninety-nine losers. Eat losers for Breakfast with Team Lightning McQueen, available now in the Shop 🏁",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-15T22:14:40.361Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2132952412231258473",
-      "title": "FORTNITE BROWSER DEMO IS IN THE WORKS Epic is working on letting you play a (small?) demo directly in your browser, without downloading the…",
-      "summary": "FORTNITE BROWSER DEMO IS IN THE WORKS Epic is working on letting you play a (small?) demo directly in your browser, without downloading the game or signing in It might eventually lead to being able to view your Locker & Cosmetics in your browser too",
-      "url": "https://nitter.cf/HYPEX/status/2132952412231258473",
-      "source": "HYPEX",
-      "date": "Tue, 15 Dec 2026 21:34:18 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-15T23:37:45.379Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
     "http://nitter.mizuki.st/Fortnite/status/2133759229647630597#m",
     "https://x.com/Fortnite/status/2133759229647630597",
     "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
@@ -2253,5 +2254,5 @@
     "https://nitter.cf/HYPEX/status/2133481367212290321"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T04:05:37.590Z"
+  "collectedAt": "2026-12-18T04:49:53.838Z"
 }
