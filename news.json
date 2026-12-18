@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T01:52:21.798Z",
+  "updatedAt": "2026-12-18T02:30:07.219Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+      "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+      "summary": "\"Earlier key art was used as a placeholder\". Yesterday, Capcom's website confirmed Mega Man: Dual Override would be a Game-Key Card release for the Switch 2. Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+      "source": "Nintendo Life",
+      "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T02:30:07.220Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2133729023046094923#m",
       "title": "Feeling festive yet? Get in the Winterfest spirit with the Rudy and Tuff Outfits, available now in the Shop!",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-15T15:21:41.513Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam",
-      "title": "Review: Professor Layton And The New World Of Steam (Switch 2) - A Solid Return For The Detective Duo, Despite Level-5",
-      "summary": "A true gentleman says 'down with AI'. I burst into tears when I heard the iconic main theme when booting up Professor Layton and The New World of Steam for the first time. I cried again when I finished it and watched those 'hand-drawn' images of Layton, Luke and friends over the credits, as seen in every mainline game. It wasn't because the game wa",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam",
-      "source": "Nintendo Life",
-      "date": "Tue, 15 Dec 2026 12:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-15T12:04:29.764Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
     "http://nitter.mizuki.st/Fortnite/status/2133729023046094923#m",
     "https://nitter.cf/HYPEX/status/2133717035372744789",
     "http://nitter.mizuki.st/Fortnite/status/2133713949686472863#m",
@@ -2239,5 +2240,5 @@
     "https://nitter.cf/HYPEX/status/2133481367212290321"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T01:52:21.799Z"
+  "collectedAt": "2026-12-18T02:30:07.220Z"
 }
