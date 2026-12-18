@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T19:57:05.121Z",
+  "updatedAt": "2026-12-18T20:35:21.215Z",
   "stories": [
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2134015847819530283#m",
+      "title": "Tomorrow: double XP all day, plus boosted Sprites in Infinite Hours ✨ ⚡ DOUBLE XP DAY: Make every match count twice as much in Battle Royale, First Person Battle Royale, and Reload ⏰ 9 AM ET Sat to 9 AM ET Sun ♾️ INFINITE HOURS: Drop in with 3 Shockwaves and loot chests with boosted Infinite Variant Sprites in Battle Royale and First Person Battle Royale ⏰ 2-4 PM and 9-11 PM ET",
+      "summary": "Tomorrow: double XP all day, plus boosted Sprites in Infinite Hours ✨ ⚡ DOUBLE XP DAY: Make every match count twice as much in Battle Royale, First Person Battle Royale, and Reload ⏰ 9 AM ET Sat to 9 AM ET Sun ♾️ INFINITE HOURS: Drop in with 3 Shockwaves and loot chests with boosted Infinite Variant Sprites in Battle Royale and First Person Battle ",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2134015847819530283#m",
+      "source": "Fortnite X (Official)",
+      "date": "Fri, 18 Dec 2026 20:00:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T20:35:21.216Z"
+    },
     {
       "id": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
       "title": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-16T18:08:36.294Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
-      "title": "EA Is Set To Merge With Saudi Arabia&#039;s Savvy Games Group",
-      "summary": "Proposal is subject to regulatory approval. Saudi Arabia's Public Investment Fund has announced plans to launch Savvy Entertainment, a new media company that combines Savvy Games Group with Electronic Arts. The latter was acquired earlier this year by PIF, Silver Lake, and Affinity Partners, with the former holding a 93.4% stake. As reported by Var",
-      "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
-      "source": "Nintendo Life",
-      "date": "Wed, 16 Dec 2026 14:30:00 GMT",
-      "games": [
-        "pokemongo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-16T14:50:21.092Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "http://nitter.mizuki.st/Fortnite/status/2134015847819530283#m",
     "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
     "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
     "https://nitter.cf/HYPEX/status/2133975601967137023",
@@ -2194,11 +2195,8 @@
     "https://x.com/HYPEX/status/2133666547814314237",
     "https://nitter.cf/HYPEX/status/2133658895478354006",
     "https://x.com/HYPEX/status/2133658895478354006",
-    "http://nitter.mizuki.st/Fortnite/status/2133653699188912602#m",
-    "https://x.com/Fortnite/status/2133653699188912602",
-    "https://x.com/HYPEX/status/2133624670033457626",
-    "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers"
+    "http://nitter.mizuki.st/Fortnite/status/2133653699188912602#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T19:57:05.122Z"
+  "collectedAt": "2026-12-18T20:35:21.216Z"
 }
