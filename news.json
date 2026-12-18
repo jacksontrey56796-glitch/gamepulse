@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T15:54:32.799Z",
+  "updatedAt": "2026-12-18T16:37:50.682Z",
   "stories": [
+    {
+      "id": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+      "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+      "summary": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more",
+      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+      "source": "Eurogamer",
+      "date": "Fri, 18 Dec 2026 15:56:50 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T16:37:50.683Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
       "title": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-16T01:49:35.253Z"
-    },
-    {
-      "id": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-playoffs",
-      "title": "MCS PRO LEAGUE: PLAYOFFS - EVERYTHING YOU NEED TO KNOW",
-      "summary": "span class=\"Typography_typography__BbhVA generated_button3__dxsoT Typography_margins__Rl7Bs\"> <div class=\"Card_card__I6XOq Card_featured__A0EYt Card_cardHoverEffectAnimated__NR_KV\" style=\"--orientation-sm:column;--orientation-md:column;--orientation-lg:row;--orientation-xl:row;--body-vertical-align-sm:start;--body-vertical-align-md:start;--body-ver",
-      "url": "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-playoffs",
-      "source": "Madden NFL 27 (EA)",
-      "date": "2026-12-16T00:00:00.000Z",
-      "games": [
-        "madden"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-16T00:00:00.000Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
     "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
     "https://kotaku.com/theres-a-good-chance-we-get-a-trailer-for-the-legend-of-zelda-movie-next-week-2001010726",
     "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
@@ -2207,7 +2208,6 @@
     "https://nitter.cf/HYPEX/status/2133593194977988814",
     "https://x.com/HYPEX/status/2133593194977988814",
     "https://x.com/HYPEX/status/2133571575165387229",
-    "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
     "https://x.com/HYPEX/status/2133555263399723096",
     "https://x.com/HYPEX/status/2133546179430351032",
     "https://x.com/HYPEX/status/2133544505022279934",
@@ -2227,5 +2227,5 @@
     "https://x.com/HYPEX/status/2133489447463276930"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T15:54:32.800Z"
+  "collectedAt": "2026-12-18T16:37:50.683Z"
 }
