@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T18:20:57.309Z",
+  "updatedAt": "2026-12-18T19:12:49.075Z",
   "stories": [
+    {
+      "id": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+      "title": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
+      "summary": "Epic Games has pulled Palworld from its store and canceled a Fortnite collaboration after it \"messed something up.\"",
+      "url": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+      "source": "IGN Games",
+      "date": "Fri, 18 Dec 2026 17:57:36 +0000",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-18T19:12:49.076Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
       "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-16T14:50:21.092Z"
-    },
-    {
-      "id": "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/",
-      "title": "A Giant Sphere Could Arrive Right By Super Nintendo World",
-      "summary": "New York Knicks owner James Dolan's Sphere Entertainment has announced plans to build the next Sphere venue at Universal Orlando Resort's Epic Universe theme park, which is home to, among other things, Super Nintendo World. To date, just one Sphere venue has been built, and it's in Las Vegas. It opened in 2023 and is Sphere's flagship location, hos",
-      "url": "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/",
-      "source": "GameSpot",
-      "date": "Wed, 16 Dec 2026 14:24:49 +0000",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-16T14:50:21.092Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
     "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
     "https://nitter.cf/HYPEX/status/2133975601967137023",
     "https://nitter.cf/HYPEX/status/2133974124137459943",
@@ -2195,18 +2196,9 @@
     "https://x.com/HYPEX/status/2133658895478354006",
     "http://nitter.mizuki.st/Fortnite/status/2133653699188912602#m",
     "https://x.com/Fortnite/status/2133653699188912602",
-    "https://nitter.cf/HYPEX/status/2133624670033457626",
     "https://x.com/HYPEX/status/2133624670033457626",
-    "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers",
-    "https://nitter.cf/HYPEX/status/2133620986222170502",
-    "http://nitter.mizuki.st/Fortnite/status/2133608500232413549#m",
-    "https://nitter.cf/HYPEX/status/2133596799453851859",
-    "https://nitter.cf/HYPEX/status/2133595026617672090",
-    "https://nitter.cf/HYPEX/status/2133593975189598449",
-    "https://nitter.cf/HYPEX/status/2133593673892057509",
-    "https://nitter.cf/HYPEX/status/2133593467859210246",
-    "https://nitter.cf/HYPEX/status/2133593194977988814"
+    "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-18T18:20:57.310Z"
+  "collectedAt": "2026-12-18T19:12:49.076Z"
 }
