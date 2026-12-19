@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-19T16:37:40.734Z",
+  "updatedAt": "2026-12-19T17:14:29.695Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134334446400905237",
+      "title": "TFUE&#x27;s FORTNITE ICON SKINS DROPPING TONIGHT",
+      "summary": "TFUE's FORTNITE ICON SKINS DROPPING TONIGHT",
+      "url": "https://nitter.cf/HYPEX/status/2134334446400905237",
+      "source": "HYPEX",
+      "date": "Sat, 19 Dec 2026 17:06:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T17:14:29.696Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2134333155763196289#m",
+      "title": "From Default to an Icon. Tfue is coming to Fortnite later tonight.",
+      "summary": "From Default to an Icon. Tfue is coming to Fortnite later tonight.",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2134333155763196289#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 19 Dec 2026 17:00:52 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-19T17:14:29.696Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134292566233235715",
       "title": "STEWIE &amp; BRIAN&#x27;s FORTNITE VOICELINES",
@@ -2072,34 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T09:51:29.996Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133494628510765508",
-      "title": "NEW FORTNITE WINTERFEST ITEMS",
-      "summary": "NEW FORTNITE WINTERFEST ITEMS",
-      "url": "https://x.com/HYPEX/status/2133494628510765508",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:28:52 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T16:40:42.256Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133494628510765508",
-      "title": "NEW FORTNITE WINTERFEST ITEMS",
-      "summary": "NEW FORTNITE WINTERFEST ITEMS",
-      "url": "https://nitter.cf/HYPEX/status/2133494628510765508",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:28:52 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T09:51:29.996Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2134334446400905237",
+    "http://nitter.mizuki.st/Fortnite/status/2134333155763196289#m",
     "https://nitter.cf/HYPEX/status/2134292566233235715",
     "https://x.com/HYPEX/status/2134292566233235715",
     "https://nitter.cf/HYPEX/status/2134288784489660741",
@@ -2195,9 +2197,8 @@
     "https://x.com/HYPEX/status/2133970899900498389",
     "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
     "https://kotaku.com/pokemon-evolution-stones-replica-center-thunder-stone-raichu-2001010768",
-    "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
-    "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week"
+    "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-19T16:37:40.735Z"
+  "collectedAt": "2026-12-19T17:14:29.696Z"
 }
