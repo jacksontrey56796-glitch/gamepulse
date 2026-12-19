@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T02:04:44.057Z",
+  "updatedAt": "2026-12-19T02:44:33.357Z",
   "stories": [
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
+      "title": "The ritual begins. Summon @BABYMETAL_JAPAN 🦊🔥 Experience the show in BABYMETAL: METAL NITE, developed in Fortnite by @alche_studio, starting Dec 19. 🏝️: 0696-5726-5958",
+      "summary": "The ritual begins. Summon @BABYMETAL_JAPAN 🦊🔥 Experience the show in BABYMETAL: METAL NITE, developed in Fortnite by @alche_studio , starting Dec 19. 🏝️: 0696-5726-5958 Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sat, 19 Dec 2026 02:00:17 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-19T02:44:33.358Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134095370695454906",
       "title": "Fortnite is A/B testing a new design for shop bundles It has: bigger skins, official logos &amp; an item count instead of the bundle name..…",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T09:51:29.996Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133487694357614906",
-      "title": "FREE FORTNITE WINTERFEST 2026 SKINS",
-      "summary": "FREE FORTNITE WINTERFEST 2026 SKINS",
-      "url": "https://x.com/HYPEX/status/2133487694357614906",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:01:19 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T09:06:29.219Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
     "https://nitter.cf/HYPEX/status/2134095370695454906",
     "https://nitter.cf/HYPEX/status/2134085406098633123",
     "http://nitter.mizuki.st/Fortnite/status/2134080026673136119#m",
@@ -2194,7 +2195,6 @@
     "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
     "http://nitter.mizuki.st/Fortnite/status/2133759229647630597#m",
     "https://x.com/Fortnite/status/2133759229647630597",
-    "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
     "https://x.com/Fortnite/status/2133729023046094923",
     "https://x.com/HYPEX/status/2133717035372744789",
     "https://x.com/HYPEX/status/2133715485267288110",
@@ -2209,5 +2209,5 @@
     "https://x.com/HYPEX/status/2133666547814314237"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-19T02:04:44.059Z"
+  "collectedAt": "2026-12-19T02:44:33.358Z"
 }
