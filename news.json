@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T21:00:17.038Z",
+  "updatedAt": "2026-12-19T21:29:19.589Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134399103953944972",
+      "title": "TEEN TITANS x FORTNITE WINTERFEST SKINS [Spotted by @MDJP_209 &amp; @Loolo_WRLD]",
+      "summary": "TEEN TITANS x FORTNITE WINTERFEST SKINS [Spotted by @MDJP_209 & @Loolo_WRLD]",
+      "url": "https://nitter.cf/HYPEX/status/2134399103953944972",
+      "source": "HYPEX",
+      "date": "Sat, 19 Dec 2026 21:22:56 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T21:29:19.590Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134334446400905237",
       "title": "TFUE&#x27;s FORTNITE ICON SKINS DROPPING TONIGHT",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T16:40:42.256Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133497045704991213",
-      "title": "LORD OF THE RINGS FORTNITE ITEM & BOSS DARK LORD SAURON BOSS: • Drops The One Ring when eliminated • Can teleport during combat • Attacks w…",
-      "summary": "LORD OF THE RINGS FORTNITE ITEM & BOSS DARK LORD SAURON BOSS: • Drops The One Ring when eliminated • Can teleport during combat • Attacks with fire waves & explosive hits • Can knock you back & set you on fire THE ONE RING ITEM: • Turns you invisible • Lets you see enemies through walls • Shares enemy locations with your squad • Reduces movement sp",
-      "url": "https://nitter.cf/HYPEX/status/2133497045704991213",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:38:28 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T09:51:29.996Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2134399103953944972",
     "https://nitter.cf/HYPEX/status/2134334446400905237",
     "https://x.com/HYPEX/status/2134334446400905237",
     "http://nitter.mizuki.st/Fortnite/status/2134333155763196289#m",
@@ -2190,5 +2191,5 @@
     "https://x.com/HYPEX/status/2133970899900498389"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-19T21:00:17.039Z"
+  "collectedAt": "2026-12-19T21:29:19.590Z"
 }
