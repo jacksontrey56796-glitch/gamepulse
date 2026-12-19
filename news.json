@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T12:00:22.733Z",
+  "updatedAt": "2026-12-19T12:43:08.274Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+      "title": "Guide: Best Nintendo Switch 1 & 2 Party Games",
+      "summary": "Maximum fun, minimum fuss. Since the festive season is here and we're sure many of you are preparing to party with friends and family, we've updated our Best Switch 1 & Party Games list with a few of the newer console's own games. Handy if you're getting the Switch 2 for Christmas. Enjoy! So, you're having a party, possibly on a rooftop , dancing t",
+      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+      "source": "Nintendo Life",
+      "date": "Sat, 19 Dec 2026 12:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-19T12:43:08.275Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
       "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T09:06:29.219Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133488166300754002",
-      "title": "MORE NEW FORTNITE SKINS",
-      "summary": "MORE NEW FORTNITE SKINS",
-      "url": "https://nitter.cf/HYPEX/status/2133488166300754002",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:03:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T09:51:29.996Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
     "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
     "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
     "https://x.com/Fortnite/status/2134106513576968411",
@@ -2197,5 +2198,5 @@
     "https://x.com/Fortnite/status/2133925544685347149"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-19T12:00:22.734Z"
+  "collectedAt": "2026-12-19T12:43:08.275Z"
 }
