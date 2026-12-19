@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-19T23:28:04.802Z",
+  "updatedAt": "2026-12-19T23:55:54.010Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134432116909719666",
+      "title": "POLAR PEELY IS NO LONGER WINTERFEST 2021 EXCLUSIVE The skin releases in the shop tonight",
+      "summary": "POLAR PEELY IS NO LONGER WINTERFEST 2021 EXCLUSIVE The skin releases in the shop tonight",
+      "url": "https://nitter.cf/HYPEX/status/2134432116909719666",
+      "source": "HYPEX",
+      "date": "Sat, 19 Dec 2026 23:34:07 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T23:55:54.012Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134431426225528886",
+      "title": "LEAKED FORTNITE SHOP TONIGHT • Tfue • Fawna &amp; Elfina • More Winterfest Skins",
+      "summary": "LEAKED FORTNITE SHOP TONIGHT • Tfue • Fawna & Elfina • More Winterfest Skins",
+      "url": "https://nitter.cf/HYPEX/status/2134431426225528886",
+      "source": "HYPEX",
+      "date": "Sat, 19 Dec 2026 23:31:22 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T23:55:54.012Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134399103953944972",
       "title": "TEEN TITANS x FORTNITE WINTERFEST SKINS [Spotted by @MDJP_209 &amp; @Loolo_WRLD]",
@@ -2072,34 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T16:40:42.256Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133497486518133007",
-      "title": "FORTNITE WINTERFEST 2026 MAP",
-      "summary": "FORTNITE WINTERFEST 2026 MAP",
-      "url": "https://nitter.cf/HYPEX/status/2133497486518133007",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:40:13 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T09:51:29.996Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133497045704991213",
-      "title": "LORD OF THE RINGS FORTNITE ITEM & BOSS DARK LORD SAURON BOSS: • Drops The One Ring when eliminated • Can teleport during combat • Attacks w…",
-      "summary": "LORD OF THE RINGS FORTNITE ITEM & BOSS DARK LORD SAURON BOSS: • Drops The One Ring when eliminated • Can teleport during combat • Attacks with fire waves & explosive hits • Can knock you back & set you on fire THE ONE RING ITEM: • Turns you invisible • Lets you see enemies through walls • Shares enemy locations with your squad • Reduces movement sp",
-      "url": "https://x.com/HYPEX/status/2133497045704991213",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:38:28 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T16:40:42.256Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2134432116909719666",
+    "https://nitter.cf/HYPEX/status/2134431426225528886",
     "https://nitter.cf/HYPEX/status/2134399103953944972",
     "https://nitter.cf/HYPEX/status/2134334446400905237",
     "https://x.com/HYPEX/status/2134334446400905237",
@@ -2173,10 +2175,8 @@
     "https://nitter.cf/HYPEX/status/2134076556318482648",
     "https://x.com/HYPEX/status/2134076556318482648",
     "https://nitter.cf/HYPEX/status/2134070254665961965",
-    "https://x.com/HYPEX/status/2134070254665961965",
-    "https://nitter.cf/HYPEX/status/2134068993166287280",
-    "https://x.com/HYPEX/status/2134068993166287280"
+    "https://nitter.cf/HYPEX/status/2134068993166287280"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-19T23:28:04.803Z"
+  "collectedAt": "2026-12-19T23:55:54.012Z"
 }
