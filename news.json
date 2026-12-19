@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-19T18:11:54.988Z",
+  "updatedAt": "2026-12-19T18:57:37.066Z",
   "stories": [
-    {
-      "id": "https://nitter.cf/HYPEX/status/2134334446400905237",
-      "title": "TFUE&#x27;s FORTNITE ICON SKINS DROPPING TONIGHT",
-      "summary": "TFUE's FORTNITE ICON SKINS DROPPING TONIGHT",
-      "url": "https://nitter.cf/HYPEX/status/2134334446400905237",
-      "source": "HYPEX",
-      "date": "Sat, 19 Dec 2026 17:06:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-19T17:14:29.696Z"
-    },
     {
       "id": "https://x.com/HYPEX/status/2134334446400905237",
       "title": "TFUE's FORTNITE ICON SKINS DROPPING TONIGHT",
@@ -28,6 +14,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-19T17:45:31.562Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134334446400905237",
+      "title": "TFUE&#x27;s FORTNITE ICON SKINS DROPPING TONIGHT",
+      "summary": "TFUE's FORTNITE ICON SKINS DROPPING TONIGHT",
+      "url": "https://nitter.cf/HYPEX/status/2134334446400905237",
+      "source": "HYPEX",
+      "date": "Sat, 19 Dec 2026 17:06:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T17:14:29.696Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134333155763196289#m",
@@ -58,20 +58,6 @@
       "addedAt": "2026-12-19T17:45:31.562Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134292566233235715",
-      "title": "STEWIE &amp; BRIAN&#x27;s FORTNITE VOICELINES",
-      "summary": "STEWIE & BRIAN's FORTNITE VOICELINES Video",
-      "url": "https://nitter.cf/HYPEX/status/2134292566233235715",
-      "source": "HYPEX",
-      "date": "Sat, 19 Dec 2026 14:19:35 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-19T16:03:41.721Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2134292566233235715",
       "title": "STEWIE & BRIAN's FORTNITE VOICELINES",
       "summary": "STEWIE & BRIAN's FORTNITE VOICELINES Media",
@@ -86,12 +72,12 @@
       "addedAt": "2026-12-19T14:35:22.497Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134288784489660741",
-      "title": "ALL NEW &#x27;FAMILY GUY x FORTNITE&#x27; COSMETICS Available Tomorrow",
-      "summary": "ALL NEW 'FAMILY GUY x FORTNITE' COSMETICS Available Tomorrow",
-      "url": "https://nitter.cf/HYPEX/status/2134288784489660741",
+      "id": "https://nitter.cf/HYPEX/status/2134292566233235715",
+      "title": "STEWIE &amp; BRIAN&#x27;s FORTNITE VOICELINES",
+      "summary": "STEWIE & BRIAN's FORTNITE VOICELINES Video",
+      "url": "https://nitter.cf/HYPEX/status/2134292566233235715",
       "source": "HYPEX",
-      "date": "Sat, 19 Dec 2026 14:04:34 GMT",
+      "date": "Sat, 19 Dec 2026 14:19:35 GMT",
       "games": [
         "fortnite"
       ],
@@ -114,18 +100,18 @@
       "addedAt": "2026-12-19T14:35:22.497Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134288343857041737",
-      "title": "STEWIE &amp; BRIAN&#x27;s FORTNITE EMOTES",
-      "summary": "STEWIE & BRIAN's FORTNITE EMOTES Video",
-      "url": "https://nitter.cf/HYPEX/status/2134288343857041737",
+      "id": "https://nitter.cf/HYPEX/status/2134288784489660741",
+      "title": "ALL NEW &#x27;FAMILY GUY x FORTNITE&#x27; COSMETICS Available Tomorrow",
+      "summary": "ALL NEW 'FAMILY GUY x FORTNITE' COSMETICS Available Tomorrow",
+      "url": "https://nitter.cf/HYPEX/status/2134288784489660741",
       "source": "HYPEX",
-      "date": "Sat, 19 Dec 2026 14:02:48 GMT",
+      "date": "Sat, 19 Dec 2026 14:04:34 GMT",
       "games": [
         "fortnite"
       ],
       "isHypex": true,
       "isLeak": true,
-      "addedAt": "2026-12-19T14:04:48.013Z"
+      "addedAt": "2026-12-19T16:03:41.721Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2134288343857041737",
@@ -140,6 +126,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-19T14:35:22.497Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134288343857041737",
+      "title": "STEWIE &amp; BRIAN&#x27;s FORTNITE EMOTES",
+      "summary": "STEWIE & BRIAN's FORTNITE EMOTES Video",
+      "url": "https://nitter.cf/HYPEX/status/2134288343857041737",
+      "source": "HYPEX",
+      "date": "Sat, 19 Dec 2026 14:02:48 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T14:04:48.013Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
@@ -240,20 +240,6 @@
       "addedAt": "2026-12-19T10:31:18.646Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134095370695454906",
-      "title": "Fortnite is A/B testing a new design for shop bundles It has: bigger skins, official logos &amp; an item count instead of the bundle name..…",
-      "summary": "Fortnite is A/B testing a new design for shop bundles It has: bigger skins, official logos & an item count instead of the bundle name.. They're also preparing to test animated images i think [Thanks @vixenovaa for letting me know]",
-      "url": "https://nitter.cf/HYPEX/status/2134095370695454906",
-      "source": "HYPEX",
-      "date": "Sat, 19 Dec 2026 01:16:00 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-19T01:20:34.722Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2134095370695454906",
       "title": "Fortnite is A/B testing a new design for shop bundles It has: bigger skins, official logos & an item count instead of the bundle name.. The…",
       "summary": "Fortnite is A/B testing a new design for shop bundles It has: bigger skins, official logos & an item count instead of the bundle name.. They're also preparing to test animated images i think [Thanks @vixenovaa for letting me know]",
@@ -268,12 +254,12 @@
       "addedAt": "2026-12-19T04:55:29.318Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134085406098633123",
-      "title": "Fortnite has began adding intro videos to shop items The feature is still rolling out, and only DUNE skins have it rn",
-      "summary": "Fortnite has began adding intro videos to shop items The feature is still rolling out, and only DUNE skins have it rn Video",
-      "url": "https://nitter.cf/HYPEX/status/2134085406098633123",
+      "id": "https://nitter.cf/HYPEX/status/2134095370695454906",
+      "title": "Fortnite is A/B testing a new design for shop bundles It has: bigger skins, official logos &amp; an item count instead of the bundle name..…",
+      "summary": "Fortnite is A/B testing a new design for shop bundles It has: bigger skins, official logos & an item count instead of the bundle name.. They're also preparing to test animated images i think [Thanks @vixenovaa for letting me know]",
+      "url": "https://nitter.cf/HYPEX/status/2134095370695454906",
       "source": "HYPEX",
-      "date": "Sat, 19 Dec 2026 00:36:24 GMT",
+      "date": "Sat, 19 Dec 2026 01:16:00 GMT",
       "games": [
         "fortnite"
       ],
@@ -294,6 +280,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-19T04:55:29.318Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134085406098633123",
+      "title": "Fortnite has began adding intro videos to shop items The feature is still rolling out, and only DUNE skins have it rn",
+      "summary": "Fortnite has began adding intro videos to shop items The feature is still rolling out, and only DUNE skins have it rn Video",
+      "url": "https://nitter.cf/HYPEX/status/2134085406098633123",
+      "source": "HYPEX",
+      "date": "Sat, 19 Dec 2026 00:36:24 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T01:20:34.722Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134080026673136119#m",
@@ -338,20 +338,6 @@
       "addedAt": "2026-12-19T00:16:46.179Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134076556318482648",
-      "title": "YUNG MIAMI \"SPEND DAT\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://t.co/F53x8ToIxN #EpicPartner",
-      "summary": "YUNG MIAMI \"SPEND DAT\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToIxN #EpicPartner Video",
-      "url": "https://nitter.cf/HYPEX/status/2134076556318482648",
-      "source": "HYPEX",
-      "date": "Sat, 19 Dec 2026 00:01:14 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-19T01:20:34.722Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2134076556318482648",
       "title": "YUNG MIAMI \"SPEND DAT\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #…",
       "summary": "YUNG MIAMI \"SPEND DAT\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner Media",
@@ -366,12 +352,12 @@
       "addedAt": "2026-12-19T00:16:46.179Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134070254665961965",
-      "title": "A NEW ICON EMOTE DROPS TONIGHT One of these codenames (codenames most of the time hint at the context of the song or song&#x27;s name) • BigBoss…",
-      "summary": "A NEW ICON EMOTE DROPS TONIGHT One of these codenames (codenames most of the time hint at the context of the song or song's name) • BigBoss • CashCraze • CourtCase • MoonBeams • RuffRiders • TopsyTurvy",
-      "url": "https://nitter.cf/HYPEX/status/2134070254665961965",
+      "id": "https://nitter.cf/HYPEX/status/2134076556318482648",
+      "title": "YUNG MIAMI \"SPEND DAT\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://t.co/F53x8ToIxN #EpicPartner",
+      "summary": "YUNG MIAMI \"SPEND DAT\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToIxN #EpicPartner Video",
+      "url": "https://nitter.cf/HYPEX/status/2134076556318482648",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 23:36:12 GMT",
+      "date": "Sat, 19 Dec 2026 00:01:14 GMT",
       "games": [
         "fortnite"
       ],
@@ -394,12 +380,12 @@
       "addedAt": "2026-12-18T23:47:42.420Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2134068993166287280",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • DUNE Part 3 • Snow Miku • MSCHF Big Red Boot • Battle Bus + Winterfest Skins",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • DUNE Part 3 • Snow Miku • MSCHF Big Red Boot • Battle Bus + Winterfest Skins",
-      "url": "https://nitter.cf/HYPEX/status/2134068993166287280",
+      "id": "https://nitter.cf/HYPEX/status/2134070254665961965",
+      "title": "A NEW ICON EMOTE DROPS TONIGHT One of these codenames (codenames most of the time hint at the context of the song or song&#x27;s name) • BigBoss…",
+      "summary": "A NEW ICON EMOTE DROPS TONIGHT One of these codenames (codenames most of the time hint at the context of the song or song's name) • BigBoss • CashCraze • CourtCase • MoonBeams • RuffRiders • TopsyTurvy",
+      "url": "https://nitter.cf/HYPEX/status/2134070254665961965",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 23:31:11 GMT",
+      "date": "Fri, 18 Dec 2026 23:36:12 GMT",
       "games": [
         "fortnite"
       ],
@@ -420,6 +406,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-18T23:47:42.420Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134068993166287280",
+      "title": "LEAKED FORTNITE SHOP TONIGHT • DUNE Part 3 • Snow Miku • MSCHF Big Red Boot • Battle Bus + Winterfest Skins",
+      "summary": "LEAKED FORTNITE SHOP TONIGHT • DUNE Part 3 • Snow Miku • MSCHF Big Red Boot • Battle Bus + Winterfest Skins",
+      "url": "https://nitter.cf/HYPEX/status/2134068993166287280",
+      "source": "HYPEX",
+      "date": "Fri, 18 Dec 2026 23:31:11 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-19T01:20:34.722Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134046151783625020#m",
@@ -450,6 +450,20 @@
       "addedAt": "2026-12-18T22:17:02.525Z"
     },
     {
+      "id": "https://x.com/HYPEX/status/2134044105114345729",
+      "title": "DUNE x FORTNITE SHOP RENDER Available tonight, but it looks like Wave 1 will not return with it for now",
+      "summary": "DUNE x FORTNITE SHOP RENDER Available tonight, but it looks like Wave 1 will not return with it for now",
+      "url": "https://x.com/HYPEX/status/2134044105114345729",
+      "source": "HYPEX",
+      "date": "Fri, 18 Dec 2026 21:52:17 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-18T22:17:02.525Z"
+    },
+    {
       "id": "https://nitter.cf/HYPEX/status/2134044105114345729",
       "title": "DUNE x FORTNITE SHOP RENDER Available tonight, but it looks like Wave 1 will not return with it for now",
       "summary": "DUNE x FORTNITE SHOP RENDER Available tonight, but it looks like Wave 1 will not return with it for now",
@@ -464,12 +478,12 @@
       "addedAt": "2026-12-18T22:51:02.279Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2134044105114345729",
-      "title": "DUNE x FORTNITE SHOP RENDER Available tonight, but it looks like Wave 1 will not return with it for now",
-      "summary": "DUNE x FORTNITE SHOP RENDER Available tonight, but it looks like Wave 1 will not return with it for now",
-      "url": "https://x.com/HYPEX/status/2134044105114345729",
+      "id": "https://x.com/HYPEX/status/2134042844960534532",
+      "title": "ANGRY BIRDS x FORTNITE SKIN TEASER Angry Birds replied to @GareBearDood with \"👀\" reacting to their bird skins locker, and Fortnite said 2 …",
+      "summary": "ANGRY BIRDS x FORTNITE SKIN TEASER Angry Birds replied to @GareBearDood with \"👀\" reacting to their bird skins locker, and Fortnite said 2 days ago that there's \"More to come. And then even more..\" when teasing the collab Spotted by @Wensoing",
+      "url": "https://x.com/HYPEX/status/2134042844960534532",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 21:52:17 GMT",
+      "date": "Fri, 18 Dec 2026 21:47:17 GMT",
       "games": [
         "fortnite"
       ],
@@ -490,20 +504,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-18T21:52:03.495Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2134042844960534532",
-      "title": "ANGRY BIRDS x FORTNITE SKIN TEASER Angry Birds replied to @GareBearDood with \"👀\" reacting to their bird skins locker, and Fortnite said 2 …",
-      "summary": "ANGRY BIRDS x FORTNITE SKIN TEASER Angry Birds replied to @GareBearDood with \"👀\" reacting to their bird skins locker, and Fortnite said 2 days ago that there's \"More to come. And then even more..\" when teasing the collab Spotted by @Wensoing",
-      "url": "https://x.com/HYPEX/status/2134042844960534532",
-      "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 21:47:17 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-18T22:17:02.525Z"
     },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134015847819530283#m",
@@ -562,6 +562,20 @@
       "addedAt": "2026-12-18T18:20:57.310Z"
     },
     {
+      "id": "https://x.com/HYPEX/status/2133975601967137023",
+      "title": "This is the size of Peter Griffin's Ostrich Pickaxe compared to regular skins 😭",
+      "summary": "This is the size of Peter Griffin's Ostrich Pickaxe compared to regular skins 😭",
+      "url": "https://x.com/HYPEX/status/2133975601967137023",
+      "source": "HYPEX",
+      "date": "Fri, 18 Dec 2026 17:20:05 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-18T22:17:02.525Z"
+    },
+    {
       "id": "https://nitter.cf/HYPEX/status/2133975601967137023",
       "title": "This is the size of Peter Griffin&#x27;s Ostrich Pickaxe compared to regular skins 😭",
       "summary": "This is the size of Peter Griffin's Ostrich Pickaxe compared to regular skins 😭",
@@ -576,12 +590,12 @@
       "addedAt": "2026-12-18T17:49:48.431Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2133975601967137023",
-      "title": "This is the size of Peter Griffin's Ostrich Pickaxe compared to regular skins 😭",
-      "summary": "This is the size of Peter Griffin's Ostrich Pickaxe compared to regular skins 😭",
-      "url": "https://x.com/HYPEX/status/2133975601967137023",
+      "id": "https://x.com/HYPEX/status/2133974124137459943",
+      "title": "PETER GRIFFIN's FORTNITE BACKBLING & PICKAXE 😭",
+      "summary": "PETER GRIFFIN's FORTNITE BACKBLING & PICKAXE 😭",
+      "url": "https://x.com/HYPEX/status/2133974124137459943",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 17:20:05 GMT",
+      "date": "Fri, 18 Dec 2026 17:14:13 GMT",
       "games": [
         "fortnite"
       ],
@@ -604,12 +618,12 @@
       "addedAt": "2026-12-18T17:14:50.210Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2133974124137459943",
-      "title": "PETER GRIFFIN's FORTNITE BACKBLING & PICKAXE 😭",
-      "summary": "PETER GRIFFIN's FORTNITE BACKBLING & PICKAXE 😭",
-      "url": "https://x.com/HYPEX/status/2133974124137459943",
+      "id": "https://x.com/HYPEX/status/2133973859389132939",
+      "title": "NEW FAMILY GUY FORTNITE EMOTES",
+      "summary": "NEW FAMILY GUY FORTNITE EMOTES Media",
+      "url": "https://x.com/HYPEX/status/2133973859389132939",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 17:14:13 GMT",
+      "date": "Fri, 18 Dec 2026 17:13:10 GMT",
       "games": [
         "fortnite"
       ],
@@ -632,12 +646,12 @@
       "addedAt": "2026-12-18T17:14:50.210Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2133973859389132939",
-      "title": "NEW FAMILY GUY FORTNITE EMOTES",
-      "summary": "NEW FAMILY GUY FORTNITE EMOTES Media",
-      "url": "https://x.com/HYPEX/status/2133973859389132939",
+      "id": "https://x.com/HYPEX/status/2133971860312228039",
+      "title": "PETER GRIFFIN & QUAGMIRE FORTNITE SHOWCASE",
+      "summary": "PETER GRIFFIN & QUAGMIRE FORTNITE SHOWCASE Media",
+      "url": "https://x.com/HYPEX/status/2133971860312228039",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 17:13:10 GMT",
+      "date": "Fri, 18 Dec 2026 17:05:13 GMT",
       "games": [
         "fortnite"
       ],
@@ -660,12 +674,12 @@
       "addedAt": "2026-12-18T17:14:50.210Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2133971860312228039",
-      "title": "PETER GRIFFIN & QUAGMIRE FORTNITE SHOWCASE",
-      "summary": "PETER GRIFFIN & QUAGMIRE FORTNITE SHOWCASE Media",
-      "url": "https://x.com/HYPEX/status/2133971860312228039",
+      "id": "https://x.com/HYPEX/status/2133971200489746768",
+      "title": "PETER GRIFFIN & QUAGMIRE FORTNITE SKINS",
+      "summary": "PETER GRIFFIN & QUAGMIRE FORTNITE SKINS",
+      "url": "https://x.com/HYPEX/status/2133971200489746768",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 17:05:13 GMT",
+      "date": "Fri, 18 Dec 2026 17:02:36 GMT",
       "games": [
         "fortnite"
       ],
@@ -688,12 +702,12 @@
       "addedAt": "2026-12-18T17:14:50.210Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2133971200489746768",
-      "title": "PETER GRIFFIN & QUAGMIRE FORTNITE SKINS",
-      "summary": "PETER GRIFFIN & QUAGMIRE FORTNITE SKINS",
-      "url": "https://x.com/HYPEX/status/2133971200489746768",
+      "id": "https://x.com/HYPEX/status/2133970899900498389",
+      "title": "FAMILY GUY FORTNITE COSMETICS",
+      "summary": "FAMILY GUY FORTNITE COSMETICS",
+      "url": "https://x.com/HYPEX/status/2133970899900498389",
       "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 17:02:36 GMT",
+      "date": "Fri, 18 Dec 2026 17:01:24 GMT",
       "games": [
         "fortnite"
       ],
@@ -714,20 +728,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-18T17:14:50.210Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133970899900498389",
-      "title": "FAMILY GUY FORTNITE COSMETICS",
-      "summary": "FAMILY GUY FORTNITE COSMETICS",
-      "url": "https://x.com/HYPEX/status/2133970899900498389",
-      "source": "HYPEX",
-      "date": "Fri, 18 Dec 2026 17:01:24 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-18T22:17:02.525Z"
     },
     {
       "id": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
@@ -2145,16 +2145,16 @@
     }
   ],
   "newStoryIds": [
-    "https://nitter.cf/HYPEX/status/2134334446400905237",
     "https://x.com/HYPEX/status/2134334446400905237",
+    "https://nitter.cf/HYPEX/status/2134334446400905237",
     "http://nitter.mizuki.st/Fortnite/status/2134333155763196289#m",
     "https://x.com/Fortnite/status/2134333155763196289",
-    "https://nitter.cf/HYPEX/status/2134292566233235715",
     "https://x.com/HYPEX/status/2134292566233235715",
-    "https://nitter.cf/HYPEX/status/2134288784489660741",
+    "https://nitter.cf/HYPEX/status/2134292566233235715",
     "https://x.com/HYPEX/status/2134288784489660741",
-    "https://nitter.cf/HYPEX/status/2134288343857041737",
+    "https://nitter.cf/HYPEX/status/2134288784489660741",
     "https://x.com/HYPEX/status/2134288343857041737",
+    "https://nitter.cf/HYPEX/status/2134288343857041737",
     "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
     "http://nitter.mizuki.st/Fortnite/status/2134272551740424680#m",
     "https://x.com/Fortnite/status/2134272551740424680",
@@ -2162,29 +2162,28 @@
     "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
     "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
     "https://x.com/Fortnite/status/2134106513576968411",
-    "https://nitter.cf/HYPEX/status/2134095370695454906",
     "https://x.com/HYPEX/status/2134095370695454906",
-    "https://nitter.cf/HYPEX/status/2134085406098633123",
+    "https://nitter.cf/HYPEX/status/2134095370695454906",
     "https://x.com/HYPEX/status/2134085406098633123",
+    "https://nitter.cf/HYPEX/status/2134085406098633123",
     "http://nitter.mizuki.st/Fortnite/status/2134080026673136119#m",
     "https://x.com/Fortnite/status/2134080026673136119",
     "https://x.com/HYPEX/status/2134077413885681778",
-    "https://nitter.cf/HYPEX/status/2134076556318482648",
     "https://x.com/HYPEX/status/2134076556318482648",
-    "https://nitter.cf/HYPEX/status/2134070254665961965",
+    "https://nitter.cf/HYPEX/status/2134076556318482648",
     "https://x.com/HYPEX/status/2134070254665961965",
-    "https://nitter.cf/HYPEX/status/2134068993166287280",
+    "https://nitter.cf/HYPEX/status/2134070254665961965",
     "https://x.com/HYPEX/status/2134068993166287280",
+    "https://nitter.cf/HYPEX/status/2134068993166287280",
     "http://nitter.mizuki.st/Fortnite/status/2134046151783625020#m",
     "https://x.com/Fortnite/status/2134046151783625020",
-    "https://nitter.cf/HYPEX/status/2134044105114345729",
     "https://x.com/HYPEX/status/2134044105114345729",
-    "https://nitter.cf/HYPEX/status/2134042844960534532",
+    "https://nitter.cf/HYPEX/status/2134044105114345729",
     "https://x.com/HYPEX/status/2134042844960534532",
+    "https://nitter.cf/HYPEX/status/2134042844960534532",
     "http://nitter.mizuki.st/Fortnite/status/2134015847819530283#m",
     "https://x.com/Fortnite/status/2134015847819530283",
     "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
-    "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
     "https://x.com/HYPEX/status/2133975601967137023",
     "https://x.com/HYPEX/status/2133974124137459943",
     "https://x.com/HYPEX/status/2133973859389132939",
@@ -2193,5 +2192,5 @@
     "https://x.com/HYPEX/status/2133970899900498389"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-19T18:11:54.989Z"
+  "collectedAt": "2026-12-19T18:57:37.067Z"
 }
