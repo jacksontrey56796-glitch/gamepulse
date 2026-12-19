@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T02:44:33.357Z",
+  "updatedAt": "2026-12-19T03:22:29.562Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+      "summary": "Try campaign, multiplayer and DMZ. If you haven't already tried out Call of Duty: Modern Warfare 4 on the Switch 2, Activision has now launched a free trial period from now until 21st December 2026 . During this time, you'll be able to check out the game's multiplayer (including 15+ maps), seven modes, experience the first two campaign missions (Ma",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "source": "Nintendo Life",
+      "date": "Sat, 19 Dec 2026 02:55:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-19T03:22:29.563Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
       "title": "The ritual begins. Summon @BABYMETAL_JAPAN 🦊🔥 Experience the show in BABYMETAL: METAL NITE, developed in Fortnite by @alche_studio, starting Dec 19. 🏝️: 0696-5726-5958",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T09:06:29.219Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133487958485237976",
-      "title": "NEW FAMILY GUY x FORTNITE COLLAB @ DECEMBER 20",
-      "summary": "NEW FAMILY GUY x FORTNITE COLLAB @ DECEMBER 20",
-      "url": "https://nitter.cf/HYPEX/status/2133487958485237976",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:02:22 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T09:51:29.996Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
     "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
     "https://nitter.cf/HYPEX/status/2134095370695454906",
     "https://nitter.cf/HYPEX/status/2134085406098633123",
@@ -2193,21 +2194,8 @@
     "https://x.com/Fortnite/status/2133925544685347149",
     "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
     "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
-    "http://nitter.mizuki.st/Fortnite/status/2133759229647630597#m",
-    "https://x.com/Fortnite/status/2133759229647630597",
-    "https://x.com/Fortnite/status/2133729023046094923",
-    "https://x.com/HYPEX/status/2133717035372744789",
-    "https://x.com/HYPEX/status/2133715485267288110",
-    "https://x.com/HYPEX/status/2133715326164476086",
-    "https://x.com/HYPEX/status/2133714454575501447",
-    "https://x.com/Fortnite/status/2133713949686472863",
-    "https://x.com/HYPEX/status/2133706805947580607",
-    "https://x.com/HYPEX/status/2133706619620102572",
-    "https://x.com/HYPEX/status/2133706094828495136",
-    "https://x.com/Fortnite/status/2133704881894723693",
-    "https://x.com/Fortnite/status/2133683682800275587",
-    "https://x.com/HYPEX/status/2133666547814314237"
+    "http://nitter.mizuki.st/Fortnite/status/2133759229647630597#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-19T02:44:33.358Z"
+  "collectedAt": "2026-12-19T03:22:29.563Z"
 }
