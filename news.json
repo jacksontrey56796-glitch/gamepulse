@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-20T22:59:24.386Z",
+  "updatedAt": "2026-12-20T23:39:17.712Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134794069075214494",
+      "title": "A NEW ICON EMOTE DROPS TONIGHT One of these codenames (codenames most of the time hint at the context of the song or song&#x27;s name): • BigBos…",
+      "summary": "A NEW ICON EMOTE DROPS TONIGHT One of these codenames (codenames most of the time hint at the context of the song or song's name): • BigBoss • CourtCase • MoonBeams • RuffRiders • TopsyTurvy • CashCraze (Spend Dat ✅)",
+      "url": "https://nitter.cf/HYPEX/status/2134794069075214494",
+      "source": "HYPEX",
+      "date": "Sun, 20 Dec 2026 23:32:23 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-20T23:39:17.713Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134793828016300486",
+      "title": "LEAKED FORTNITE SHOP TONIGHT • Family Guy • NEW ICON Emote + Refresh • More Winterfest Skins Return",
+      "summary": "LEAKED FORTNITE SHOP TONIGHT • Family Guy • NEW ICON Emote + Refresh • More Winterfest Skins Return",
+      "url": "https://nitter.cf/HYPEX/status/2134793828016300486",
+      "source": "HYPEX",
+      "date": "Sun, 20 Dec 2026 23:31:25 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-20T23:39:17.713Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134793651360244188",
+      "title": "FULL FAMILY GUY FORTNITE BUNDLE TONIGHT",
+      "summary": "FULL FAMILY GUY FORTNITE BUNDLE TONIGHT",
+      "url": "https://nitter.cf/HYPEX/status/2134793651360244188",
+      "source": "HYPEX",
+      "date": "Sun, 20 Dec 2026 23:30:43 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-20T23:39:17.713Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134725604406878451#m",
       "title": "MASTERY MONDAY is back tomorrow in Battle Royale and First Person Battle Royale ⚡ Double Sprite Dust. 2x Sprite XP. 24 hours. ⏰ 9 AM ET Mon → 9 AM ET Tue",
@@ -2058,48 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T16:40:42.256Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133596799453851859",
-      "title": "FORTNITE SHOP TRAILER FOR THE WEEK TONIGHT: • Dune Wave 2 • Lightning McQueen • Doomsday (not in the vid) • Palworld DEC 19 → Tfue ICON Sk…",
-      "summary": "FORTNITE SHOP TRAILER FOR THE WEEK TONIGHT: • Dune Wave 2 • Lightning McQueen • Doomsday (not in the vid) • Palworld DEC 19 → Tfue ICON Skin DEC 20 → Family Guy DEC 22 → Angry Birds Video",
-      "url": "https://nitter.cf/HYPEX/status/2133596799453851859",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 16:14:51 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T18:42:55.714Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133595026617672090",
-      "title": "DUNE x FORTNITE WAVE 2 EMOTE + SHOWCASE AVAILABLE TONIGHT",
-      "summary": "DUNE x FORTNITE WAVE 2 EMOTE + SHOWCASE AVAILABLE TONIGHT Media",
-      "url": "https://x.com/HYPEX/status/2133595026617672090",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 16:07:49 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T16:40:42.256Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133595026617672090",
-      "title": "DUNE x FORTNITE WAVE 2 EMOTE + SHOWCASE AVAILABLE TONIGHT",
-      "summary": "DUNE x FORTNITE WAVE 2 EMOTE + SHOWCASE AVAILABLE TONIGHT Video",
-      "url": "https://nitter.cf/HYPEX/status/2133595026617672090",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 16:07:49 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T18:42:55.714Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,9 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2134794069075214494",
+    "https://nitter.cf/HYPEX/status/2134793828016300486",
+    "https://nitter.cf/HYPEX/status/2134793651360244188",
     "http://nitter.mizuki.st/Fortnite/status/2134725604406878451#m",
     "https://x.com/Fortnite/status/2134725604406878451",
     "https://nitter.cf/HYPEX/status/2134695545902084403",
@@ -2188,5 +2191,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2133608500232413549#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-20T22:59:24.387Z"
+  "collectedAt": "2026-12-20T23:39:17.713Z"
 }
