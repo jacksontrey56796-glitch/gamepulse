@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T19:18:59.122Z",
+  "updatedAt": "2026-12-20T19:52:40.338Z",
   "stories": [
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2134725604406878451#m",
+      "title": "MASTERY MONDAY is back tomorrow in Battle Royale and First Person Battle Royale ⚡ Double Sprite Dust. 2x Sprite XP. 24 hours. ⏰ 9 AM ET Mon → 9 AM ET Tue",
+      "summary": "MASTERY MONDAY is back tomorrow in Battle Royale and First Person Battle Royale ⚡ Double Sprite Dust. 2x Sprite XP. 24 hours. ⏰ 9 AM ET Mon → 9 AM ET Tue",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2134725604406878451#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 20 Dec 2026 19:00:20 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-20T19:52:40.339Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134695545902084403",
       "title": "FAMILY GUY FORTNITE TRAILER Full Bundle Tonight of Peter, Quagmire, Brian &amp; Stewie",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T16:40:42.256Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133593975189598449",
-      "title": "LIGHTNING MCQUEEN IN FORTNITE 🥀 🥀 🥀",
-      "summary": "LIGHTNING MCQUEEN IN FORTNITE 🥀 🥀 🥀",
-      "url": "https://nitter.cf/HYPEX/status/2133593975189598449",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 16:03:38 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T18:42:55.714Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "http://nitter.mizuki.st/Fortnite/status/2134725604406878451#m",
     "https://nitter.cf/HYPEX/status/2134695545902084403",
     "https://x.com/HYPEX/status/2134695545902084403",
     "http://nitter.mizuki.st/Fortnite/status/2134695117122568238#m",
@@ -2187,5 +2188,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2133608500232413549#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-20T19:18:59.123Z"
+  "collectedAt": "2026-12-20T19:52:40.339Z"
 }
