@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T15:14:30.420Z",
+  "updatedAt": "2026-12-20T15:53:34.644Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134676923989037130",
+      "title": "FAMILY GUY x FORTNITE SHOP RENDER Available Tonight",
+      "summary": "FAMILY GUY x FORTNITE SHOP RENDER Available Tonight",
+      "url": "https://nitter.cf/HYPEX/status/2134676923989037130",
+      "source": "HYPEX",
+      "date": "Sun, 20 Dec 2026 15:46:53 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-20T15:53:34.646Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134652932696187264",
       "title": "FAMILY GUY x FORTNITE DROPS TONIGHT",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T14:48:46.979Z"
-    },
-    {
-      "id": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
-      "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
-      "summary": "The Switch 2 remake of The Legend of Zelda: Ocarina of Time is a phenomenal new version of a masterpiece. It looks and feels exactly like a modern game, but it’s based on the foundation of a timeless classic. And right now, Walmart has dropped the price of physical copies to the all-time low price of $59.97 . The price shows up once you add it to y",
-      "url": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
-      "source": "IGN Games",
-      "date": "Thu, 17 Dec 2026 14:00:16 +0000",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-17T15:57:05.499Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2134676923989037130",
     "https://nitter.cf/HYPEX/status/2134652932696187264",
     "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
     "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
@@ -2183,5 +2184,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2133608500232413549#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-20T15:14:30.421Z"
+  "collectedAt": "2026-12-20T15:53:34.646Z"
 }
