@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T08:03:49.271Z",
+  "updatedAt": "2026-12-20T08:43:12.312Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "title": "Gallery: Here&#039;s Another Look At The Duskbloods Limited Edition Switch 2",
+      "summary": "Releasing next March. Last week, Nintendo and FromSoftware unveiled a \"limited edition\" Switch 2 console, which will release alongside The Duskbloods on 18th March 2027 . If you haven't already seen it, here's a closer look. It comes with the following items and is priced at $519.99 USD (or your regional equivalent), with pre-orders now live in sel",
+      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "source": "Nintendo Life",
+      "date": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-20T08:43:12.312Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134453767550702026#m",
       "title": "The Winter Elves are here and ready to take a walk through the Candy Cane forest! Grab their set now in the Shop.",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T10:27:53.347Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133500587870409125",
-      "title": "FORTNITE WINTERFEST 2026 LOBBY",
-      "summary": "FORTNITE WINTERFEST 2026 LOBBY",
-      "url": "https://x.com/HYPEX/status/2133500587870409125",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:52:33 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T16:40:42.256Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
     "http://nitter.mizuki.st/Fortnite/status/2134453767550702026#m",
     "https://x.com/Fortnite/status/2134453767550702026",
     "https://nitter.cf/HYPEX/status/2134432116909719666",
@@ -2167,5 +2168,5 @@
     "https://x.com/Fortnite/status/2134106513576968411"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-20T08:03:49.272Z"
+  "collectedAt": "2026-12-20T08:43:12.312Z"
 }
