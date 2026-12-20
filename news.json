@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T00:51:15.010Z",
+  "updatedAt": "2026-12-20T01:35:19.651Z",
   "stories": [
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2134453767550702026#m",
+      "title": "The Winter Elves are here and ready to take a walk through the Candy Cane forest! Grab their set now in the Shop.",
+      "summary": "The Winter Elves are here and ready to take a walk through the Candy Cane forest! Grab their set now in the Shop.",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2134453767550702026#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 20 Dec 2026 01:00:09 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-20T01:35:19.653Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134432116909719666",
       "title": "POLAR PEELY IS NO LONGER WINTERFEST 2021 EXCLUSIVE The skin releases in the shop tonight",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T10:27:53.347Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133497486518133007",
-      "title": "FORTNITE WINTERFEST 2026 MAP",
-      "summary": "FORTNITE WINTERFEST 2026 MAP",
-      "url": "https://x.com/HYPEX/status/2133497486518133007",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 09:40:13 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T16:40:42.256Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "http://nitter.mizuki.st/Fortnite/status/2134453767550702026#m",
     "https://nitter.cf/HYPEX/status/2134432116909719666",
     "https://nitter.cf/HYPEX/status/2134431426225528886",
     "https://nitter.cf/HYPEX/status/2134399103953944972",
@@ -2165,15 +2166,9 @@
     "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
     "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
     "https://x.com/Fortnite/status/2134106513576968411",
-    "https://nitter.cf/HYPEX/status/2134095370695454906",
     "https://x.com/HYPEX/status/2134095370695454906",
-    "https://nitter.cf/HYPEX/status/2134085406098633123",
-    "https://x.com/HYPEX/status/2134085406098633123",
-    "http://nitter.mizuki.st/Fortnite/status/2134080026673136119#m",
-    "https://nitter.cf/HYPEX/status/2134076556318482648",
-    "https://nitter.cf/HYPEX/status/2134070254665961965",
-    "https://nitter.cf/HYPEX/status/2134068993166287280"
+    "https://x.com/HYPEX/status/2134085406098633123"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-20T00:51:15.011Z"
+  "collectedAt": "2026-12-20T01:35:19.653Z"
 }
