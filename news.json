@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:10:48.532Z",
+  "updatedAt": "2026-12-20T02:57:09.757Z",
   "stories": [
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134453767550702026#m",
@@ -2113,8 +2113,7 @@
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 530"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2165,11 +2164,10 @@
     "https://x.com/Fortnite/status/2134272551740424680",
     "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
     "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-    "http://nitter.mizuki.st/Fortnite/status/2134106513576968411#m",
     "https://x.com/Fortnite/status/2134106513576968411",
     "https://x.com/HYPEX/status/2134095370695454906",
     "https://x.com/HYPEX/status/2134085406098633123"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-20T02:10:48.533Z"
+  "collectedAt": "2026-12-20T02:57:09.758Z"
 }
