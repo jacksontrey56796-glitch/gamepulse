@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-20T16:54:44.485Z",
+  "updatedAt": "2026-12-20T17:50:13.463Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2134695545902084403",
+      "title": "FAMILY GUY FORTNITE TRAILER Full Bundle Tonight of Peter, Quagmire, Brian &amp; Stewie",
+      "summary": "FAMILY GUY FORTNITE TRAILER Full Bundle Tonight of Peter, Quagmire, Brian & Stewie Video",
+      "url": "https://nitter.cf/HYPEX/status/2134695545902084403",
+      "source": "HYPEX",
+      "date": "Sun, 20 Dec 2026 17:00:53 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-20T17:50:13.464Z"
+    },
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2134695117122568238#m",
+      "title": "This is like that time Peter brought Quagmire, Brian and Stewie to Fortnite",
+      "summary": "This is like that time Peter brought Quagmire, Brian and Stewie to Fortnite Video",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2134695117122568238#m",
+      "source": "Fortnite X (Official)",
+      "date": "Sun, 20 Dec 2026 16:59:11 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-20T17:50:13.464Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2134680370218184880#m",
       "title": "Watch Tfue, get rewarded. Tfue Twitch Drops are live!",
@@ -2072,34 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T18:42:55.714Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2133593194977988814",
-      "title": "DUNE x FORTNITE WAVE 2 COSMETICS TONIGHT Emperor Atreides & Chani",
-      "summary": "DUNE x FORTNITE WAVE 2 COSMETICS TONIGHT Emperor Atreides & Chani",
-      "url": "https://x.com/HYPEX/status/2133593194977988814",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 16:00:32 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T16:40:42.256Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2133593194977988814",
-      "title": "DUNE x FORTNITE WAVE 2 COSMETICS TONIGHT Emperor Atreides &amp; Chani",
-      "summary": "DUNE x FORTNITE WAVE 2 COSMETICS TONIGHT Emperor Atreides & Chani",
-      "url": "https://nitter.cf/HYPEX/status/2133593194977988814",
-      "source": "HYPEX",
-      "date": "Thu, 17 Dec 2026 16:00:32 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-17T18:42:55.714Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2134695545902084403",
+    "http://nitter.mizuki.st/Fortnite/status/2134695117122568238#m",
     "http://nitter.mizuki.st/Fortnite/status/2134680370218184880#m",
     "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
     "https://nitter.cf/HYPEX/status/2134676923989037130",
@@ -2163,10 +2165,6 @@
     "https://x.com/HYPEX/status/2134431426225528886",
     "https://nitter.cf/HYPEX/status/2134399103953944972",
     "https://x.com/HYPEX/status/2134399103953944972",
-    "https://nitter.cf/HYPEX/status/2134334446400905237",
-    "https://x.com/HYPEX/status/2134334446400905237",
-    "http://nitter.mizuki.st/Fortnite/status/2134333155763196289#m",
-    "https://x.com/Fortnite/status/2134333155763196289",
     "http://nitter.mie.foundation/Fortnite/status/2134333155763196289#m",
     "https://x.com/Lawy3D/status/2134325335726629246",
     "http://nitter.mie.foundation/Fortnite/status/2134272551740424680#m",
@@ -2184,5 +2182,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2133608500232413549#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-20T16:54:44.487Z"
+  "collectedAt": "2026-12-20T17:50:13.464Z"
 }
