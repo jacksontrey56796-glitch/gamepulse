@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-21T02:52:57.541Z",
+  "updatedAt": "2026-12-21T03:54:53.159Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+      "title": "Here&#039;s A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
+      "summary": "ICYMI: It's a Game-Key Card release. Nintendo has already confirmed Hyrule Warriors: Age Of Calamity - Definitive Edition will be a Game-Key Card release on the Switch 2, but in case you missed this news alongside the initial announcement , we've now seemingly got a look at the \"updated\" box art which will be available in stores. Read the full arti",
+      "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+      "source": "Nintendo Life",
+      "date": "Mon, 21 Dec 2026 02:55:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-21T03:54:53.160Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2134817791886655839",
       "title": "SMILING FRIENDS x FORTNITE COSMETICS — DEC 22 • Charlie (Skin) • Allan (Skin) • Pim (Backbling or Sidekick) • Glep (Backbling or Sidekick) …",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-17T21:22:14.355Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2133653699188912602#m",
-      "title": "From Dec 17–19, log in to earn the Doom Drop Gizmo 🚨 Get a powerful Supply Drop in Battle Royale or First Person Battle Royale!",
-      "summary": "From Dec 17–19, log in to earn the Doom Drop Gizmo 🚨 Get a powerful Supply Drop in Battle Royale or First Person Battle Royale!",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2133653699188912602#m",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 17 Dec 2026 20:00:57 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-17T21:22:14.355Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
     "https://nitter.cf/HYPEX/status/2134817791886655839",
     "https://x.com/HYPEX/status/2134817791886655839",
     "https://nitter.cf/HYPEX/status/2134816368772120653",
@@ -2199,5 +2200,5 @@
     "http://nitter.mie.foundation/Fortnite/status/2133683682800275587#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-21T02:52:57.542Z"
+  "collectedAt": "2026-12-21T03:54:53.160Z"
 }
