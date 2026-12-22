@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T06:03:17.314Z",
+  "updatedAt": "2026-12-22T06:59:43.068Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
       "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
-      "summary": "Here are the best-selling games of November in the US. November was a huge month in video game history, and we've now got a look at the US chart data. Read the full article on nintendolife.com",
+      "summary": "Here are the best-selling games of November in the US. November was a huge month in video game history ( and also on the Switch 2 ), and we've now got a look at the US chart data. Read the full article on nintendolife.com",
       "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
       "source": "Nintendo Life",
       "date": "Tue, 22 Dec 2026 03:30:00 GMT",
@@ -28,6 +28,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-22T04:12:54.395Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
+      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+      "summary": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 . This will include the arrival of the character Tagah, who breaks free after 5,000 years. He will be \"free to download and keep\" between the 21st - 27th December 2026 , and ",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
+      "source": "Nintendo Life",
+      "date": "Tue, 22 Dec 2026 01:30:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T06:59:43.069Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-21T16:19:56.156Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2134453767550702026",
-      "title": "The Winter Elves are here and ready to take a walk through the Candy Cane forest! Grab their set now in the Shop.",
-      "summary": "The Winter Elves are here and ready to take a walk through the Candy Cane forest! Grab their set now in the Shop.",
-      "url": "https://x.com/Fortnite/status/2134453767550702026",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 20 Dec 2026 01:00:09 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-20T05:51:24.691Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,7 @@
   "newStoryIds": [
     "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
     "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns-us",
+    "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
     "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
     "https://xitter.cf/Fortnite/status/2135167193377902716",
     "https://xitter.gq/Fortnite/status/2135167193377902716",
@@ -2264,5 +2265,5 @@
     "https://xitter.gq/Fortnite/status/2134453767550702026"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-22T06:03:17.315Z"
+  "collectedAt": "2026-12-22T06:59:43.069Z"
 }
