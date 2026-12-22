@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-22T20:19:22.731Z",
+  "updatedAt": "2026-12-22T21:01:17.185Z",
   "stories": [
+    {
+      "id": "https://kotaku.com/the-legend-of-zelda-movie-trailer-makes-a-whimsical-world-look-so-grey-and-joyless-2001012291",
+      "title": "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
+      "summary": "Where have all the colors gone?",
+      "url": "https://kotaku.com/the-legend-of-zelda-movie-trailer-makes-a-whimsical-world-look-so-grey-and-joyless-2001012291",
+      "source": "Kotaku",
+      "date": "Tue, 22 Dec 2026 20:18:48 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T21:01:17.185Z"
+    },
     {
       "id": "https://x.com/Fortnite/status/2135465644904911201",
       "title": "Vibe check: ✔",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-21T11:21:30.303Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
-      "title": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December",
-      "summary": "Hey, watch! If you thought Nintendo was done in 2026, think again: we're getting a Nintendo Direct next week focusing entirely on The Legend of Zelda movie. Tune in on 22nd December 2026 at 6am PT / 9am ET / 2pm GMT / 11pm JST where we'll be getting \"a first look at the world of The Legend of Zelda, brought to life in a live-action film\". Read the ",
-      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
-      "source": "Nintendo Life",
-      "date": "Mon, 21 Dec 2026 05:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-21T14:51:52.158Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://kotaku.com/the-legend-of-zelda-movie-trailer-makes-a-whimsical-world-look-so-grey-and-joyless-2001012291",
     "https://x.com/Fortnite/status/2135465644904911201",
     "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
     "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
@@ -2222,7 +2223,6 @@
     "https://nitter.cf/HYPEX/status/2135143956060971051",
     "https://x.com/HYPEX/status/2135114157724742099",
     "https://nitter.cf/HYPEX/status/2135114157724742099",
-    "https://x.com/Fortnite/status/2135103277054484641",
     "https://teapawt.net/Fortnite/status/2135103277054484641",
     "https://xitter.cf/Fortnite/status/2135103277054484641",
     "https://nitter.gq/Fortnite/status/2135103277054484641",
@@ -2230,7 +2230,6 @@
     "https://teapaw.org/Fortnite/status/2135103277054484641",
     "https://teapawt.org/Fortnite/status/2135103277054484641",
     "http://nitter.mizuki.st/Fortnite/status/2135103277054484641#m",
-    "https://x.com/Fortnite/status/2135058049094361119",
     "https://teapawt.net/Fortnite/status/2135058049094361119",
     "https://nitter.gq/Fortnite/status/2135058049094361119",
     "https://teapawt.org/Fortnite/status/2135058049094361119",
@@ -2244,5 +2243,5 @@
     "https://teapawt.org/Fortnite/status/2134997456660443548"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-22T20:19:22.732Z"
+  "collectedAt": "2026-12-22T21:01:17.185Z"
 }
