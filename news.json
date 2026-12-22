@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-22T11:58:08.741Z",
+  "updatedAt": "2026-12-22T12:54:23.966Z",
   "stories": [
+    {
+      "id": "https://xitter.gq/Fortnite/status/2135344793333223926",
+      "title": "Flawless selfie. Questionable timing.",
+      "summary": "Flawless selfie. Questionable timing. Video",
+      "url": "https://xitter.gq/Fortnite/status/2135344793333223926",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 22 Dec 2026 12:00:46 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T12:54:23.967Z"
+    },
     {
       "id": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
       "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-22T11:58:08.742Z"
-    },
-    {
-      "id": "https://teapawt.org/Fortnite/status/2134680370218184880",
-      "title": "Watch Tfue, get rewarded. Tfue Twitch Drops are live!",
-      "summary": "Watch Tfue, get rewarded. Tfue Twitch Drops are live!",
-      "url": "https://teapawt.org/Fortnite/status/2134680370218184880",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 20 Dec 2026 16:00:35 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-21T11:21:30.303Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://xitter.gq/Fortnite/status/2135344793333223926",
     "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
     "https://www.nintendolife.com/news/2026/12/the-nintendo-museums-new-zelda-merch-might-be-its-coolest-collection-yet",
     "https://www.nintendolife.com/news/2026/12/missed-any-nintendo-life-video-reviews-this-year-we-got-you",
@@ -2236,28 +2237,24 @@
     "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
     "https://xitter.gq/Fortnite/status/2134816190908489969",
     "https://x.com/Fortnite/status/2134816190908489969",
-    "https://teapawt.net/Fortnite/status/2134816190908489969",
     "https://nitter.gq/Fortnite/status/2134816190908489969",
     "https://xitter.cf/Fortnite/status/2134816190908489969",
     "https://teapaw.org/Fortnite/status/2134816190908489969",
     "https://xitter.gq/Fortnite/status/2134801042982518932",
     "https://x.com/Fortnite/status/2134801042982518932",
-    "https://teapawt.net/Fortnite/status/2134801042982518932",
     "https://nitter.gq/Fortnite/status/2134801042982518932",
     "https://xitter.cf/Fortnite/status/2134801042982518932",
     "https://teapaw.org/Fortnite/status/2134801042982518932",
     "https://xitter.gq/Fortnite/status/2134725604406878451",
-    "https://teapawt.net/Fortnite/status/2134725604406878451",
     "https://nitter.gq/Fortnite/status/2134725604406878451",
     "https://xitter.cf/Fortnite/status/2134725604406878451",
     "https://teapaw.org/Fortnite/status/2134725604406878451",
     "https://xitter.gq/Fortnite/status/2134695117122568238",
-    "https://teapawt.net/Fortnite/status/2134695117122568238",
     "https://nitter.gq/Fortnite/status/2134695117122568238",
     "https://xitter.cf/Fortnite/status/2134695117122568238",
     "https://teapaw.org/Fortnite/status/2134695117122568238",
     "https://xitter.gq/Fortnite/status/2134680370218184880"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-22T11:58:08.742Z"
+  "collectedAt": "2026-12-22T12:54:23.967Z"
 }
