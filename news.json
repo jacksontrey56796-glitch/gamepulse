@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:27:17.429Z",
+  "updatedAt": "2026-12-22T02:26:09.706Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
@@ -2113,7 +2113,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2214,11 +2215,8 @@
     "https://www.ign.com/articles/demikids-light-version",
     "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
     "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
-    "https://x.com/HYPEX/status/2134817791886655839",
     "https://nitter.cf/HYPEX/status/2134817791886655839",
-    "https://x.com/HYPEX/status/2134816368772120653",
     "https://nitter.cf/HYPEX/status/2134816368772120653",
-    "http://nitter.mizuki.st/Fortnite/status/2134816190908489969#m",
     "https://nitter.gq/Fortnite/status/2134816190908489969",
     "https://x.com/Fortnite/status/2134816190908489969",
     "https://teapaw.org/Fortnite/status/2134816190908489969",
@@ -2227,8 +2225,6 @@
     "https://teapawt.org/Fortnite/status/2134816190908489969",
     "https://teapawt.net/Fortnite/status/2134816190908489969",
     "http://nitter.mie.foundation/Fortnite/status/2134816190908489969#m",
-    "https://x.com/HYPEX/status/2134802609718620374",
-    "https://x.com/HYPEX/status/2134801359517917473",
     "https://nitter.gq/Fortnite/status/2134801042982518932",
     "https://x.com/Fortnite/status/2134801042982518932",
     "https://teapaw.org/Fortnite/status/2134801042982518932",
@@ -2237,9 +2233,6 @@
     "https://teapawt.org/Fortnite/status/2134801042982518932",
     "https://teapawt.net/Fortnite/status/2134801042982518932",
     "http://nitter.mie.foundation/Fortnite/status/2134801042982518932#m",
-    "https://x.com/HYPEX/status/2134794069075214494",
-    "https://x.com/HYPEX/status/2134793828016300486",
-    "https://x.com/HYPEX/status/2134793651360244188",
     "https://nitter.gq/Fortnite/status/2134725604406878451",
     "https://teapaw.org/Fortnite/status/2134725604406878451",
     "https://xitter.cf/Fortnite/status/2134725604406878451",
@@ -2269,5 +2262,5 @@
     "https://teapawt.net/Fortnite/status/2134453767550702026"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-22T01:27:17.431Z"
+  "collectedAt": "2026-12-22T02:26:09.707Z"
 }
