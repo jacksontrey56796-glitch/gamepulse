@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-22T12:54:23.966Z",
+  "updatedAt": "2026-12-22T13:59:32.735Z",
   "stories": [
+    {
+      "id": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+      "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
+      "summary": "While most people are taking the week off for some festive fun, Nintendo is dropping a new Direct themed entirely around its upcoming The Legend of Zelda movie. Kicking off at 6 AM PT / 9 AM ET today, the company is being tight-lipped as usual, but it did tease a first look at the live-action project. In development since 2023, this is the first li",
+      "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+      "source": "GameSpot",
+      "date": "Tue, 22 Dec 2026 13:40:00 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T13:59:32.736Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live",
+      "title": "Watch: The Legend Of Zelda Movie Direct - Live!",
+      "summary": "Trailer time, baby. After what's felt like yonks , Nintendo is finally lifting the lid on its upcoming The Legend of Zelda movie with a Direct presentation. Kicking off at 2pm GMT / 6am PT / 9am ET / 3pm CET , we're not sure exactly how long the presentation will last at this point, but we're expecting a brief introduction from Shigeru Miyamoto, ma",
+      "url": "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live",
+      "source": "Nintendo Life",
+      "date": "Tue, 22 Dec 2026 13:30:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T13:59:32.736Z"
+    },
     {
       "id": "https://xitter.gq/Fortnite/status/2135344793333223926",
       "title": "Flawless selfie. Questionable timing.",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-21T18:20:27.711Z"
-    },
-    {
-      "id": "http://nitter.mie.foundation/Fortnite/status/2134695117122568238#m",
-      "title": "This is like that time Peter brought Quagmire, Brian and Stewie to Fortnite",
-      "summary": "This is like that time Peter brought Quagmire, Brian and Stewie to Fortnite Video",
-      "url": "http://nitter.mie.foundation/Fortnite/status/2134695117122568238#m",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 20 Dec 2026 16:59:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-21T10:27:02.590Z"
-    },
-    {
-      "id": "https://xitter.gq/Fortnite/status/2134680370218184880",
-      "title": "Watch Tfue, get rewarded. Tfue Twitch Drops are live!",
-      "summary": "Watch Tfue, get rewarded. Tfue Twitch Drops are live!",
-      "url": "https://xitter.gq/Fortnite/status/2134680370218184880",
-      "source": "Fortnite X (Official)",
-      "date": "Sun, 20 Dec 2026 16:00:35 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T11:58:08.742Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+    "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live",
     "https://xitter.gq/Fortnite/status/2135344793333223926",
     "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
     "https://www.nintendolife.com/news/2026/12/the-nintendo-museums-new-zelda-merch-might-be-its-coolest-collection-yet",
@@ -2233,7 +2235,6 @@
     "https://xitter.cf/Fortnite/status/2134997456660443548",
     "http://nitter.mizuki.st/Fortnite/status/2134997456660443548#m",
     "https://teapaw.org/Fortnite/status/2134997456660443548",
-    "https://www.ign.com/articles/tim-sweeney-defends-decision-to-ban-people-from-using-fortnite-content-to-train-ai-models-amid-hypocrite-claims",
     "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
     "https://xitter.gq/Fortnite/status/2134816190908489969",
     "https://x.com/Fortnite/status/2134816190908489969",
@@ -2252,9 +2253,8 @@
     "https://xitter.gq/Fortnite/status/2134695117122568238",
     "https://nitter.gq/Fortnite/status/2134695117122568238",
     "https://xitter.cf/Fortnite/status/2134695117122568238",
-    "https://teapaw.org/Fortnite/status/2134695117122568238",
-    "https://xitter.gq/Fortnite/status/2134680370218184880"
+    "https://teapaw.org/Fortnite/status/2134695117122568238"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-22T12:54:23.967Z"
+  "collectedAt": "2026-12-22T13:59:32.736Z"
 }
