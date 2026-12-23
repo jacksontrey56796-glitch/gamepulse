@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-23T22:24:08.610Z",
+  "updatedAt": "2026-12-23T23:14:12.946Z",
   "stories": [
+    {
+      "id": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+      "title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
+      "summary": "A new OpenAI tool is testing the limits of what AI game companies will tolerate",
+      "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+      "source": "Kotaku",
+      "date": "Wed, 23 Dec 2026 22:30:16 +0000",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-23T23:14:12.947Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2135819358584832003",
       "title": "MURDER DRONES x FORTNITE SHOP RENDER Available Tonight",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-22T04:12:54.395Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2135167193377902716",
-      "title": "All this glam just to stay in. The new Kim Kardashian Bundle is here 🎁",
-      "summary": "All this glam just to stay in. The new Kim Kardashian Bundle is here 🎁",
-      "url": "https://x.com/Fortnite/status/2135167193377902716",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 00:15:03 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T03:21:46.339Z"
     }
   ],
   "sourceStatus": [
@@ -2109,7 +2109,8 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": true
+      "ok": false,
+      "error": "Fortnite X (Official) feed failed: fetch failed"
     },
     {
       "name": "HYPEX",
@@ -2146,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
     "https://nitter.cf/HYPEX/status/2135819358584832003",
     "https://x.com/HYPEX/status/2135819358584832003",
     "https://nitter.cf/HYPEX/status/2135787026481885489",
@@ -2210,13 +2212,11 @@
     "https://xitter.cf/Fortnite/status/2135495679162335481",
     "https://xitter.gq/Fortnite/status/2135495679162335481",
     "https://teapaw.org/Fortnite/status/2135495679162335481",
-    "https://teapawt.net/Fortnite/status/2135495679162335481",
     "https://nitter.gq/Fortnite/status/2135465644904911201",
     "http://nitter.mizuki.st/Fortnite/status/2135465644904911201#m",
     "https://teapawt.org/Fortnite/status/2135465644904911201",
     "https://xitter.cf/Fortnite/status/2135465644904911201",
     "https://teapaw.org/Fortnite/status/2135465644904911201",
-    "https://teapawt.net/Fortnite/status/2135465644904911201",
     "http://nitter.mizuki.st/Fortnite/status/2135420464612913441#m",
     "https://teapawt.org/Fortnite/status/2135420464612913441",
     "https://teapaw.org/Fortnite/status/2135420464612913441",
@@ -2229,5 +2229,5 @@
     "https://teapawt.org/Fortnite/status/2135344793333223926"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-23T22:24:08.611Z"
+  "collectedAt": "2026-12-23T23:14:12.947Z"
 }
