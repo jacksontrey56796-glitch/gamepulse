@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:57:33.406Z",
+  "updatedAt": "2026-12-23T12:54:33.554Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
@@ -2129,7 +2129,8 @@
     },
     {
       "name": "IGN Games",
-      "ok": true
+      "ok": false,
+      "error": "IGN Games feed failed: Feed returned no matching posts"
     },
     {
       "name": "GameSpot",
@@ -2243,11 +2244,10 @@
     "https://teapawt.org/Fortnite/status/2135344793333223926",
     "http://nitter.mizuki.st/Fortnite/status/2135344793333223926#m",
     "https://teapawt.net/Fortnite/status/2135344793333223926",
-    "https://xitter.gq/Fortnite/status/2135344793333223926",
     "https://teapaw.org/Fortnite/status/2135344793333223926",
     "https://teapaw.org/Fortnite/status/2135167193377902716",
     "https://teapaw.org/Fortnite/status/2135103277054484641"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-23T11:57:33.407Z"
+  "collectedAt": "2026-12-23T12:54:33.556Z"
 }
