@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-24T16:19:39.562Z",
+  "updatedAt": "2026-12-24T17:05:42.214Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2136145481793438100",
+      "title": "DC TITANS x FORTNITE RELEASE TRAILER Available Tonight",
+      "summary": "DC TITANS x FORTNITE RELEASE TRAILER Available Tonight Video",
+      "url": "https://nitter.cf/HYPEX/status/2136145481793438100",
+      "source": "HYPEX",
+      "date": "Thu, 24 Dec 2026 17:02:25 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-24T17:05:42.215Z"
+    },
+    {
+      "id": "https://nitter.gq/Fortnite/status/2136145194169127022",
+      "title": "Vacation mode: activated ☃️ The Titans are heating things up in the Shop tonight!",
+      "summary": "Vacation mode: activated ☃️ The Titans are heating things up in the Shop tonight! Video",
+      "url": "https://nitter.gq/Fortnite/status/2136145194169127022",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 24 Dec 2026 17:01:16 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-24T17:05:42.215Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
       "title": "Japanese Charts: Nintendo&#039;s Dominance Holds As The Year End Approaches",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T14:49:08.860Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2135375081891340446",
-      "title": "interrupting the scroll for a reset moment ✨ https://youtu.be/jPWudKlODtQ",
-      "summary": "interrupting the scroll for a reset moment ✨ https://youtu.be/jPWudKlODtQ Media",
-      "url": "https://x.com/Fortnite/status/2135375081891340446",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 14:01:07 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T15:31:23.484Z"
-    },
-    {
-      "id": "https://teapaw.org/Fortnite/status/2135375081891340446",
-      "title": "interrupting the scroll for a reset moment ✨ https://t.co/E0zlF0Y8ec",
-      "summary": "interrupting the scroll for a reset moment ✨ https://teapaw.org/t.co/E0zlF0Y8ec Video",
-      "url": "https://teapaw.org/Fortnite/status/2135375081891340446",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 14:01:07 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T13:58:17.513Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2136145481793438100",
+    "https://nitter.gq/Fortnite/status/2136145194169127022",
     "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
     "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
     "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
@@ -2184,7 +2186,6 @@
     "https://nitter.cf/HYPEX/status/2135782851673219495",
     "https://x.com/HYPEX/status/2135782851673219495",
     "https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963",
-    "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
     "https://x.com/HYPEX/status/2135739343658492272",
     "https://x.com/HYPEX/status/2135737812259311636",
     "https://nitter.gq/Fortnite/status/2135737548135891366",
@@ -2192,14 +2193,11 @@
     "https://teapawt.net/Fortnite/status/2135737548135891366",
     "https://xitter.cf/Fortnite/status/2135737548135891366",
     "https://teapawt.org/Fortnite/status/2135737548135891366",
-    "https://xitter.gq/Fortnite/status/2135737548135891366",
     "https://x.com/HYPEX/status/2135737431689445834",
     "https://x.com/HYPEX/status/2135737307449704857",
     "https://x.com/HYPEX/status/2135737271827722726",
-    "https://nitter.gq/Fortnite/status/2135375081891340446",
-    "https://x.com/Fortnite/status/2135375081891340446",
-    "https://teapaw.org/Fortnite/status/2135375081891340446"
+    "https://nitter.gq/Fortnite/status/2135375081891340446"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-24T16:19:39.563Z"
+  "collectedAt": "2026-12-24T17:05:42.215Z"
 }
