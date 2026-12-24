@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-24T19:56:35.929Z",
+  "updatedAt": "2026-12-24T20:39:46.755Z",
   "stories": [
+    {
+      "id": "http://nitter.mizuki.st/Fortnite/status/2136190296652443958#m",
+      "title": "Happy Holidays ❤️ Fortnite",
+      "summary": "Happy Holidays ❤️ Fortnite",
+      "url": "http://nitter.mizuki.st/Fortnite/status/2136190296652443958#m",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 24 Dec 2026 20:00:29 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-24T20:39:46.756Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2136188803102429662",
       "title": "Attack On Titan returns to Fortnite TONIGHT after 3+ Years Titan Wonderland Bundles also release tonight",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-22T15:32:34.112Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135396078270677360",
-      "title": "Fortnite says that using AI Agents like OpenAI&#x27;s Skydive on published islands can get you banned, after streamers had their AIs 1v1 each oth…",
-      "summary": "Fortnite says that using AI Agents like OpenAI's Skydive on published islands can get you banned, after streamers had their AIs 1v1 each other You're still allowed to use them for playtesting your own unpublished islands tho \"AI agents can be useful for playtesting your own unpublished islands. Matches against real players on published islands are ",
-      "url": "https://nitter.cf/HYPEX/status/2135396078270677360",
-      "source": "HYPEX",
-      "date": "Tue, 22 Dec 2026 15:24:33 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-22T16:23:58.673Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "http://nitter.mizuki.st/Fortnite/status/2136190296652443958#m",
     "https://nitter.cf/HYPEX/status/2136188803102429662",
     "http://nitter.mizuki.st/Fortnite/status/2136175288459657297#m",
     "https://teapawt.org/Fortnite/status/2136175288459657297",
@@ -2181,12 +2182,10 @@
     "https://teapawt.org/Fortnite/status/2135782996016009365",
     "https://teapawt.net/Fortnite/status/2135782996016009365",
     "https://teapaw.org/Fortnite/status/2135782996016009365",
-    "https://xitter.cf/Fortnite/status/2135782996016009365",
     "https://xitter.gq/Fortnite/status/2135782996016009365",
     "https://teapawt.org/Fortnite/status/2135737548135891366",
-    "https://teapawt.net/Fortnite/status/2135737548135891366",
-    "https://xitter.cf/Fortnite/status/2135737548135891366"
+    "https://teapawt.net/Fortnite/status/2135737548135891366"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-24T19:56:35.930Z"
+  "collectedAt": "2026-12-24T20:39:46.756Z"
 }
