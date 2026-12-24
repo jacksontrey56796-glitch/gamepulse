@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:35:54.390Z",
+  "updatedAt": "2026-12-24T08:33:02.823Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
@@ -42,6 +42,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T01:42:28.617Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2135891963669062000",
+      "title": "Bite me! Uzi and N are now available in the Fortnite Shop.",
+      "summary": "Bite me! Uzi and N are now available in the Fortnite Shop.",
+      "url": "https://x.com/Fortnite/status/2135891963669062000",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 24 Dec 2026 00:15:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-24T02:33:55.049Z"
     },
     {
       "id": "https://teapawt.org/Fortnite/status/2135891963669062000",
@@ -114,26 +128,26 @@
       "addedAt": "2026-12-24T00:23:12.593Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135891963669062000",
-      "title": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "summary": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "url": "https://x.com/Fortnite/status/2135891963669062000",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T02:33:55.049Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2135888573794525535",
       "title": "MURDER DRONES ARE OUT (3,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex…",
       "summary": "MURDER DRONES ARE OUT (3,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner",
       "url": "https://x.com/HYPEX/status/2135888573794525535",
       "source": "HYPEX",
       "date": "Thu, 24 Dec 2026 00:01:33 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-24T02:33:55.049Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2135880986839969846",
+      "title": "LEAKED FORTNITE SHOP TONIGHT • Murder Drones • KPop Demon Hunters • NFL Skins",
+      "summary": "LEAKED FORTNITE SHOP TONIGHT • Murder Drones • KPop Demon Hunters • NFL Skins",
+      "url": "https://x.com/HYPEX/status/2135880986839969846",
+      "source": "HYPEX",
+      "date": "Wed, 23 Dec 2026 23:31:24 GMT",
       "games": [
         "fortnite"
       ],
@@ -156,12 +170,12 @@
       "addedAt": "2026-12-23T23:51:49.813Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135880986839969846",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Murder Drones • KPop Demon Hunters • NFL Skins",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Murder Drones • KPop Demon Hunters • NFL Skins",
-      "url": "https://x.com/HYPEX/status/2135880986839969846",
+      "id": "https://x.com/HYPEX/status/2135880826198044813",
+      "title": "MURDER DRONES FORTNITE BUNDLE TONIGHT",
+      "summary": "MURDER DRONES FORTNITE BUNDLE TONIGHT",
+      "url": "https://x.com/HYPEX/status/2135880826198044813",
       "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 23:31:24 GMT",
+      "date": "Wed, 23 Dec 2026 23:30:46 GMT",
       "games": [
         "fortnite"
       ],
@@ -184,20 +198,6 @@
       "addedAt": "2026-12-23T23:51:49.813Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135880826198044813",
-      "title": "MURDER DRONES FORTNITE BUNDLE TONIGHT",
-      "summary": "MURDER DRONES FORTNITE BUNDLE TONIGHT",
-      "url": "https://x.com/HYPEX/status/2135880826198044813",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 23:30:46 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-24T02:33:55.049Z"
-    },
-    {
       "id": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
       "title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
       "summary": "A new OpenAI tool is testing the limits of what AI game companies will tolerate",
@@ -210,20 +210,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T23:14:12.947Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135819358584832003",
-      "title": "MURDER DRONES x FORTNITE SHOP RENDER Available Tonight",
-      "summary": "MURDER DRONES x FORTNITE SHOP RENDER Available Tonight",
-      "url": "https://nitter.cf/HYPEX/status/2135819358584832003",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 19:26:31 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T19:38:54.028Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2135819358584832003",
@@ -240,6 +226,34 @@
       "addedAt": "2026-12-23T20:58:08.522Z"
     },
     {
+      "id": "https://nitter.cf/HYPEX/status/2135819358584832003",
+      "title": "MURDER DRONES x FORTNITE SHOP RENDER Available Tonight",
+      "summary": "MURDER DRONES x FORTNITE SHOP RENDER Available Tonight",
+      "url": "https://nitter.cf/HYPEX/status/2135819358584832003",
+      "source": "HYPEX",
+      "date": "Wed, 23 Dec 2026 19:26:31 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-23T19:38:54.028Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2135787026481885489",
+      "title": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
+      "summary": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
+      "url": "https://x.com/HYPEX/status/2135787026481885489",
+      "source": "HYPEX",
+      "date": "Wed, 23 Dec 2026 17:18:02 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-23T18:49:25.703Z"
+    },
+    {
       "id": "https://nitter.cf/HYPEX/status/2135787026481885489",
       "title": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
       "summary": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
@@ -254,17 +268,17 @@
       "addedAt": "2026-12-23T17:26:56.246Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135787026481885489",
-      "title": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
-      "summary": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
-      "url": "https://x.com/HYPEX/status/2135787026481885489",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 17:18:02 GMT",
+      "id": "https://x.com/Fortnite/status/2135782996016009365",
+      "title": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week!",
+      "summary": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week! Media",
+      "url": "https://x.com/Fortnite/status/2135782996016009365",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 23 Dec 2026 17:02:01 GMT",
       "games": [
         "fortnite"
       ],
-      "isHypex": true,
-      "isLeak": true,
+      "isHypex": false,
+      "isLeak": false,
       "addedAt": "2026-12-23T18:49:25.703Z"
     },
     {
@@ -338,20 +352,6 @@
       "addedAt": "2026-12-24T00:23:12.593Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135782996016009365",
-      "title": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week!",
-      "summary": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week! Media",
-      "url": "https://x.com/Fortnite/status/2135782996016009365",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 17:02:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T18:49:25.703Z"
-    },
-    {
       "id": "https://nitter.gq/Fortnite/status/2135782996016009365",
       "title": "Have you picked your New Years Eve fit yet? Check out what&#x27;s new and returning to the Shop this week!",
       "summary": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week! Video",
@@ -366,20 +366,6 @@
       "addedAt": "2026-12-23T18:00:13.527Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2135782851673219495",
-      "title": "ATTACK ON TITAN FORTNITE SKINS RETURN TOMORROW",
-      "summary": "ATTACK ON TITAN FORTNITE SKINS RETURN TOMORROW",
-      "url": "https://nitter.cf/HYPEX/status/2135782851673219495",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 17:01:27 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T17:26:56.246Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2135782851673219495",
       "title": "ATTACK ON TITAN FORTNITE SKINS RETURN TOMORROW",
       "summary": "ATTACK ON TITAN FORTNITE SKINS RETURN TOMORROW",
@@ -392,6 +378,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-23T18:49:25.703Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2135782851673219495",
+      "title": "ATTACK ON TITAN FORTNITE SKINS RETURN TOMORROW",
+      "summary": "ATTACK ON TITAN FORTNITE SKINS RETURN TOMORROW",
+      "url": "https://nitter.cf/HYPEX/status/2135782851673219495",
+      "source": "HYPEX",
+      "date": "Wed, 23 Dec 2026 17:01:27 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-23T17:26:56.246Z"
     },
     {
       "id": "https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963",
@@ -422,6 +422,20 @@
       "addedAt": "2026-12-23T16:23:01.974Z"
     },
     {
+      "id": "https://x.com/HYPEX/status/2135739343658492272",
+      "title": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE",
+      "summary": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE Media",
+      "url": "https://x.com/HYPEX/status/2135739343658492272",
+      "source": "HYPEX",
+      "date": "Wed, 23 Dec 2026 14:08:34 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-23T18:49:25.703Z"
+    },
+    {
       "id": "https://nitter.cf/HYPEX/status/2135739343658492272",
       "title": "TEEN TITANS &amp; MURDER DRONES FORTNITE SHOWCASE",
       "summary": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE Video",
@@ -436,12 +450,12 @@
       "addedAt": "2026-12-23T14:51:42.088Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135739343658492272",
-      "title": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE",
-      "summary": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE Media",
-      "url": "https://x.com/HYPEX/status/2135739343658492272",
+      "id": "https://x.com/HYPEX/status/2135737812259311636",
+      "title": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
+      "summary": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
+      "url": "https://x.com/HYPEX/status/2135737812259311636",
       "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:08:34 GMT",
+      "date": "Wed, 23 Dec 2026 14:02:29 GMT",
       "games": [
         "fortnite"
       ],
@@ -464,17 +478,17 @@
       "addedAt": "2026-12-23T14:51:42.088Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135737812259311636",
-      "title": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
-      "summary": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
-      "url": "https://x.com/HYPEX/status/2135737812259311636",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:02:29 GMT",
+      "id": "https://x.com/Fortnite/status/2135737548135891366",
+      "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
+      "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Media",
+      "url": "https://x.com/Fortnite/status/2135737548135891366",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 23 Dec 2026 14:01:26 GMT",
       "games": [
         "fortnite"
       ],
-      "isHypex": true,
-      "isLeak": true,
+      "isHypex": false,
+      "isLeak": false,
       "addedAt": "2026-12-23T18:49:25.703Z"
     },
     {
@@ -548,20 +562,6 @@
       "addedAt": "2026-12-23T15:33:09.960Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135737548135891366",
-      "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
-      "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Media",
-      "url": "https://x.com/Fortnite/status/2135737548135891366",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 14:01:26 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T18:49:25.703Z"
-    },
-    {
       "id": "https://nitter.gq/Fortnite/status/2135737548135891366",
       "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
       "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Video",
@@ -574,20 +574,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T18:00:13.527Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135737431689445834",
-      "title": "MURDER DRONES FORTNITE SKINS INGAME",
-      "summary": "MURDER DRONES FORTNITE SKINS INGAME",
-      "url": "https://nitter.cf/HYPEX/status/2135737431689445834",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:00:58 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T14:51:42.088Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2135737431689445834",
@@ -604,12 +590,12 @@
       "addedAt": "2026-12-23T18:49:25.703Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2135737307449704857",
-      "title": "TEEN TITANS FORTNITE WINTERFEST COSMETICS",
-      "summary": "TEEN TITANS FORTNITE WINTERFEST COSMETICS",
-      "url": "https://nitter.cf/HYPEX/status/2135737307449704857",
+      "id": "https://nitter.cf/HYPEX/status/2135737431689445834",
+      "title": "MURDER DRONES FORTNITE SKINS INGAME",
+      "summary": "MURDER DRONES FORTNITE SKINS INGAME",
+      "url": "https://nitter.cf/HYPEX/status/2135737431689445834",
       "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:00:28 GMT",
+      "date": "Wed, 23 Dec 2026 14:00:58 GMT",
       "games": [
         "fortnite"
       ],
@@ -632,12 +618,12 @@
       "addedAt": "2026-12-23T18:49:25.703Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2135737271827722726",
-      "title": "MURDER DRONES FORTNITE COSMETICS",
-      "summary": "MURDER DRONES FORTNITE COSMETICS",
-      "url": "https://nitter.cf/HYPEX/status/2135737271827722726",
+      "id": "https://nitter.cf/HYPEX/status/2135737307449704857",
+      "title": "TEEN TITANS FORTNITE WINTERFEST COSMETICS",
+      "summary": "TEEN TITANS FORTNITE WINTERFEST COSMETICS",
+      "url": "https://nitter.cf/HYPEX/status/2135737307449704857",
       "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:00:20 GMT",
+      "date": "Wed, 23 Dec 2026 14:00:28 GMT",
       "games": [
         "fortnite"
       ],
@@ -658,6 +644,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-23T18:49:25.703Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2135737271827722726",
+      "title": "MURDER DRONES FORTNITE COSMETICS",
+      "summary": "MURDER DRONES FORTNITE COSMETICS",
+      "url": "https://nitter.cf/HYPEX/status/2135737271827722726",
+      "source": "HYPEX",
+      "date": "Wed, 23 Dec 2026 14:00:20 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-23T14:51:42.088Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work",
@@ -696,6 +696,20 @@
       "date": "Wed, 23 Dec 2026 02:05:00 GMT",
       "games": [
         "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-23T03:19:43.411Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2135556038955065797",
+      "title": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
+      "summary": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
+      "url": "https://x.com/Fortnite/status/2135556038955065797",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 23 Dec 2026 02:00:11 GMT",
+      "games": [
+        "fortnite"
       ],
       "isHypex": false,
       "isLeak": false,
@@ -772,20 +786,6 @@
       "addedAt": "2026-12-23T13:58:18.015Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135556038955065797",
-      "title": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
-      "summary": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
-      "url": "https://x.com/Fortnite/status/2135556038955065797",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 02:00:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T03:19:43.411Z"
-    },
-    {
       "id": "https://nitter.gq/Fortnite/status/2135556038955065797",
       "title": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
       "summary": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
@@ -840,6 +840,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T01:27:32.346Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2135529573664366799",
+      "title": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
+      "summary": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
+      "url": "https://x.com/Fortnite/status/2135529573664366799",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 23 Dec 2026 00:15:01 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-23T03:19:43.411Z"
     },
     {
       "id": "https://teapawt.org/Fortnite/status/2135529573664366799",
@@ -912,20 +926,6 @@
       "addedAt": "2026-12-23T13:58:18.015Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135529573664366799",
-      "title": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
-      "summary": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
-      "url": "https://x.com/Fortnite/status/2135529573664366799",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T03:19:43.411Z"
-    },
-    {
       "id": "https://nitter.gq/Fortnite/status/2135529573664366799",
       "title": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
       "summary": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
@@ -954,20 +954,6 @@
       "addedAt": "2026-12-23T01:27:32.346Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2135526746963509357",
-      "title": "ANGRY BIRDS COLLAB IS OUT (1,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://t.co/F53x8ToIxN #EpicPartner",
-      "summary": "ANGRY BIRDS COLLAB IS OUT (1,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToIxN #EpicPartner",
-      "url": "https://nitter.cf/HYPEX/status/2135526746963509357",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 00:03:47 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T00:08:48.394Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2135526746963509357",
       "title": "ANGRY BIRDS COLLAB IS OUT (1,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=h…",
       "summary": "ANGRY BIRDS COLLAB IS OUT (1,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner",
@@ -980,6 +966,20 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-23T03:19:43.411Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2135526746963509357",
+      "title": "ANGRY BIRDS COLLAB IS OUT (1,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://t.co/F53x8ToIxN #EpicPartner",
+      "summary": "ANGRY BIRDS COLLAB IS OUT (1,000 VB Bundle) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToIxN #EpicPartner",
+      "url": "https://nitter.cf/HYPEX/status/2135526746963509357",
+      "source": "HYPEX",
+      "date": "Wed, 23 Dec 2026 00:03:47 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-23T00:08:48.394Z"
     },
     {
       "id": "https://x.com/HYPEX/status/2135526044928966969",
@@ -996,6 +996,20 @@
       "addedAt": "2026-12-23T03:19:43.411Z"
     },
     {
+      "id": "https://x.com/HYPEX/status/2135518925505142882",
+      "title": "LEAKED FORTNITE SHOP TONIGHT • Smiling Friends • Angry Birds • ICON Emotes Refresh • Kim Kardashian (Wave 1) • More Winterfest Skins",
+      "summary": "LEAKED FORTNITE SHOP TONIGHT • Smiling Friends • Angry Birds • ICON Emotes Refresh • Kim Kardashian (Wave 1) • More Winterfest Skins",
+      "url": "https://x.com/HYPEX/status/2135518925505142882",
+      "source": "HYPEX",
+      "date": "Tue, 22 Dec 2026 23:32:42 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-22T23:36:29.996Z"
+    },
+    {
       "id": "https://nitter.cf/HYPEX/status/2135518925505142882",
       "title": "LEAKED FORTNITE SHOP TONIGHT • Smiling Friends • Angry Birds • ICON Emotes Refresh • Kim Kardashian (Wave 1) • More Winterfest Skins",
       "summary": "LEAKED FORTNITE SHOP TONIGHT • Smiling Friends • Angry Birds • ICON Emotes Refresh • Kim Kardashian (Wave 1) • More Winterfest Skins",
@@ -1010,12 +1024,12 @@
       "addedAt": "2026-12-23T00:08:48.394Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135518925505142882",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Smiling Friends • Angry Birds • ICON Emotes Refresh • Kim Kardashian (Wave 1) • More Winterfest Skins",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Smiling Friends • Angry Birds • ICON Emotes Refresh • Kim Kardashian (Wave 1) • More Winterfest Skins",
-      "url": "https://x.com/HYPEX/status/2135518925505142882",
+      "id": "https://x.com/HYPEX/status/2135518482007478418",
+      "title": "SMILING FRIENDS & ANGRY BIRDS FORTNITE BUNDLES TONIGHT",
+      "summary": "SMILING FRIENDS & ANGRY BIRDS FORTNITE BUNDLES TONIGHT",
+      "url": "https://x.com/HYPEX/status/2135518482007478418",
       "source": "HYPEX",
-      "date": "Tue, 22 Dec 2026 23:32:42 GMT",
+      "date": "Tue, 22 Dec 2026 23:30:56 GMT",
       "games": [
         "fortnite"
       ],
@@ -1038,18 +1052,18 @@
       "addedAt": "2026-12-23T00:08:48.394Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135518482007478418",
-      "title": "SMILING FRIENDS & ANGRY BIRDS FORTNITE BUNDLES TONIGHT",
-      "summary": "SMILING FRIENDS & ANGRY BIRDS FORTNITE BUNDLES TONIGHT",
-      "url": "https://x.com/HYPEX/status/2135518482007478418",
-      "source": "HYPEX",
-      "date": "Tue, 22 Dec 2026 23:30:56 GMT",
+      "id": "https://x.com/Fortnite/status/2135495679162335481",
+      "title": "The Fox God demands an encore. 🦊🔥 Experience BABYMETAL: METAL NITE island, developed in Fortnite by @alche_studio. 🏝️: https://fn.gg/bab…",
+      "summary": "The Fox God demands an encore. 🦊🔥 Experience BABYMETAL: METAL NITE island, developed in Fortnite by @alche_studio. 🏝️: https://fn.gg/babymetal-uefn",
+      "url": "https://x.com/Fortnite/status/2135495679162335481",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 22 Dec 2026 22:00:20 GMT",
       "games": [
         "fortnite"
       ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-22T23:36:29.996Z"
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T22:16:04.586Z"
     },
     {
       "id": "https://teapawt.org/Fortnite/status/2135495679162335481",
@@ -1122,20 +1136,6 @@
       "addedAt": "2026-12-23T13:58:18.015Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135495679162335481",
-      "title": "The Fox God demands an encore. 🦊🔥 Experience BABYMETAL: METAL NITE island, developed in Fortnite by @alche_studio. 🏝️: https://fn.gg/bab…",
-      "summary": "The Fox God demands an encore. 🦊🔥 Experience BABYMETAL: METAL NITE island, developed in Fortnite by @alche_studio. 🏝️: https://fn.gg/babymetal-uefn",
-      "url": "https://x.com/Fortnite/status/2135495679162335481",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 22:00:20 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T22:16:04.586Z"
-    },
-    {
       "id": "https://nitter.gq/Fortnite/status/2135495679162335481",
       "title": "The Fox God demands an encore. 🦊🔥 Experience BABYMETAL: METAL NITE island, developed in Fortnite by @alche_studio. 🏝️: https://t.co/CwsQKa…",
       "summary": "The Fox God demands an encore. 🦊🔥 Experience BABYMETAL: METAL NITE island, developed in Fortnite by @alche_studio. 🏝️: https://nitter.gq/t.co/CwsQKaM23g",
@@ -1176,6 +1176,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-22T21:01:17.185Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2135465644904911201",
+      "title": "Vibe check: ✔",
+      "summary": "Vibe check: ✔ Media",
+      "url": "https://x.com/Fortnite/status/2135465644904911201",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 22 Dec 2026 20:00:59 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T20:19:22.732Z"
     },
     {
       "id": "https://teapawt.org/Fortnite/status/2135465644904911201",
@@ -1248,20 +1262,6 @@
       "addedAt": "2026-12-23T13:58:18.015Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135465644904911201",
-      "title": "Vibe check: ✔",
-      "summary": "Vibe check: ✔ Media",
-      "url": "https://x.com/Fortnite/status/2135465644904911201",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 20:00:59 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T20:19:22.732Z"
-    },
-    {
       "id": "https://nitter.gq/Fortnite/status/2135465644904911201",
       "title": "Vibe check: ✔",
       "summary": "Vibe check: ✔ Video",
@@ -1318,20 +1318,6 @@
       "addedAt": "2026-12-22T19:35:38.692Z"
     },
     {
-      "id": "https://nitter.cf/HYPEX/status/2135442701139190214",
-      "title": "ANGRY BIRDS x FORTNITE DROPS TONIGHT Red&#x27;s Slingshot &amp; Pig-Axe",
-      "summary": "ANGRY BIRDS x FORTNITE DROPS TONIGHT Red's Slingshot & Pig-Axe",
-      "url": "https://nitter.cf/HYPEX/status/2135442701139190214",
-      "source": "HYPEX",
-      "date": "Tue, 22 Dec 2026 18:29:49 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-22T18:48:36.158Z"
-    },
-    {
       "id": "https://x.com/HYPEX/status/2135442701139190214",
       "title": "ANGRY BIRDS x FORTNITE DROPS TONIGHT Red's Slingshot & Pig-Axe",
       "summary": "ANGRY BIRDS x FORTNITE DROPS TONIGHT Red's Slingshot & Pig-Axe",
@@ -1346,6 +1332,20 @@
       "addedAt": "2026-12-22T20:19:22.732Z"
     },
     {
+      "id": "https://nitter.cf/HYPEX/status/2135442701139190214",
+      "title": "ANGRY BIRDS x FORTNITE DROPS TONIGHT Red&#x27;s Slingshot &amp; Pig-Axe",
+      "summary": "ANGRY BIRDS x FORTNITE DROPS TONIGHT Red's Slingshot & Pig-Axe",
+      "url": "https://nitter.cf/HYPEX/status/2135442701139190214",
+      "source": "HYPEX",
+      "date": "Tue, 22 Dec 2026 18:29:49 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-22T18:48:36.158Z"
+    },
+    {
       "id": "https://kotaku.com/everyones-favorite-part-of-the-zelda-movie-trailer-is-howard-from-the-big-bang-theory-2001012182",
       "title": "Everyone’s Favorite Part Of The Zelda Movie Trailer Is Howard From The Big Bang Theory",
       "summary": "'Oh hey, the Gorons actually look pretty coo-HOWARD WOLOWITZ?'",
@@ -1357,20 +1357,6 @@
       ],
       "isHypex": false,
       "isLeak": false,
-      "addedAt": "2026-12-22T18:48:36.158Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135435833608163580",
-      "title": "TIFA (FINAL FANTASY) IS COMING TO FORTNITE IN JANUARY [VIA @Loolo_WRLD]",
-      "summary": "TIFA (FINAL FANTASY) IS COMING TO FORTNITE IN JANUARY [VIA @Loolo_WRLD]",
-      "url": "https://nitter.cf/HYPEX/status/2135435833608163580",
-      "source": "HYPEX",
-      "date": "Tue, 22 Dec 2026 18:02:31 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
       "addedAt": "2026-12-22T18:48:36.158Z"
     },
     {
@@ -1388,6 +1374,20 @@
       "addedAt": "2026-12-22T20:19:22.732Z"
     },
     {
+      "id": "https://nitter.cf/HYPEX/status/2135435833608163580",
+      "title": "TIFA (FINAL FANTASY) IS COMING TO FORTNITE IN JANUARY [VIA @Loolo_WRLD]",
+      "summary": "TIFA (FINAL FANTASY) IS COMING TO FORTNITE IN JANUARY [VIA @Loolo_WRLD]",
+      "url": "https://nitter.cf/HYPEX/status/2135435833608163580",
+      "source": "HYPEX",
+      "date": "Tue, 22 Dec 2026 18:02:31 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-22T18:48:36.158Z"
+    },
+    {
       "id": "https://www.nintendolife.com/features/here-are-our-games-of-the-year-2026-nintendo-life-staff-picks",
       "title": "Feature: Here Are Our Games Of The Year 2026 - Nintendo Life Staff Picks",
       "summary": "Our personal picks for the best Switch (2) games this year. In terms of the sheer number of quality video games released, 2026 was a bumper year on Switch 2. Plenty of known quantities from other platforms bolstered the library, certainly, but there's been a thrilling injection of Switch 2 exclusives and day-and-date cross-platform launches, too, w",
@@ -1400,6 +1400,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-22T18:48:36.158Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2135424042114875523",
+      "title": "Pim (Smiling Friends) Fortnite Sidekick Voicelines",
+      "summary": "Pim (Smiling Friends) Fortnite Sidekick Voicelines Media",
+      "url": "https://x.com/HYPEX/status/2135424042114875523",
+      "source": "HYPEX",
+      "date": "Tue, 22 Dec 2026 17:15:40 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-22T17:20:07.437Z"
     },
     {
       "id": "https://nitter.cf/HYPEX/status/2135424042114875523",
@@ -1416,12 +1430,12 @@
       "addedAt": "2026-12-22T17:59:31.043Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135424042114875523",
-      "title": "Pim (Smiling Friends) Fortnite Sidekick Voicelines",
-      "summary": "Pim (Smiling Friends) Fortnite Sidekick Voicelines Media",
-      "url": "https://x.com/HYPEX/status/2135424042114875523",
+      "id": "https://x.com/HYPEX/status/2135421361082220572",
+      "title": "SMILING FRIENDS FORTNITE EMOTE & SHOWCASE",
+      "summary": "SMILING FRIENDS FORTNITE EMOTE & SHOWCASE Media",
+      "url": "https://x.com/HYPEX/status/2135421361082220572",
       "source": "HYPEX",
-      "date": "Tue, 22 Dec 2026 17:15:40 GMT",
+      "date": "Tue, 22 Dec 2026 17:05:01 GMT",
       "games": [
         "fortnite"
       ],
@@ -1444,17 +1458,17 @@
       "addedAt": "2026-12-22T17:59:31.043Z"
     },
     {
-      "id": "https://x.com/HYPEX/status/2135421361082220572",
-      "title": "SMILING FRIENDS FORTNITE EMOTE & SHOWCASE",
-      "summary": "SMILING FRIENDS FORTNITE EMOTE & SHOWCASE Media",
-      "url": "https://x.com/HYPEX/status/2135421361082220572",
-      "source": "HYPEX",
-      "date": "Tue, 22 Dec 2026 17:05:01 GMT",
+      "id": "https://x.com/Fortnite/status/2135420464612913441",
+      "title": "One last job to end the year! Smiling Friends arrive in Fortnite later tonight.",
+      "summary": "One last job to end the year! Smiling Friends arrive in Fortnite later tonight. Media",
+      "url": "https://x.com/Fortnite/status/2135420464612913441",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 22 Dec 2026 17:01:27 GMT",
       "games": [
         "fortnite"
       ],
-      "isHypex": true,
-      "isLeak": true,
+      "isHypex": false,
+      "isLeak": false,
       "addedAt": "2026-12-22T17:20:07.437Z"
     },
     {
@@ -1526,20 +1540,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T13:58:18.015Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2135420464612913441",
-      "title": "One last job to end the year! Smiling Friends arrive in Fortnite later tonight.",
-      "summary": "One last job to end the year! Smiling Friends arrive in Fortnite later tonight. Media",
-      "url": "https://x.com/Fortnite/status/2135420464612913441",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 17:01:27 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T17:20:07.437Z"
     },
     {
       "id": "https://nitter.gq/Fortnite/status/2135420464612913441",
@@ -1654,6 +1654,20 @@
       "addedAt": "2026-12-22T17:20:07.437Z"
     },
     {
+      "id": "https://x.com/Fortnite/status/2135408737062097000",
+      "title": "Over 750 million iconic Marvel weapons like Thor’s Stormbreaker, Cyclops’ Visor, and Gambit’s Deck have been collected in Fortnite Infinite…",
+      "summary": "Over 750 million iconic Marvel weapons like Thor’s Stormbreaker, Cyclops’ Visor, and Gambit’s Deck have been collected in Fortnite Infinite and Doomsday in Reload! Doom isn’t done - choose your side and join the fight.",
+      "url": "https://x.com/Fortnite/status/2135408737062097000",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 22 Dec 2026 16:14:51 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T17:20:07.437Z"
+    },
+    {
       "id": "https://teapawt.org/Fortnite/status/2135408737062097000",
       "title": "Over 750 million iconic Marvel weapons like Thor’s Stormbreaker, Cyclops’ Visor, and Gambit’s Deck have been collected in Fortnite Infinite …",
       "summary": "Over 750 million iconic Marvel weapons like Thor’s Stormbreaker, Cyclops’ Visor, and Gambit’s Deck have been collected in Fortnite Infinite and Doomsday in Reload! Doom isn’t done - choose your side and join the fight.",
@@ -1722,20 +1736,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T13:58:18.015Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2135408737062097000",
-      "title": "Over 750 million iconic Marvel weapons like Thor’s Stormbreaker, Cyclops’ Visor, and Gambit’s Deck have been collected in Fortnite Infinite…",
-      "summary": "Over 750 million iconic Marvel weapons like Thor’s Stormbreaker, Cyclops’ Visor, and Gambit’s Deck have been collected in Fortnite Infinite and Doomsday in Reload! Doom isn’t done - choose your side and join the fight.",
-      "url": "https://x.com/Fortnite/status/2135408737062097000",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 16:14:51 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T17:20:07.437Z"
     },
     {
       "id": "https://nitter.gq/Fortnite/status/2135408737062097000",
@@ -1920,6 +1920,20 @@
       "addedAt": "2026-12-22T14:50:23.016Z"
     },
     {
+      "id": "https://x.com/Fortnite/status/2135375081891340446",
+      "title": "interrupting the scroll for a reset moment ✨ https://youtu.be/jPWudKlODtQ",
+      "summary": "interrupting the scroll for a reset moment ✨ https://youtu.be/jPWudKlODtQ Media",
+      "url": "https://x.com/Fortnite/status/2135375081891340446",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 22 Dec 2026 14:01:07 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-22T15:32:34.112Z"
+    },
+    {
       "id": "https://teapawt.org/Fortnite/status/2135375081891340446",
       "title": "interrupting the scroll for a reset moment ✨ https://t.co/E0zlF0Y8ec",
       "summary": "interrupting the scroll for a reset moment ✨ https://teapawt.org/t.co/E0zlF0Y8ec Video",
@@ -1990,20 +2004,6 @@
       "addedAt": "2026-12-22T14:50:23.016Z"
     },
     {
-      "id": "https://x.com/Fortnite/status/2135375081891340446",
-      "title": "interrupting the scroll for a reset moment ✨ https://youtu.be/jPWudKlODtQ",
-      "summary": "interrupting the scroll for a reset moment ✨ https://youtu.be/jPWudKlODtQ Media",
-      "url": "https://x.com/Fortnite/status/2135375081891340446",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 14:01:07 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T15:32:34.112Z"
-    },
-    {
       "id": "https://nitter.gq/Fortnite/status/2135375081891340446",
       "title": "interrupting the scroll for a reset moment ✨ https://t.co/E0zlF0Y8ec",
       "summary": "interrupting the scroll for a reset moment ✨ https://nitter.gq/t.co/E0zlF0Y8ec Video",
@@ -2060,6 +2060,20 @@
       "addedAt": "2026-12-22T13:59:32.736Z"
     },
     {
+      "id": "https://x.com/Fortnite/status/2135344793333223926",
+      "title": "Flawless selfie. Questionable timing.",
+      "summary": "Flawless selfie. Questionable timing. Media",
+      "url": "https://x.com/Fortnite/status/2135344793333223926",
+      "source": "Fortnite X (Official)",
+      "date": "Tue, 22 Dec 2026 12:00:46 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-24T08:33:02.824Z"
+    },
+    {
       "id": "https://teapawt.org/Fortnite/status/2135344793333223926",
       "title": "Flawless selfie. Questionable timing.",
       "summary": "Flawless selfie. Questionable timing. Video",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T06:21:42.824Z"
-    },
-    {
-      "id": "https://xitter.gq/Fortnite/status/2135344793333223926",
-      "title": "Flawless selfie. Questionable timing.",
-      "summary": "Flawless selfie. Questionable timing. Video",
-      "url": "https://xitter.gq/Fortnite/status/2135344793333223926",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 12:00:46 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T12:54:23.967Z"
     }
   ],
   "sourceStatus": [
@@ -2149,50 +2149,50 @@
     "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
     "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
     "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+    "https://x.com/Fortnite/status/2135891963669062000",
     "https://teapawt.org/Fortnite/status/2135891963669062000",
     "http://nitter.mizuki.st/Fortnite/status/2135891963669062000#m",
     "https://xitter.gq/Fortnite/status/2135891963669062000",
     "https://xitter.cf/Fortnite/status/2135891963669062000",
     "https://teapaw.org/Fortnite/status/2135891963669062000",
-    "https://x.com/Fortnite/status/2135891963669062000",
     "https://x.com/HYPEX/status/2135888573794525535",
-    "https://nitter.cf/HYPEX/status/2135880986839969846",
     "https://x.com/HYPEX/status/2135880986839969846",
-    "https://nitter.cf/HYPEX/status/2135880826198044813",
+    "https://nitter.cf/HYPEX/status/2135880986839969846",
     "https://x.com/HYPEX/status/2135880826198044813",
+    "https://nitter.cf/HYPEX/status/2135880826198044813",
     "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
-    "https://nitter.cf/HYPEX/status/2135819358584832003",
     "https://x.com/HYPEX/status/2135819358584832003",
-    "https://nitter.cf/HYPEX/status/2135787026481885489",
+    "https://nitter.cf/HYPEX/status/2135819358584832003",
     "https://x.com/HYPEX/status/2135787026481885489",
+    "https://nitter.cf/HYPEX/status/2135787026481885489",
+    "https://x.com/Fortnite/status/2135782996016009365",
     "https://teapawt.org/Fortnite/status/2135782996016009365",
     "http://nitter.mizuki.st/Fortnite/status/2135782996016009365#m",
     "https://xitter.gq/Fortnite/status/2135782996016009365",
     "https://xitter.cf/Fortnite/status/2135782996016009365",
     "https://teapaw.org/Fortnite/status/2135782996016009365",
-    "https://x.com/Fortnite/status/2135782996016009365",
     "https://nitter.gq/Fortnite/status/2135782996016009365",
-    "https://nitter.cf/HYPEX/status/2135782851673219495",
     "https://x.com/HYPEX/status/2135782851673219495",
+    "https://nitter.cf/HYPEX/status/2135782851673219495",
     "https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963",
     "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-    "https://nitter.cf/HYPEX/status/2135739343658492272",
     "https://x.com/HYPEX/status/2135739343658492272",
-    "https://nitter.cf/HYPEX/status/2135737812259311636",
+    "https://nitter.cf/HYPEX/status/2135739343658492272",
     "https://x.com/HYPEX/status/2135737812259311636",
+    "https://nitter.cf/HYPEX/status/2135737812259311636",
+    "https://x.com/Fortnite/status/2135737548135891366",
     "https://teapawt.org/Fortnite/status/2135737548135891366",
     "http://nitter.mizuki.st/Fortnite/status/2135737548135891366#m",
     "https://xitter.gq/Fortnite/status/2135737548135891366",
     "https://xitter.cf/Fortnite/status/2135737548135891366",
     "https://teapaw.org/Fortnite/status/2135737548135891366",
-    "https://x.com/Fortnite/status/2135737548135891366",
     "https://nitter.gq/Fortnite/status/2135737548135891366",
-    "https://nitter.cf/HYPEX/status/2135737431689445834",
     "https://x.com/HYPEX/status/2135737431689445834",
-    "https://nitter.cf/HYPEX/status/2135737307449704857",
+    "https://nitter.cf/HYPEX/status/2135737431689445834",
     "https://x.com/HYPEX/status/2135737307449704857",
-    "https://nitter.cf/HYPEX/status/2135737271827722726",
+    "https://nitter.cf/HYPEX/status/2135737307449704857",
     "https://x.com/HYPEX/status/2135737271827722726",
+    "https://nitter.cf/HYPEX/status/2135737271827722726",
     "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work",
     "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
     "https://xitter.cf/Fortnite/status/2135556038955065797",
@@ -2207,9 +2207,10 @@
     "https://nitter.gq/Fortnite/status/2135465644904911201",
     "https://teapaw.org/Fortnite/status/2135420464612913441",
     "https://teapaw.org/Fortnite/status/2135408737062097000",
+    "https://x.com/Fortnite/status/2135344793333223926",
     "https://teapawt.org/Fortnite/status/2135344793333223926",
     "http://nitter.mizuki.st/Fortnite/status/2135344793333223926#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-24T07:35:54.391Z"
+  "collectedAt": "2026-12-24T08:33:02.824Z"
 }
