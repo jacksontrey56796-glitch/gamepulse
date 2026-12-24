@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-24T18:20:49.396Z",
+  "updatedAt": "2026-12-24T19:12:04.790Z",
   "stories": [
+    {
+      "id": "https://teapawt.org/Fortnite/status/2136175288459657297",
+      "title": "Infinite the fun. Double the XP. Coming Dec 26 ♾️ Infinite Hours: 2-4 PM and 9-11 PM ET. Infinite Variant Sprites are boosted in chests, a…",
+      "summary": "Infinite the fun. Double the XP. Coming Dec 26 ♾️ Infinite Hours: 2-4 PM and 9-11 PM ET. Infinite Variant Sprites are boosted in chests, and you drop in with 3 Shockwaves in Battle Royale and First Person Battle Royale. ⚡️ Double XP Day: 9 AM ET to 9 AM ET the next day. Get 2X XP on your in-game actions in Battle Royale, First Person Battle Royale,",
+      "url": "https://teapawt.org/Fortnite/status/2136175288459657297",
+      "source": "Fortnite X (Official)",
+      "date": "Thu, 24 Dec 2026 19:00:51 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-24T19:12:04.791Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2136145481793438100",
       "title": "DC TITANS x FORTNITE RELEASE TRAILER Available Tonight",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-22T14:50:23.016Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here",
-      "title": "The Legend Of Zelda Movie First Trailer Is Here",
-      "summary": "Hyrule or Hydrool? Unsurprisingly, The Legend of Zelda movie Direct has given us our first look at the upcoming live-action adaptation with a full-blown trailer, and it looks good. This is our first proper look at Benjamin Evan Ainsworth's Link and Bo Bragason's Zelda (outside of those official shots, of course), but more importantly, it showcases ",
-      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here",
-      "source": "Nintendo Life",
-      "date": "Tue, 22 Dec 2026 14:08:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-22T14:50:23.016Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://teapawt.org/Fortnite/status/2136175288459657297",
     "https://nitter.cf/HYPEX/status/2136145481793438100",
     "https://teapawt.org/Fortnite/status/2136145194169127022",
     "https://teapawt.net/Fortnite/status/2136145194169127022",
@@ -2175,24 +2176,15 @@
     "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
     "https://nitter.cf/HYPEX/status/2135819358584832003",
     "https://x.com/HYPEX/status/2135819358584832003",
-    "https://x.com/HYPEX/status/2135787026481885489",
     "https://teapawt.org/Fortnite/status/2135782996016009365",
     "https://teapawt.net/Fortnite/status/2135782996016009365",
-    "https://x.com/Fortnite/status/2135782996016009365",
     "https://teapaw.org/Fortnite/status/2135782996016009365",
     "https://xitter.cf/Fortnite/status/2135782996016009365",
     "https://xitter.gq/Fortnite/status/2135782996016009365",
-    "https://x.com/HYPEX/status/2135782851673219495",
-    "https://x.com/HYPEX/status/2135739343658492272",
-    "https://x.com/HYPEX/status/2135737812259311636",
     "https://teapawt.org/Fortnite/status/2135737548135891366",
     "https://teapawt.net/Fortnite/status/2135737548135891366",
-    "https://x.com/Fortnite/status/2135737548135891366",
-    "https://xitter.cf/Fortnite/status/2135737548135891366",
-    "https://x.com/HYPEX/status/2135737431689445834",
-    "https://x.com/HYPEX/status/2135737307449704857",
-    "https://x.com/HYPEX/status/2135737271827722726"
+    "https://xitter.cf/Fortnite/status/2135737548135891366"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-24T18:20:49.397Z"
+  "collectedAt": "2026-12-24T19:12:04.791Z"
 }
