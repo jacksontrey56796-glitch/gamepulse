@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-25T15:41:18.509Z",
+  "updatedAt": "2026-12-25T16:26:00.008Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "title": "Review: Schrödinger&#039;s Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+      "summary": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\". Schrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our new festive-catch-up tradition , let's open this book and take a look... Happy holidays from all of us here at Nintendo Life! What bette",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "source": "Nintendo Life",
+      "date": "Fri, 25 Dec 2026 16:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-25T16:26:00.010Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2136462078890385767#m",
       "title": "🎁 well that’s a BIG present 🎁 Open eight presents to unlock the Tanker Outfit on your ninth claim.",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-22T21:36:20.703Z"
-    },
-    {
-      "id": "https://nitter.gq/Fortnite/status/2135465644904911201",
-      "title": "Vibe check: ✔",
-      "summary": "Vibe check: ✔ Video",
-      "url": "https://nitter.gq/Fortnite/status/2135465644904911201",
-      "source": "Fortnite X (Official)",
-      "date": "Tue, 22 Dec 2026 20:00:59 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T08:55:41.818Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
     "http://nitter.mizuki.st/Fortnite/status/2136462078890385767#m",
     "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
     "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
@@ -2196,5 +2197,5 @@
     "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-25T15:41:18.510Z"
+  "collectedAt": "2026-12-25T16:26:00.010Z"
 }
