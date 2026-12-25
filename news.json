@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:13:28.099Z",
+  "updatedAt": "2026-12-25T22:52:50.194Z",
   "stories": [
     {
       "id": "https://nitter.cf/HYPEX/status/2136510030405120316",
@@ -2109,8 +2109,7 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": false,
-      "error": "Fortnite X (Official) feed failed: HTTP 502"
+      "ok": true
     },
     {
       "name": "HYPEX",
@@ -2190,5 +2189,5 @@
     "https://xitter.gq/Fortnite/status/2136145194169127022"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-25T22:13:28.100Z"
+  "collectedAt": "2026-12-25T22:52:50.196Z"
 }
