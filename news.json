@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:09:55.811Z",
+  "updatedAt": "2026-12-25T20:54:24.695Z",
   "stories": [
     {
       "id": "https://nitter.cf/HYPEX/status/2136510030405120316",
@@ -2113,7 +2113,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2174,7 +2175,6 @@
     "https://x.com/HYPEX/status/2136202044537004501",
     "https://nitter.cf/HYPEX/status/2136201832649429337",
     "https://x.com/HYPEX/status/2136201832649429337",
-    "http://nitter.mizuki.st/Fortnite/status/2136190296652443958#m",
     "https://teapawt.org/Fortnite/status/2136190296652443958",
     "https://teapawt.net/Fortnite/status/2136190296652443958",
     "https://x.com/Fortnite/status/2136190296652443958",
@@ -2196,5 +2196,5 @@
     "https://teapaw.org/Fortnite/status/2136145194169127022"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-25T20:09:55.812Z"
+  "collectedAt": "2026-12-25T20:54:24.696Z"
 }
