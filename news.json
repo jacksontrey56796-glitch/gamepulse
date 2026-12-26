@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-26T14:33:05.674Z",
+  "updatedAt": "2026-12-26T15:04:23.715Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+      "title": "Feature: Nintendo Life&#039;s Alternative Game Awards 2026",
+      "summary": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026. We've slimmed things down this year, so if you're stuffed to the brim with mince pies and assorted festive sweetmeats, allow this gentle stream of tongue-in-cheek acknowledgements to flow over your person on this crisp Boxing Day. Enjoy",
+      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+      "source": "Nintendo Life",
+      "date": "Sat, 26 Dec 2026 15:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-26T15:04:23.716Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+      "title": "Guide: Pokémon Pokopia Delibird&#039;s Gift Swap Event Guide, From White & Red Gift Boxes To New Year&#039;s Party",
+      "summary": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia. And it's a two-parter. Just like previous limited-time events in Pokopia, you meet your new Pokémon (this time Delibird) outside of a Pokémon Center, who's looking for Whit",
+      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+      "source": "Nintendo Life",
+      "date": "Sat, 26 Dec 2026 14:35:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-26T15:04:23.716Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2136829011460497423",
       "title": "GOLLUM&#x27;s FORTNITE EMOTE &amp; VOICELINES",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T02:22:52.850Z"
-    },
-    {
-      "id": "https://nitter.gq/Fortnite/status/2135556038955065797",
-      "title": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
-      "summary": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
-      "url": "https://nitter.gq/Fortnite/status/2135556038955065797",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 02:00:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T08:55:41.818Z"
-    },
-    {
-      "id": "https://teapaw.org/Fortnite/status/2135556038955065797",
-      "title": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
-      "summary": "Look out!🐦💥 Angry Birds have entered the Fortnite Shop.",
-      "url": "https://teapaw.org/Fortnite/status/2135556038955065797",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 02:00:11 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T13:58:18.015Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+    "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
     "https://nitter.cf/HYPEX/status/2136829011460497423",
     "https://teapawt.org/Fortnite/status/2136825734400507982",
     "https://nitter.cf/HYPEX/status/2136825713235988916",
@@ -2181,5 +2183,5 @@
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-26T14:33:05.675Z"
+  "collectedAt": "2026-12-26T15:04:23.716Z"
 }
