@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-26T22:38:04.461Z",
+  "updatedAt": "2026-12-26T23:14:22.276Z",
   "stories": [
+    {
+      "id": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+      "title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+      "summary": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic",
+      "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+      "source": "Kotaku",
+      "date": "Sat, 26 Dec 2026 22:59:08 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-26T23:14:22.277Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2136905251336675428",
       "title": "JUMANJI x FORTNITE MINI-COLLAB DROPS TONIGHT The collab is just 4x Shop Tabs called \"Jumanji Locker Bundles\"",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T18:00:13.527Z"
-    },
-    {
-      "id": "https://teapawt.org/Fortnite/status/2135737548135891366",
-      "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
-      "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Video",
-      "url": "https://teapawt.org/Fortnite/status/2135737548135891366",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 14:01:26 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T20:58:08.522Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
     "https://x.com/HYPEX/status/2136905251336675428",
     "https://x.com/HYPEX/status/2136904701564092755",
     "https://x.com/HYPEX/status/2136904555334131937",
@@ -2194,5 +2195,5 @@
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-26T22:38:04.462Z"
+  "collectedAt": "2026-12-26T23:14:22.277Z"
 }
