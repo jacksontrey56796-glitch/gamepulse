@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:33:01.521Z",
+  "updatedAt": "2026-12-26T21:04:58.848Z",
   "stories": [
     {
       "id": "https://x.com/HYPEX/status/2136905251336675428",
@@ -2114,7 +2114,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2193,5 +2194,5 @@
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-26T20:33:01.522Z"
+  "collectedAt": "2026-12-26T21:04:58.849Z"
 }
