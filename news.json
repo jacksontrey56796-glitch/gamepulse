@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-26T19:23:45.008Z",
+  "updatedAt": "2026-12-26T20:01:31.436Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2136905251336675428",
+      "title": "JUMANJI x FORTNITE MINI-COLLAB DROPS TONIGHT The collab is just 4x Shop Tabs called \"Jumanji Locker Bundles\"",
+      "summary": "JUMANJI x FORTNITE MINI-COLLAB DROPS TONIGHT The collab is just 4x Shop Tabs called \"Jumanji Locker Bundles\"",
+      "url": "https://x.com/HYPEX/status/2136905251336675428",
+      "source": "HYPEX",
+      "date": "Sat, 26 Dec 2026 19:21:28 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-26T20:01:31.437Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2136904701564092755",
+      "title": "MADISON BEER RETURNS TO FORTNITE TONIGHT",
+      "summary": "MADISON BEER RETURNS TO FORTNITE TONIGHT",
+      "url": "https://x.com/HYPEX/status/2136904701564092755",
+      "source": "HYPEX",
+      "date": "Sat, 26 Dec 2026 19:19:17 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-26T20:01:31.437Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2136904555334131937",
+      "title": "KINGDOM HEARTS RETURNS TO FORTNITE TONIGHT",
+      "summary": "KINGDOM HEARTS RETURNS TO FORTNITE TONIGHT",
+      "url": "https://x.com/HYPEX/status/2136904555334131937",
+      "source": "HYPEX",
+      "date": "Sat, 26 Dec 2026 19:18:42 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-26T20:01:31.437Z"
+    },
     {
       "id": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
       "title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo&#039;s Wildest Zelda Adventure As Intended",
@@ -2058,48 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T20:58:08.522Z"
-    },
-    {
-      "id": "https://teapawt.net/Fortnite/status/2135737548135891366",
-      "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
-      "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Video",
-      "url": "https://teapawt.net/Fortnite/status/2135737548135891366",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 14:01:26 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T11:08:44.218Z"
-    },
-    {
-      "id": "https://xitter.gq/Fortnite/status/2135737548135891366",
-      "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
-      "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Video",
-      "url": "https://xitter.gq/Fortnite/status/2135737548135891366",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 14:01:26 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T16:23:01.974Z"
-    },
-    {
-      "id": "https://teapaw.org/Fortnite/status/2135737548135891366",
-      "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
-      "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Video",
-      "url": "https://teapaw.org/Fortnite/status/2135737548135891366",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 14:01:26 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T15:33:09.960Z"
     }
   ],
   "sourceStatus": [
@@ -2109,13 +2109,11 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": false,
-      "error": "Fortnite X (Official) feed failed: HTTP 403"
+      "ok": true
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 429"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2147,6 +2145,9 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2136905251336675428",
+    "https://x.com/HYPEX/status/2136904701564092755",
+    "https://x.com/HYPEX/status/2136904555334131937",
     "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
     "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
     "https://x.com/Fortnite/status/2136854666952806856",
@@ -2183,15 +2184,13 @@
     "https://xitter.gq/Fortnite/status/2136507706580373536",
     "https://nitter.gq/Fortnite/status/2136507706580373536",
     "https://teapaw.org/Fortnite/status/2136507706580373536",
-    "https://teapawt.org/Fortnite/status/2136507706580373536",
     "https://x.com/Fortnite/status/2136462078890385767",
     "https://nitter.gq/Fortnite/status/2136462078890385767",
-    "https://teapawt.org/Fortnite/status/2136462078890385767",
     "https://xitter.gq/Fortnite/status/2136462078890385767",
     "https://teapaw.org/Fortnite/status/2136462078890385767",
     "https://nitter.gq/Fortnite/status/2136254353971528018",
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-26T19:23:45.010Z"
+  "collectedAt": "2026-12-26T20:01:31.437Z"
 }
