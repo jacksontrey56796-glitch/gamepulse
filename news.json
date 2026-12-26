@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-26T17:59:48.872Z",
+  "updatedAt": "2026-12-26T18:39:37.262Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+      "title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo&#039;s Wildest Zelda Adventure As Intended",
+      "summary": "The Adventure of Link cables. About this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following: “I can see Zelda: Four Swords Adventure coming to a Switch 2 near you…” Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+      "source": "Nintendo Life",
+      "date": "Sat, 26 Dec 2026 18:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-26T18:39:37.263Z"
+    },
+    {
+      "id": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "title": "What to Expect From Nintendo in 2027",
+      "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
+      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "source": "IGN Games",
+      "date": "Sat, 26 Dec 2026 17:00:00 +0000",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-26T18:39:37.263Z"
+    },
     {
       "id": "https://x.com/Fortnite/status/2136854666952806856",
       "title": "This Island is cruel, but it’s also very beautiful. Especially with Attack on Titan returning to the Shop!",
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T15:33:09.960Z"
-    },
-    {
-      "id": "https://xitter.cf/Fortnite/status/2135737548135891366",
-      "title": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight.",
-      "summary": "Classic Robot stuff, right? Murder Drones is dropping into Fortnite later tonight. Video",
-      "url": "https://xitter.cf/Fortnite/status/2135737548135891366",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 14:01:26 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T20:12:41.957Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2135737431689445834",
-      "title": "MURDER DRONES FORTNITE SKINS INGAME",
-      "summary": "MURDER DRONES FORTNITE SKINS INGAME",
-      "url": "https://x.com/HYPEX/status/2135737431689445834",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:00:58 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T18:49:25.703Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,8 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+    "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
     "https://x.com/Fortnite/status/2136854666952806856",
     "http://nitter.mizuki.st/Fortnite/status/2136854666952806856#m",
     "https://x.com/Fortnite/status/2136845270663172361",
@@ -2191,5 +2193,5 @@
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-26T17:59:48.873Z"
+  "collectedAt": "2026-12-26T18:39:37.263Z"
 }
