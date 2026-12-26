@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-26T12:20:45.042Z",
+  "updatedAt": "2026-12-26T13:13:11.012Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
+      "title": "Feature: The Bittersweet Business Of Recalling Pokémania",
+      "summary": "Trying to find Pallet Town. 2026 marked three decades of Pocket Monsters. To cap off our Pokémon 30th anniversary coverage for the year, Nile takes us back to the very beginning... When I think back to growing up with Pokémon, what always gets me is the Game Boy itself: punching in the cartridge, flicking on the power and hearing that familiar litt",
+      "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
+      "source": "Nintendo Life",
+      "date": "Sat, 26 Dec 2026 13:00:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-26T13:13:11.014Z"
+    },
     {
       "id": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
       "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T03:19:43.411Z"
-    },
-    {
-      "id": "https://xitter.gq/Fortnite/status/2135529573664366799",
-      "title": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
-      "summary": "Charlie, Allan, and Pim are here to SPREAD THE CHEER! Now in the Shop 👀",
-      "url": "https://xitter.gq/Fortnite/status/2135529573664366799",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-26T08:57:39.647Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
     "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
     "https://nitter.cf/HYPEX/status/2136613685367877902",
     "https://x.com/HYPEX/status/2136613685367877902",
@@ -2175,9 +2176,8 @@
     "https://nitter.gq/Fortnite/status/2136254353971528018",
     "https://teapaw.org/Fortnite/status/2136254353971528018",
     "http://nitter.mizuki.st/Fortnite/status/2135529573664366799#m",
-    "https://teapawt.net/Fortnite/status/2135529573664366799",
-    "https://xitter.gq/Fortnite/status/2135529573664366799"
+    "https://teapawt.net/Fortnite/status/2135529573664366799"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-26T12:20:45.043Z"
+  "collectedAt": "2026-12-26T13:13:11.014Z"
 }
