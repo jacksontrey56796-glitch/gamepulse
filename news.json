@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-27T13:57:38.423Z",
+  "updatedAt": "2026-12-27T14:33:36.882Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2137188085188153610",
+      "title": "FINAL FANTASY x FORTNITE LINEUP • Cloud • Tifa Lockhart • Aerith • Barret • Yuffie • Sephiroth [VIA @NotJulesDev]",
+      "summary": "FINAL FANTASY x FORTNITE LINEUP • Cloud • Tifa Lockhart • Aerith • Barret • Yuffie • Sephiroth [VIA @NotJulesDev]",
+      "url": "https://nitter.cf/HYPEX/status/2137188085188153610",
+      "source": "HYPEX",
+      "date": "Sun, 27 Dec 2026 14:05:21 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-27T14:33:36.883Z"
+    },
+    {
+      "id": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+      "title": "Opinion: 2026&#039;s Best Zelda Game Isn&#039;t Even A Zelda Game",
+      "summary": "Midna the Hollower. In 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it. Sure, we got a stand-alone Direct , the Ocarina of Time remake, the odd movie update and some neat merch, but let's not pretend that some virtual Nintendo Today cards are a worthy celebration of four decades of Ninten",
+      "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+      "source": "Nintendo Life",
+      "date": "Sun, 27 Dec 2026 14:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-27T14:33:36.883Z"
+    },
     {
       "id": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
       "title": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
@@ -2072,34 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-23T18:49:25.703Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135787026481885489",
-      "title": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
-      "summary": "UPCOMING FORTNITE ITEM SHOPS TONIGHT: • Murder Drones TOMORROW: • Titan Wonderland • Attack on Titan • Ferrari FXX-K EVO",
-      "url": "https://nitter.cf/HYPEX/status/2135787026481885489",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 17:18:02 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T17:26:56.246Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2135782996016009365",
-      "title": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week!",
-      "summary": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week! Media",
-      "url": "https://x.com/Fortnite/status/2135782996016009365",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 17:02:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T18:49:25.703Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2137188085188153610",
+    "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
     "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
     "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
     "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
@@ -2177,21 +2179,15 @@
     "https://nitter.gq/Fortnite/status/2136845270663172361",
     "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
     "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
-    "https://nitter.cf/HYPEX/status/2136829011460497423",
     "https://x.com/HYPEX/status/2136829011460497423",
     "https://x.com/Fortnite/status/2136825734400507982",
     "http://nitter.mizuki.st/Fortnite/status/2136825734400507982#m",
     "https://nitter.gq/Fortnite/status/2136825734400507982",
-    "https://teapawt.org/Fortnite/status/2136825734400507982",
-    "https://nitter.cf/HYPEX/status/2136825713235988916",
     "https://x.com/HYPEX/status/2136825713235988916",
-    "https://nitter.cf/HYPEX/status/2136824752966926488",
     "https://x.com/HYPEX/status/2136824752966926488",
-    "https://nitter.cf/HYPEX/status/2136824619269238799",
     "https://x.com/HYPEX/status/2136824619269238799",
-    "https://nitter.cf/HYPEX/status/2136824434984206384",
     "https://x.com/HYPEX/status/2136824434984206384"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T13:57:38.424Z"
+  "collectedAt": "2026-12-27T14:33:36.883Z"
 }
