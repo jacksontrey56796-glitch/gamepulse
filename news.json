@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T05:22:32.941Z",
+  "updatedAt": "2026-12-27T06:12:58.437Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+      "summary": "He's already thinking about how to \"further leverage its capabilities\". Nintendo has already demonstrated what the Switch 2 is capable of, but it's reportedly confident it can get even more out of its new system. In an interview with French newspaper Le Figaro recently ( translated by Nintendo Everything ), Zelda series producer Eiji Aonuma comment",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "source": "Nintendo Life",
+      "date": "Sun, 27 Dec 2026 06:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-27T06:12:58.437Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
       "title": "The Lord Of The Rings Journeys Into Fortnite&#039;s Next Update",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T17:26:56.246Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-      "title": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026",
-      "summary": "The top 50 Switch (2) games of the year. 2026 saw Switch 2 enter its second year, with the release schedule really picking up the pace. It was a year of remakes and re-releases, yes, but also a swathe of brand-new games, both exclusives and multiplatform launches, some of which even came day-and-date with other platforms - a welcome novelty for Swi",
-      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-      "source": "Nintendo Life",
-      "date": "Wed, 23 Dec 2026 16:00:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T16:23:01.974Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
     "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
     "https://x.com/HYPEX/status/2136976407007777039",
     "https://x.com/HYPEX/status/2136975732978946151",
@@ -2184,11 +2185,8 @@
     "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
     "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
     "https://xitter.gq/Fortnite/status/2136507706580373536",
-    "https://teapaw.org/Fortnite/status/2136507706580373536",
-    "https://xitter.gq/Fortnite/status/2136462078890385767",
-    "https://teapaw.org/Fortnite/status/2136462078890385767",
-    "https://teapaw.org/Fortnite/status/2136254353971528018"
+    "https://xitter.gq/Fortnite/status/2136462078890385767"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T05:22:32.942Z"
+  "collectedAt": "2026-12-27T06:12:58.437Z"
 }
