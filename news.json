@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T00:14:22.372Z",
+  "updatedAt": "2026-12-27T01:23:57.874Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "title": "The Lord Of The Rings Journeys Into Fortnite&#039;s Next Update",
+      "summary": "One crossover to rule them all. Following the release of the first trailer for The Lord of The Rings: The Hunt for Gollum recently, Epic's popular free-to-play battle royale Fortnite has now announced a new crossover. It will see Gandalf and other heroes from Middle-earth join the Fortnite Shop. Gollum also features, and players are tasked with tak",
+      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+      "source": "Nintendo Life",
+      "date": "Sun, 27 Dec 2026 01:00:00 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-27T01:23:57.875Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
       "title": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-23T14:51:42.088Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2135737812259311636",
-      "title": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
-      "summary": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
-      "url": "https://x.com/HYPEX/status/2135737812259311636",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:02:29 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T18:49:25.703Z"
     }
   ],
   "sourceStatus": [
@@ -2147,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
     "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
     "https://x.com/HYPEX/status/2136969564370157846",
     "https://x.com/HYPEX/status/2136968006932762754",
@@ -2192,5 +2193,5 @@
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T00:14:22.373Z"
+  "collectedAt": "2026-12-27T01:23:57.875Z"
 }
