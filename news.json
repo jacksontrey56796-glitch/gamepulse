@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-27T20:03:31.672Z",
+  "updatedAt": "2026-12-27T20:35:38.729Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2137259091743662501",
+      "title": "STREET FIGHTER RETURNS TO FORTNITE TONIGHT",
+      "summary": "STREET FIGHTER RETURNS TO FORTNITE TONIGHT",
+      "url": "https://nitter.cf/HYPEX/status/2137259091743662501",
+      "source": "HYPEX",
+      "date": "Sun, 27 Dec 2026 18:47:30 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-27T20:35:38.730Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2137258918837727646",
+      "title": "LORD OF THE RINGS FORTNITE SHOP RENDER Available Tonight",
+      "summary": "LORD OF THE RINGS FORTNITE SHOP RENDER Available Tonight",
+      "url": "https://nitter.cf/HYPEX/status/2137258918837727646",
+      "source": "HYPEX",
+      "date": "Sun, 27 Dec 2026 18:46:49 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-27T20:35:38.730Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2137188085188153610",
       "title": "FINAL FANTASY x FORTNITE LINEUP • Cloud • Tifa Lockhart • Aerith • Barret • Yuffie • Sephiroth [VIA @NotJulesDev]",
@@ -2072,34 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-24T02:33:55.049Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135880826198044813",
-      "title": "MURDER DRONES FORTNITE BUNDLE TONIGHT",
-      "summary": "MURDER DRONES FORTNITE BUNDLE TONIGHT",
-      "url": "https://nitter.cf/HYPEX/status/2135880826198044813",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 23:30:46 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T23:51:49.813Z"
-    },
-    {
-      "id": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
-      "title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
-      "summary": "A new OpenAI tool is testing the limits of what AI game companies will tolerate",
-      "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
-      "source": "Kotaku",
-      "date": "Wed, 23 Dec 2026 22:30:16 +0000",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T23:14:12.947Z"
     }
   ],
   "sourceStatus": [
@@ -2114,8 +2114,7 @@
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 429"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2147,6 +2146,8 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2137259091743662501",
+    "https://nitter.cf/HYPEX/status/2137258918837727646",
     "https://nitter.cf/HYPEX/status/2137188085188153610",
     "https://x.com/HYPEX/status/2137188085188153610",
     "https://x.com/Fortnite/status/2137186845943640134",
@@ -2173,5 +2174,5 @@
     "https://nitter.cf/HYPEX/status/2136904555334131937"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T20:03:31.673Z"
+  "collectedAt": "2026-12-27T20:35:38.730Z"
 }
