@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:51:24.105Z",
+  "updatedAt": "2026-12-27T04:35:23.652Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
@@ -14,6 +14,34 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-27T01:23:57.875Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2136976407007777039",
+      "title": "FORTNITE NEWSFEED UPDATE (with this image) \"Welcome to the Jungle - Oberon’s Locker Bundle and Mouse’s Locker Bundle are in the Shop today!…",
+      "summary": "FORTNITE NEWSFEED UPDATE (with this image) \"Welcome to the Jungle - Oberon’s Locker Bundle and Mouse’s Locker Bundle are in the Shop today! Catch Jumanji: Open World in theaters today.\"",
+      "url": "https://x.com/HYPEX/status/2136976407007777039",
+      "source": "HYPEX",
+      "date": "Sun, 27 Dec 2026 00:04:13 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-27T04:35:23.653Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2136975732978946151",
+      "title": "ALEX WARREN \"PASSENGER\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex …",
+      "summary": "ALEX WARREN \"PASSENGER\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner Media",
+      "url": "https://x.com/HYPEX/status/2136975732978946151",
+      "source": "HYPEX",
+      "date": "Sun, 27 Dec 2026 00:01:32 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-27T04:35:23.653Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
@@ -1043,7 +1071,7 @@
       "summary": "DC TITANS FORTNITE BUNDLES TONIGHT",
       "url": "https://x.com/HYPEX/status/2136243764771623365",
       "source": "HYPEX",
-      "date": "2026-12-24T23:32:57.000Z",
+      "date": "Thu, 24 Dec 2026 23:32:57 GMT",
       "games": [
         "fortnite"
       ],
@@ -2072,34 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T16:23:01.974Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2135739343658492272",
-      "title": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE",
-      "summary": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE Media",
-      "url": "https://x.com/HYPEX/status/2135739343658492272",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:08:34 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T18:49:25.703Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135739343658492272",
-      "title": "TEEN TITANS &amp; MURDER DRONES FORTNITE SHOWCASE",
-      "summary": "TEEN TITANS & MURDER DRONES FORTNITE SHOWCASE Video",
-      "url": "https://nitter.cf/HYPEX/status/2135739343658492272",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:08:34 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T14:51:42.088Z"
     }
   ],
   "sourceStatus": [
@@ -2109,13 +2109,11 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": false,
-      "error": "Fortnite X (Official) feed failed: HTTP 403"
+      "ok": true
     },
     {
       "name": "HYPEX",
-      "ok": false,
-      "error": "HYPEX feed failed: HTTP 429"
+      "ok": true
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2148,6 +2146,8 @@
   ],
   "newStoryIds": [
     "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+    "https://x.com/HYPEX/status/2136976407007777039",
+    "https://x.com/HYPEX/status/2136975732978946151",
     "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
     "https://x.com/HYPEX/status/2136969564370157846",
     "https://x.com/HYPEX/status/2136968006932762754",
@@ -2181,17 +2181,12 @@
     "https://nitter.cf/HYPEX/status/2136824434984206384",
     "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
     "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-    "https://nitter.cf/HYPEX/status/2136613685367877902",
-    "https://nitter.cf/HYPEX/status/2136605884302409856",
     "https://xitter.gq/Fortnite/status/2136507706580373536",
-    "https://nitter.gq/Fortnite/status/2136507706580373536",
     "https://teapaw.org/Fortnite/status/2136507706580373536",
-    "https://nitter.gq/Fortnite/status/2136462078890385767",
     "https://xitter.gq/Fortnite/status/2136462078890385767",
     "https://teapaw.org/Fortnite/status/2136462078890385767",
-    "https://nitter.gq/Fortnite/status/2136254353971528018",
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T03:51:24.105Z"
+  "collectedAt": "2026-12-27T04:35:23.653Z"
 }
