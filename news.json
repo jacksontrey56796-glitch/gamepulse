@@ -1,10 +1,24 @@
 {
-  "updatedAt": "2026-12-27T09:37:56.116Z",
+  "updatedAt": "2026-12-27T10:20:07.761Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
+      "title": "Poll: Which Nintendo 2026 Box Art Is The Best?",
+      "summary": "Year in review. We have reached the final Box Art Brawl of 2026, and we have a special edition to finish. Before we get to that, however, let's recap what happened last time . It was Mega Man 5 that went under the microscope, as we matched up three covers from the 1992 classic. The Japanese variant walked away with a clear win, snapping up 65% and ",
+      "url": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
+      "source": "Nintendo Life",
+      "date": "Sun, 27 Dec 2026 10:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-27T10:20:07.762Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
       "title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
-      "summary": "We're ready for the game now. The free-to-play multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but there's been no official updates since earlier this year. Read the full article on nintendolife.com",
+      "summary": "We're ready for the game now. The free-to-play team-based multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but there's been no official updates since earlier this year. Now, it seems news about the Switch 2 version has popped up again, just not in the way you might have expected. This update actua",
       "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
       "source": "Nintendo Life",
       "date": "Sun, 27 Dec 2026 07:00:00 GMT",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T17:26:56.246Z"
-    },
-    {
-      "id": "https://nitter.gq/Fortnite/status/2135782996016009365",
-      "title": "Have you picked your New Years Eve fit yet? Check out what&#x27;s new and returning to the Shop this week!",
-      "summary": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week! Video",
-      "url": "https://nitter.gq/Fortnite/status/2135782996016009365",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 17:02:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T18:00:13.527Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
     "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
     "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
     "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
@@ -2189,9 +2190,8 @@
     "https://x.com/HYPEX/status/2136824619269238799",
     "https://nitter.cf/HYPEX/status/2136824434984206384",
     "https://x.com/HYPEX/status/2136824434984206384",
-    "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
-    "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026"
+    "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T09:37:56.118Z"
+  "collectedAt": "2026-12-27T10:20:07.762Z"
 }
