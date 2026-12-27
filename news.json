@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T11:39:07.252Z",
+  "updatedAt": "2026-12-27T12:18:17.397Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
+      "title": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
+      "summary": "Twenty-twenty-heaven. As 2026 draws to a close, it's time to look ahead to the coming year. We've got months' worth of last year's games still to enjoy, but 2027 isn't giving us much of a breather, with January including Danganronpa 2x2 , Terranigma , Witchbrook , and the return of Samus in Metroid Ravenous . Read the full article on nintendolife.c",
+      "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
+      "source": "Nintendo Life",
+      "date": "Sun, 27 Dec 2026 12:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-27T12:18:17.398Z"
+    },
     {
       "id": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
       "title": "Poll: Which Nintendo 2026 Box Art Is The Best?",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-23T18:49:25.703Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2135782996016009365#m",
-      "title": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week!",
-      "summary": "Have you picked your New Years Eve fit yet? Check out what's new and returning to the Shop this week! Video",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2135782996016009365#m",
-      "source": "Fortnite X (Official)",
-      "date": "Wed, 23 Dec 2026 17:02:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-23T17:26:56.246Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
     "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
     "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
     "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
@@ -2193,5 +2194,5 @@
     "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T11:39:07.253Z"
+  "collectedAt": "2026-12-27T12:18:17.398Z"
 }
