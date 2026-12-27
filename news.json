@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-26T23:48:01.681Z",
+  "updatedAt": "2026-12-27T00:14:22.372Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+      "title": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
+      "summary": "Happy Holidays from Nintendo Land. The Nintendo Music app has received regular updates in 2026, and this week to celebrate the festive period, the Nintendo Land soundtrack has been added. If you’re not familiar with this party game, it was released as a launch title for the Wii U in 2012 and is the fifth top-selling game in the system’s history, sh",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+      "source": "Nintendo Life",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-27T00:14:22.373Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2136969564370157846",
       "title": "A NEW ICON EMOTE *LIKELY* DROPS TONIGHT One of these codenames (codenames most of the time hint at the context of the song or song's name):…",
@@ -2086,20 +2100,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-23T18:49:25.703Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2135737812259311636",
-      "title": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
-      "summary": "TEEN TITANS FORTNITE WINTERFEST SKINS INGAME",
-      "url": "https://nitter.cf/HYPEX/status/2135737812259311636",
-      "source": "HYPEX",
-      "date": "Wed, 23 Dec 2026 14:02:29 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-23T14:51:42.088Z"
     }
   ],
   "sourceStatus": [
@@ -2114,7 +2114,8 @@
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 429"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2146,6 +2147,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
     "https://x.com/HYPEX/status/2136969564370157846",
     "https://x.com/HYPEX/status/2136968006932762754",
     "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
@@ -2178,18 +2180,11 @@
     "https://nitter.cf/HYPEX/status/2136824434984206384",
     "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
     "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-    "https://x.com/HYPEX/status/2136613685367877902",
     "https://nitter.cf/HYPEX/status/2136613685367877902",
-    "https://x.com/HYPEX/status/2136605884302409856",
     "https://nitter.cf/HYPEX/status/2136605884302409856",
-    "https://x.com/HYPEX/status/2136510030405120316",
-    "https://x.com/HYPEX/status/2136509677592572263",
-    "https://x.com/HYPEX/status/2136509608441327876",
-    "https://x.com/Fortnite/status/2136507706580373536",
     "https://xitter.gq/Fortnite/status/2136507706580373536",
     "https://nitter.gq/Fortnite/status/2136507706580373536",
     "https://teapaw.org/Fortnite/status/2136507706580373536",
-    "https://x.com/Fortnite/status/2136462078890385767",
     "https://nitter.gq/Fortnite/status/2136462078890385767",
     "https://xitter.gq/Fortnite/status/2136462078890385767",
     "https://teapaw.org/Fortnite/status/2136462078890385767",
@@ -2197,5 +2192,5 @@
     "https://teapaw.org/Fortnite/status/2136254353971528018"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-26T23:48:01.682Z"
+  "collectedAt": "2026-12-27T00:14:22.373Z"
 }
