@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T23:31:18.084Z",
+  "updatedAt": "2026-12-28T00:02:25.856Z",
   "stories": [
+    {
+      "id": "https://x.com/HYPEX/status/2137338194366509091",
+      "title": "LORD OF THE RINGS IS OUT (4.5k Bundle, swipe for prices) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?c…",
+      "summary": "LORD OF THE RINGS IS OUT (4.5k Bundle, swipe for prices) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner",
+      "url": "https://x.com/HYPEX/status/2137338194366509091",
+      "source": "HYPEX",
+      "date": "Mon, 28 Dec 2026 00:01:50 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-28T00:02:25.857Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2137330438826037396",
       "title": "LEAKED FORTNITE SHOP TONIGHT • Lord of The Rings • Street Fighter",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T01:42:28.617Z"
-    },
-    {
-      "id": "https://teapaw.org/Fortnite/status/2135891963669062000",
-      "title": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "summary": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "url": "https://teapaw.org/Fortnite/status/2135891963669062000",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T00:23:12.593Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,7 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/HYPEX/status/2137338194366509091",
     "https://x.com/HYPEX/status/2137330438826037396",
     "https://x.com/HYPEX/status/2137330367971418147",
     "https://x.com/x103p/status/2137295073868128693",
@@ -2167,15 +2168,12 @@
     "https://x.com/HYPEX/status/2136975732978946151",
     "https://nitter.cf/HYPEX/status/2136975732978946151",
     "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
-    "https://x.com/HYPEX/status/2136969564370157846",
     "https://nitter.cf/HYPEX/status/2136969564370157846",
-    "https://x.com/HYPEX/status/2136968006932762754",
     "https://nitter.cf/HYPEX/status/2136968006932762754",
-    "https://www.ign.com/articles/best-deals-for-december-26-2026",
     "https://nitter.cf/HYPEX/status/2136905251336675428",
     "https://nitter.cf/HYPEX/status/2136904701564092755",
     "https://nitter.cf/HYPEX/status/2136904555334131937"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-27T23:31:18.085Z"
+  "collectedAt": "2026-12-28T00:02:25.857Z"
 }
