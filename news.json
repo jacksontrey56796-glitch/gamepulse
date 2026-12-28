@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-28T00:02:25.856Z",
+  "updatedAt": "2026-12-28T01:00:30.920Z",
   "stories": [
+    {
+      "id": "https://x.com/Fortnite/status/2137341517056610559",
+      "title": "The Battle for Middle Earth overtakes the Shop! Aragorn, Legolas, Gandalf, Gollum, and Sauron are now available ⚔️",
+      "summary": "The Battle for Middle Earth overtakes the Shop! Aragorn, Legolas, Gandalf, Gollum, and Sauron are now available ⚔️",
+      "url": "https://x.com/Fortnite/status/2137341517056610559",
+      "source": "Fortnite X (Official)",
+      "date": "Mon, 28 Dec 2026 00:15:02 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-28T01:00:30.921Z"
+    },
+    {
+      "id": "https://x.com/HYPEX/status/2137338866965397793",
+      "title": "OG STREET FIGHTER SKINS RETURN Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPar…",
+      "summary": "OG STREET FIGHTER SKINS RETURN Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner",
+      "url": "https://x.com/HYPEX/status/2137338866965397793",
+      "source": "HYPEX",
+      "date": "Mon, 28 Dec 2026 00:04:30 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-28T01:00:30.921Z"
+    },
     {
       "id": "https://x.com/HYPEX/status/2137338194366509091",
       "title": "LORD OF THE RINGS IS OUT (4.5k Bundle, swipe for prices) Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?c…",
@@ -1360,6 +1388,20 @@
       "addedAt": "2026-12-25T01:02:20.333Z"
     },
     {
+      "id": "https://x.com/HYPEX/status/2136250914541654057",
+      "title": "ATEEZ \"BAD\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner",
+      "summary": "ATEEZ \"BAD\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner Media",
+      "url": "https://x.com/HYPEX/status/2136250914541654057",
+      "source": "HYPEX",
+      "date": "Fri, 25 Dec 2026 00:01:22 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-28T01:00:30.921Z"
+    },
+    {
       "id": "https://nitter.cf/HYPEX/status/2136250914541654057",
       "title": "Pinned: ATEEZ \"BAD\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://t.co/F53x8ToIxN #EpicPartner",
       "summary": "ATEEZ \"BAD\" FORTNITE EMOTE Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToIxN #EpicPartner Video",
@@ -2058,48 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T14:49:08.860Z"
-    },
-    {
-      "id": "https://teapawt.org/Fortnite/status/2135891963669062000",
-      "title": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "summary": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "url": "https://teapawt.org/Fortnite/status/2135891963669062000",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T07:35:54.391Z"
-    },
-    {
-      "id": "https://teapawt.net/Fortnite/status/2135891963669062000",
-      "title": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "summary": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "url": "https://teapawt.net/Fortnite/status/2135891963669062000",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T11:08:44.218Z"
-    },
-    {
-      "id": "https://xitter.gq/Fortnite/status/2135891963669062000",
-      "title": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "summary": "Bite me! Uzi and N are now available in the Fortnite Shop.",
-      "url": "https://xitter.gq/Fortnite/status/2135891963669062000",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 00:15:01 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T01:42:28.617Z"
     }
   ],
   "sourceStatus": [
@@ -2145,6 +2145,8 @@
     }
   ],
   "newStoryIds": [
+    "https://x.com/Fortnite/status/2137341517056610559",
+    "https://x.com/HYPEX/status/2137338866965397793",
     "https://x.com/HYPEX/status/2137338194366509091",
     "https://x.com/HYPEX/status/2137330438826037396",
     "https://x.com/HYPEX/status/2137330367971418147",
@@ -2167,13 +2169,13 @@
     "https://nitter.cf/HYPEX/status/2136976407007777039",
     "https://x.com/HYPEX/status/2136975732978946151",
     "https://nitter.cf/HYPEX/status/2136975732978946151",
-    "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
     "https://nitter.cf/HYPEX/status/2136969564370157846",
     "https://nitter.cf/HYPEX/status/2136968006932762754",
     "https://nitter.cf/HYPEX/status/2136905251336675428",
     "https://nitter.cf/HYPEX/status/2136904701564092755",
-    "https://nitter.cf/HYPEX/status/2136904555334131937"
+    "https://nitter.cf/HYPEX/status/2136904555334131937",
+    "https://x.com/HYPEX/status/2136250914541654057"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-28T00:02:25.857Z"
+  "collectedAt": "2026-12-28T01:00:30.921Z"
 }
