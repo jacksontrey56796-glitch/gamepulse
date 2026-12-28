@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-28T19:33:00.310Z",
+  "updatedAt": "2026-12-28T20:11:48.051Z",
   "stories": [
+    {
+      "id": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
+      "title": "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
+      "summary": "Game Freak has said it plans to move on from turn-based battles, but when?",
+      "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
+      "source": "Kotaku",
+      "date": "Mon, 28 Dec 2026 19:34:49 +0000",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-28T20:11:48.052Z"
+    },
     {
       "id": "https://nitter.cf/HYPEX/status/2137629017859817834",
       "title": "RESIDENT EVIL RETURNS TO FORTNITE TONIGHT No idea which skins but there&#x27;s 4x rows",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T13:58:17.513Z"
-    },
-    {
-      "id": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "source": "Eurogamer",
-      "date": "Thu, 24 Dec 2026 10:00:50 +0000",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T10:10:44.331Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
     "https://nitter.cf/HYPEX/status/2137629017859817834",
     "https://x.com/archer_fortnite/status/2137569856107016215",
     "https://x.com/Fortnite/status/2137564251510227134",
@@ -2168,5 +2169,5 @@
     "https://x.com/HYPEX/status/2136250914541654057"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-28T19:33:00.311Z"
+  "collectedAt": "2026-12-28T20:11:48.052Z"
 }
