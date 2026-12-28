@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-28T11:25:42.699Z",
+  "updatedAt": "2026-12-28T12:19:34.621Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
+      "title": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
+      "summary": "Our hopes for 2027 and the games we're most excited to play. Remember when we were gearing up for our first full year with the Switch 2? That was a whole 12 months ago. A lot has happened in 2026, and it was a jam-packed year for video games, but 2027 looks even more stacked. We already know a bit more about Nintendo's 2027 than we did this time la",
+      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
+      "source": "Nintendo Life",
+      "date": "Mon, 28 Dec 2026 12:00:00 GMT",
+      "games": [
+        "nintendo"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-28T12:19:34.622Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
       "title": "Switch 2 Game Publisher PM Studios Says It&#039;s Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards",
@@ -2086,20 +2100,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T04:26:24.632Z"
-    },
-    {
-      "id": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
-      "title": "ICYMI: Here&#039;s A Look At The Legend Of Zelda&#039;s Movie Poster",
-      "summary": "Link's live-action debut. Alongside the first trailer for The Legend of Zelda movie this week, Nintendo and Sony have also shared the first promotional poster. Read the full article on nintendolife.com",
-      "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
-      "source": "Nintendo Life",
-      "date": "Thu, 24 Dec 2026 01:55:00 GMT",
-      "games": [
-        "nintendo"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T02:33:55.049Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
     "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
     "https://x.com/Fortnite/status/2137341517056610559",
     "https://nitter.cf/HYPEX/status/2137338866965397793",
@@ -2165,9 +2166,8 @@
     "https://x.com/Fortnite/status/2137186845943640134",
     "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
     "https://x.com/Fortnite/status/2137171730938638820",
-    "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
     "https://x.com/HYPEX/status/2136250914541654057"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-28T11:25:42.700Z"
+  "collectedAt": "2026-12-28T12:19:34.622Z"
 }
