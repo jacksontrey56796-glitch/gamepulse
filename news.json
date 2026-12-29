@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-29T15:05:35.903Z",
+  "updatedAt": "2026-12-29T15:50:56.350Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2137927827831890037",
+      "title": "NEW FORTNITE JAM TRACKS THIS WEEK • Linkin Park - What I&#x27;ve Done • Ariana Grande - Hate That I Made You Love Me • DragonForce ft. Alissa Wh…",
+      "summary": "NEW FORTNITE JAM TRACKS THIS WEEK • Linkin Park - What I've Done • Ariana Grande - Hate That I Made You Love Me • DragonForce ft. Alissa White-Gluz - Burning Heart • KISS - Rock N Roll All Nite",
+      "url": "https://nitter.cf/HYPEX/status/2137927827831890037",
+      "source": "HYPEX",
+      "date": "Tue, 29 Dec 2026 15:04:49 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-29T15:50:56.351Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
       "title": "Video: Here Are Mai&#039;s Top 5 Switch 2 Games Of 2026",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-24T19:12:04.791Z"
-    },
-    {
-      "id": "https://teapawt.net/Fortnite/status/2136175288459657297",
-      "title": "Infinite the fun. Double the XP. Coming Dec 26 ♾️ Infinite Hours: 2-4 PM and 9-11 PM ET. Infinite Variant Sprites are boosted in chests, a…",
-      "summary": "Infinite the fun. Double the XP. Coming Dec 26 ♾️ Infinite Hours: 2-4 PM and 9-11 PM ET. Infinite Variant Sprites are boosted in chests, and you drop in with 3 Shockwaves in Battle Royale and First Person Battle Royale. ⚡️ Double XP Day: 9 AM ET to 9 AM ET the next day. Get 2X XP on your in-game actions in Battle Royale, First Person Battle Royale,",
-      "url": "https://teapawt.net/Fortnite/status/2136175288459657297",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 19:00:51 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T21:56:54.087Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2137927827831890037",
     "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
     "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
     "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
@@ -2164,9 +2165,8 @@
     "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
     "https://nitter.cf/HYPEX/status/2137629017859817834",
     "https://x.com/HYPEX/status/2137629017859817834",
-    "https://x.com/archer_fortnite/status/2137569856107016215",
-    "https://x.com/Fortnite/status/2137564251510227134"
+    "https://x.com/archer_fortnite/status/2137569856107016215"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-29T15:05:35.905Z"
+  "collectedAt": "2026-12-29T15:50:56.351Z"
 }
