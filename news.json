@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-29T19:15:32.595Z",
+  "updatedAt": "2026-12-29T20:04:13.944Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2137993047929749961",
+      "title": "LOONEY TUNES RETURNS TO FORTNITE TONIGHT Also a DC \"Gotham City\" tab with 6x rows, but idk what it has",
+      "summary": "LOONEY TUNES RETURNS TO FORTNITE TONIGHT Also a DC \"Gotham City\" tab with 6x rows, but idk what it has",
+      "url": "https://nitter.cf/HYPEX/status/2137993047929749961",
+      "source": "HYPEX",
+      "date": "Tue, 29 Dec 2026 19:23:59 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-29T20:04:13.945Z"
+    },
     {
       "id": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
       "title": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
@@ -2087,20 +2101,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-25T01:02:20.333Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2136175288459657297#m",
-      "title": "Infinite the fun. Double the XP. Coming Dec 26 ♾️ Infinite Hours: 2-4 PM and 9-11 PM ET. Infinite Variant Sprites are boosted in chests, and you drop in with 3 Shockwaves in Battle Royale and First Person Battle Royale. ⚡️ Double XP Day: 9 AM ET to 9 AM ET the next day. Get 2X XP on your in-game actions in Battle Royale, First Person Battle Royale, and Reload.",
-      "summary": "Infinite the fun. Double the XP. Coming Dec 26 ♾️ Infinite Hours: 2-4 PM and 9-11 PM ET. Infinite Variant Sprites are boosted in chests, and you drop in with 3 Shockwaves in Battle Royale and First Person Battle Royale. ⚡️ Double XP Day: 9 AM ET to 9 AM ET the next day. Get 2X XP on your in-game actions in Battle Royale, First Person Battle Royale,",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2136175288459657297#m",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 19:00:51 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T19:56:35.930Z"
     }
   ],
   "sourceStatus": [
@@ -2146,6 +2146,7 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2137993047929749961",
     "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
     "https://nitter.cf/HYPEX/status/2137927827831890037",
     "https://x.com/HYPEX/status/2137927827831890037",
@@ -2165,9 +2166,8 @@
     "https://nitter.cf/HYPEX/status/2137693132082880985",
     "https://x.com/HYPEX/status/2137693132082880985",
     "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
-    "https://nitter.cf/HYPEX/status/2137629017859817834",
     "https://x.com/HYPEX/status/2137629017859817834"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-29T19:15:32.597Z"
+  "collectedAt": "2026-12-29T20:04:13.945Z"
 }
