@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:52:04.816Z",
+  "updatedAt": "2026-12-29T10:37:49.483Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
@@ -2110,7 +2110,8 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": true
+      "ok": false,
+      "error": "Fortnite X (Official) feed failed: HTTP 403"
     },
     {
       "name": "HYPEX",
@@ -2162,5 +2163,5 @@
     "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-29T09:52:04.818Z"
+  "collectedAt": "2026-12-29T10:37:49.484Z"
 }
