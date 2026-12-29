@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:23:01.400Z",
+  "updatedAt": "2026-12-29T18:14:28.069Z",
   "stories": [
     {
       "id": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
@@ -2110,7 +2110,8 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": true
+      "ok": false,
+      "error": "Fortnite X (Official) feed failed: HTTP 403"
     },
     {
       "name": "HYPEX",
@@ -2170,5 +2171,5 @@
     "https://x.com/archer_fortnite/status/2137569856107016215"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-29T17:23:01.401Z"
+  "collectedAt": "2026-12-29T18:14:28.070Z"
 }
