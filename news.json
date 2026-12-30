@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-30T15:59:07.667Z",
+  "updatedAt": "2026-12-30T21:58:22.329Z",
   "stories": [
+    {
+      "id": "https://nitter.cf/HYPEX/status/2138389339465830780",
+      "title": "PLAYBOI CARTI &amp; TOY STORY RETURN TO FORTNITE TONIGHT",
+      "summary": "PLAYBOI CARTI & TOY STORY RETURN TO FORTNITE TONIGHT",
+      "url": "https://nitter.cf/HYPEX/status/2138389339465830780",
+      "source": "HYPEX",
+      "date": "Wed, 30 Dec 2026 21:38:42 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-30T21:58:22.330Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2138321560582881720",
+      "title": "SHAKIRA x FORTNITE WAVE 2 TEASER January 2",
+      "summary": "SHAKIRA x FORTNITE WAVE 2 TEASER January 2 Video",
+      "url": "https://nitter.cf/HYPEX/status/2138321560582881720",
+      "source": "HYPEX",
+      "date": "Wed, 30 Dec 2026 17:09:22 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-30T21:58:22.330Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2138320803469111576",
+      "title": "UPCOMING FORTNITE SHOPS • TONIGHT → Society Masquerade • TOMORROW → FNAF Returns • JAN 3 → Ben 10 Returns • JAN 4 → Woodsy Sidekick",
+      "summary": "UPCOMING FORTNITE SHOPS • TONIGHT → Society Masquerade • TOMORROW → FNAF Returns • JAN 3 → Ben 10 Returns • JAN 4 → Woodsy Sidekick",
+      "url": "https://nitter.cf/HYPEX/status/2138320803469111576",
+      "source": "HYPEX",
+      "date": "Wed, 30 Dec 2026 17:06:22 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-30T21:58:22.330Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2138319582565925074",
+      "title": "One more weekly Shop video before 2027! What are you ringing in the new year with? 🎉",
+      "summary": "One more weekly Shop video before 2027!<br><br>What are you ringing in the new year with? 🎉<br><video width=\"1920\" height=\"1080\" src=\"https://video.twimg.com/amplify_video/2138319245511704576/vid/avc1/1920x1080/6keyi0RMks4q_ARP.mp4?tag=16\" controls=\"controls\" poster=\"https://pbs.twimg.com/amplify_video_thumb/2138319245511704576/img/oWhreJUKelUHx9V",
+      "url": "https://x.com/Fortnite/status/2138319582565925074",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 30 Dec 2026 17:01:31 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-30T21:58:22.330Z"
+    },
+    {
+      "id": "https://nitter.cf/HYPEX/status/2138319475380457829",
+      "title": "FNAF RETURNS TO FORTNITE TOMORROW",
+      "summary": "FNAF RETURNS TO FORTNITE TOMORROW",
+      "url": "https://nitter.cf/HYPEX/status/2138319475380457829",
+      "source": "HYPEX",
+      "date": "Wed, 30 Dec 2026 17:01:05 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": true,
+      "isLeak": true,
+      "addedAt": "2026-12-30T21:58:22.330Z"
+    },
     {
       "id": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
       "title": "Video: Check Out Alex&#039;s Top 5 Switch 2 Games Of 2026",
@@ -16,6 +86,20 @@
       "addedAt": "2026-12-30T15:59:07.668Z"
     },
     {
+      "id": "https://x.com/Fortnite/status/2138274100040937947",
+      "title": "Infinite Hours are back on Jan 2! ♾️ Infinite Hours: 2–4 PM | 9–11 PM ET. Chests get boosted Frozen Variant Sprites, and you drop in with 3 Shockw...",
+      "summary": "Infinite Hours are back on Jan 2!<br><br>♾️ Infinite Hours: 2–4 PM | 9–11 PM ET. Chests get boosted Frozen Variant Sprites, and you drop in with 3 Shockwaves in BR and FPBR.<br><img width=\"1920\" height=\"1080\" style=\"\" src=\"https://pbs.twimg.com/media/HaysyboaMAARR0N?format=jpg&amp;name=orig\" referrerpolicy=\"no-referrer\">",
+      "url": "https://x.com/Fortnite/status/2138274100040937947",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 30 Dec 2026 14:00:47 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-30T21:58:22.330Z"
+    },
+    {
       "id": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
       "title": "Feature: 12 Nintendo Switch 2 Ports We&#039;d Love To See In 2027",
       "summary": "Spectator port. 2026 brought a good crop of totally fresh Switch 2 games, but it was also a bumper year for ports and remakes. Whether you picked up classics like Elden Ring , Resident Evil 4 , or Indiana Jones and the Great Circle for the first time on Nintendo's console, or double-dipped for some portable play, things might have felt a bit famili",
@@ -28,6 +112,20 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-30T15:59:07.668Z"
+    },
+    {
+      "id": "https://x.com/Fortnite/status/2138243984866820564",
+      "title": "Who better to explore a giant wall than the Special Operations Squad?! Heads up: Attack on Titan rotates out of the Shop on New Years Eve.",
+      "summary": "Who better to explore a giant wall than the Special Operations Squad?! <br><br>Heads up: Attack on Titan rotates out of the Shop on New Years Eve.<br><img width=\"1920\" height=\"1080\" style=\"\" src=\"https://pbs.twimg.com/media/HayRVSfbEAAVbLc?format=jpg&amp;name=orig\" referrerpolicy=\"no-referrer\">",
+      "url": "https://x.com/Fortnite/status/2138243984866820564",
+      "source": "Fortnite X (Official)",
+      "date": "Wed, 30 Dec 2026 12:01:07 GMT",
+      "games": [
+        "fortnite"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2026-12-30T21:58:22.330Z"
     },
     {
       "id": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
@@ -453,7 +551,7 @@
     {
       "id": "https://x.com/Fortnite/status/2137564251510227134",
       "title": "Mastery Monday is live: earn 2x Sprite Dust and 2x Sprite XP ⚡ Jump in Battle Royale and First Person Battle Royale until 9 AM ET tomorrow",
-      "summary": "Mastery Monday is live: earn 2x Sprite Dust and 2x Sprite XP ⚡ Jump in Battle Royale and First Person Battle Royale until 9 AM ET tomorrow Double the dust. Double the XP. Mastery Monday lands tomorrow in Battle Royale and First Person Battle Royale ⚡️ ⏰ 9 AM ET Mon → 9 AM ET Tue",
+      "summary": "Mastery Monday is live: earn 2x Sprite Dust and 2x Sprite XP ⚡<br><br>Jump in Battle Royale and First Person Battle Royale until 9 AM ET tomorrow<hr style=\"border:0;border-top:1px solid #80808030;margin:12px 0;\"><div class=\"rsshub-quote\">Fortnite: Double the dust. Double the XP. Mastery Monday lands tomorrow in Battle Royale and First Person Battle",
       "url": "https://x.com/Fortnite/status/2137564251510227134",
       "source": "Fortnite X (Official)",
       "date": "Mon, 28 Dec 2026 15:00:06 GMT",
@@ -2003,104 +2101,6 @@
       "isHypex": true,
       "isLeak": true,
       "addedAt": "2026-12-25T01:02:20.333Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2136243764771623365",
-      "title": "DC TITANS FORTNITE BUNDLES TONIGHT",
-      "summary": "DC TITANS FORTNITE BUNDLES TONIGHT",
-      "url": "https://nitter.cf/HYPEX/status/2136243764771623365",
-      "source": "HYPEX",
-      "date": "Thu, 24 Dec 2026 23:32:57 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-25T00:06:52.861Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2136202044537004501",
-      "title": "Fortnite's Item Shop will have this background tonight, except DC Titans",
-      "summary": "Fortnite's Item Shop will have this background tonight, except DC Titans",
-      "url": "https://x.com/HYPEX/status/2136202044537004501",
-      "source": "HYPEX",
-      "date": "Thu, 24 Dec 2026 20:47:10 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-25T01:02:20.333Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2136202044537004501",
-      "title": "Fortnite&#x27;s Item Shop will have this background tonight, except DC Titans",
-      "summary": "Fortnite's Item Shop will have this background tonight, except DC Titans",
-      "url": "https://nitter.cf/HYPEX/status/2136202044537004501",
-      "source": "HYPEX",
-      "date": "Thu, 24 Dec 2026 20:47:10 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-24T21:20:27.835Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2136201832649429337",
-      "title": "DC TITANS' FORTNITE SHOP BUNDLES & RENDERS",
-      "summary": "DC TITANS' FORTNITE SHOP BUNDLES & RENDERS",
-      "url": "https://x.com/HYPEX/status/2136201832649429337",
-      "source": "HYPEX",
-      "date": "Thu, 24 Dec 2026 20:46:20 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-25T01:02:20.333Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2136201832649429337",
-      "title": "DC TITANS&#x27; FORTNITE SHOP BUNDLES &amp; RENDERS",
-      "summary": "DC TITANS' FORTNITE SHOP BUNDLES & RENDERS",
-      "url": "https://nitter.cf/HYPEX/status/2136201832649429337",
-      "source": "HYPEX",
-      "date": "Thu, 24 Dec 2026 20:46:20 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-24T21:20:27.835Z"
-    },
-    {
-      "id": "https://x.com/Fortnite/status/2136190296652443958",
-      "title": "Happy Holidays ❤️ Fortnite",
-      "summary": "Happy Holidays ❤️ Fortnite",
-      "url": "https://x.com/Fortnite/status/2136190296652443958",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 20:00:29 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-25T01:02:20.333Z"
-    },
-    {
-      "id": "http://nitter.mizuki.st/Fortnite/status/2136190296652443958#m",
-      "title": "Happy Holidays ❤️ Fortnite",
-      "summary": "Happy Holidays ❤️ Fortnite",
-      "url": "http://nitter.mizuki.st/Fortnite/status/2136190296652443958#m",
-      "source": "Fortnite X (Official)",
-      "date": "Thu, 24 Dec 2026 20:00:29 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": false,
-      "isLeak": false,
-      "addedAt": "2026-12-24T20:39:46.756Z"
     }
   ],
   "sourceStatus": [
@@ -2110,8 +2110,7 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": false,
-      "error": "Fortnite X (Official) feed failed: HTTP 403"
+      "ok": true
     },
     {
       "name": "HYPEX",
@@ -2147,19 +2146,23 @@
     }
   ],
   "newStoryIds": [
+    "https://nitter.cf/HYPEX/status/2138389339465830780",
+    "https://nitter.cf/HYPEX/status/2138321560582881720",
+    "https://nitter.cf/HYPEX/status/2138320803469111576",
+    "https://x.com/Fortnite/status/2138319582565925074",
+    "https://nitter.cf/HYPEX/status/2138319475380457829",
     "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+    "https://x.com/Fortnite/status/2138274100040937947",
     "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
+    "https://x.com/Fortnite/status/2138243984866820564",
     "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
     "https://nitter.cf/HYPEX/status/2138062973985792463",
     "https://x.com/HYPEX/status/2138062973985792463",
     "https://nitter.cf/HYPEX/status/2138055334149128379",
     "https://x.com/HYPEX/status/2138055334149128379",
     "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
-    "https://nitter.cf/HYPEX/status/2137993047929749961",
-    "https://x.com/HYPEX/status/2137993047929749961",
-    "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
-    "https://x.com/HYPEX/status/2137927827831890037"
+    "https://x.com/HYPEX/status/2137993047929749961"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-30T15:59:07.668Z"
+  "collectedAt": "2026-12-30T21:58:22.330Z"
 }
