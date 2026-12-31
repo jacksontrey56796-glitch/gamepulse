@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:33:16.257Z",
+  "updatedAt": "2026-12-31T22:50:12.082Z",
   "stories": [
     {
       "id": "https://x.com/HYPEX/status/2138689631302627532",
@@ -2111,11 +2111,13 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": true
+      "ok": false,
+      "error": "Fortnite X (Official) feed failed: HTTP 403"
     },
     {
       "name": "HYPEX",
-      "ok": true
+      "ok": false,
+      "error": "HYPEX feed failed: HTTP 403"
     },
     {
       "name": "Madden NFL 27 (EA)",
@@ -2162,17 +2164,10 @@
     "https://x.com/HYPEX/status/2138417635805233166",
     "https://nitter.cf/HYPEX/status/2138417635805233166",
     "https://x.com/HYPEX/status/2138389339465830780",
-    "https://nitter.cf/HYPEX/status/2138389339465830780",
     "https://x.com/HYPEX/status/2138321560582881720",
-    "https://nitter.cf/HYPEX/status/2138321560582881720",
     "https://x.com/HYPEX/status/2138320803469111576",
-    "https://nitter.cf/HYPEX/status/2138320803469111576",
-    "https://x.com/Fortnite/status/2138319582565925074",
-    "https://x.com/HYPEX/status/2138319475380457829",
-    "https://nitter.cf/HYPEX/status/2138319475380457829",
-    "https://x.com/Fortnite/status/2138274100040937947",
-    "https://x.com/Fortnite/status/2138243984866820564"
+    "https://x.com/HYPEX/status/2138319475380457829"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-31T17:33:16.258Z"
+  "collectedAt": "2026-12-31T22:50:12.082Z"
 }
