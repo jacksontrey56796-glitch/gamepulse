@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:50:12.082Z",
+  "updatedAt": "2027-01-01T03:19:38.325Z",
   "stories": [
     {
       "id": "https://x.com/HYPEX/status/2138689631302627532",
@@ -32,7 +32,7 @@
     {
       "id": "https://x.com/Fortnite/status/2138637252704244138",
       "title": "Defeat Sauron, claim the Ring. Will you use its power? Sauron is starting to arrive 👁️",
-      "summary": "Defeat Sauron, claim the Ring. Will you use its power? Sauron is starting to arrive 👁️ The Dark Lord awaits. Defeat the Sauron boss and earn the One Ring. Starting December 31 🔥👁️ Art by Justin Gerard @HiGalleryGerard",
+      "summary": "Defeat Sauron, claim the Ring. Will you use its power? Sauron is starting to arrive 👁️<hr style=\"border:0;border-top:1px solid #80808030;margin:12px 0;\"><div class=\"rsshub-quote\">Fortnite: The Dark Lord awaits. Defeat the Sauron boss and earn the One Ring. Starting December 31 🔥👁️<br><br>Art by Justin Gerard @HiGalleryGerard<br><br><img width=\"1",
       "url": "https://x.com/Fortnite/status/2138637252704244138",
       "source": "Fortnite X (Official)",
       "date": "Thu, 31 Dec 2026 14:03:49 GMT",
@@ -102,8 +102,8 @@
     },
     {
       "id": "https://x.com/Fortnite/status/2138499413685526892",
-      "title": "Fits so dripped out we forgot what how to speak 😅 The Society Masquerade Bundle with Masquerade Valeria and Masquerade Montague is availab…",
-      "summary": "Fits so dripped out we forgot what how to speak 😅 The Society Masquerade Bundle with Masquerade Valeria and Masquerade Montague is available now ✨ Make an entrance in the EmberGown Outfit or steal the show in the MidnightGala Outfit ✨ grab them now in the Shop!",
+      "title": "Fits so dripped out we forgot what how to speak 😅 The Society Masquerade Bundle with Masquerade Valeria and Masquerade Montague is available now ✨",
+      "summary": "Fits so dripped out we forgot what how to speak 😅<br><br>The Society Masquerade Bundle with Masquerade Valeria and Masquerade Montague is available now ✨<hr style=\"border:0;border-top:1px solid #80808030;margin:12px 0;\"><div class=\"rsshub-quote\">Fortnite: Make an entrance in the EmberGown Outfit or steal the show in the MidnightGala Outfit ✨ grab ",
       "url": "https://x.com/Fortnite/status/2138499413685526892",
       "source": "Fortnite X (Official)",
       "date": "Thu, 31 Dec 2026 04:56:06 GMT",
@@ -145,7 +145,7 @@
     {
       "id": "https://x.com/Fortnite/status/2138424932749266972",
       "title": "Make an entrance in the EmberGown Outfit or steal the show in the MidnightGala Outfit ✨ grab them now in the Shop!",
-      "summary": "Make an entrance in the EmberGown Outfit or steal the show in the MidnightGala Outfit ✨ grab them now in the Shop!",
+      "summary": "Make an entrance in the EmberGown Outfit or steal the show in the MidnightGala Outfit ✨ grab them now in the Shop!<br><img width=\"1920\" height=\"1080\" style=\"\" src=\"https://pbs.twimg.com/media/Ha02Hh8agAAQOEr?format=jpg&amp;name=orig\" referrerpolicy=\"no-referrer\">",
       "url": "https://x.com/Fortnite/status/2138424932749266972",
       "source": "Fortnite X (Official)",
       "date": "Thu, 31 Dec 2026 00:00:08 GMT",
@@ -285,7 +285,7 @@
     {
       "id": "https://x.com/Fortnite/status/2138319582565925074",
       "title": "One more weekly Shop video before 2027! What are you ringing in the new year with? 🎉",
-      "summary": "One more weekly Shop video before 2027! What are you ringing in the new year with? 🎉 Media",
+      "summary": "One more weekly Shop video before 2027!<br><br>What are you ringing in the new year with? 🎉<br><video width=\"1920\" height=\"1080\" src=\"https://video.twimg.com/amplify_video/2138319245511704576/vid/avc1/1920x1080/6keyi0RMks4q_ARP.mp4?tag=16\" controls=\"controls\" poster=\"https://pbs.twimg.com/amplify_video_thumb/2138319245511704576/img/oWhreJUKelUHx9V",
       "url": "https://x.com/Fortnite/status/2138319582565925074",
       "source": "Fortnite X (Official)",
       "date": "Wed, 30 Dec 2026 17:01:31 GMT",
@@ -2111,8 +2111,7 @@
     },
     {
       "name": "Fortnite X (Official)",
-      "ok": false,
-      "error": "Fortnite X (Official) feed failed: HTTP 403"
+      "ok": true
     },
     {
       "name": "HYPEX",
@@ -2159,15 +2158,12 @@
     "https://x.com/Fortnite/status/2138499413685526892",
     "https://x.com/HYPEX/status/2138425914707071351",
     "https://x.com/HYPEX/status/2138425377517121696",
-    "https://x.com/Fortnite/status/2138424932749266972",
-    "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
     "https://x.com/HYPEX/status/2138417635805233166",
-    "https://nitter.cf/HYPEX/status/2138417635805233166",
     "https://x.com/HYPEX/status/2138389339465830780",
     "https://x.com/HYPEX/status/2138321560582881720",
     "https://x.com/HYPEX/status/2138320803469111576",
     "https://x.com/HYPEX/status/2138319475380457829"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2026-12-31T22:50:12.082Z"
+  "collectedAt": "2027-01-01T03:19:38.326Z"
 }
