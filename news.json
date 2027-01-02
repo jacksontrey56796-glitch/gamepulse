@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-01T19:00:21.627Z",
+  "updatedAt": "2027-01-02T00:35:40.021Z",
   "stories": [
+    {
+      "id": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+      "title": "Rumour: Another LEGO &#039;Smart Play&#039; Pokémon Set Might Have Been Leaked",
+      "summary": "Update: Three more sets listed. : LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked. Read the full article on nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+      "source": "Nintendo Life",
+      "date": "Sat, 02 Jan 2027 00:00:00 GMT",
+      "games": [
+        "pokemon"
+      ],
+      "isHypex": false,
+      "isLeak": false,
+      "addedAt": "2027-01-02T00:35:40.022Z"
+    },
     {
       "id": "http://nitter.mizuki.st/Fortnite/status/2138998685870481819#m",
       "title": "Set your alarms and alert your squad: tomorrow’s Infinite Hours 👀 ♾️ Infinite Hours hit at 2–4 PM and 9–11 PM ET. Open chests for boosted Frozen Variant Sprites and drop in with 3 Shockwaves in BR and FPBR",
@@ -1962,62 +1976,6 @@
       "isHypex": false,
       "isLeak": false,
       "addedAt": "2026-12-26T10:11:23.082Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2136613685367877902",
-      "title": "Spider-Man (BND) Returns & Zendaya currently has 2 skins in the Fortnite shop from 2 different collabs Use code \"HYPEX\" to support me ❤️ AV…",
-      "summary": "Spider-Man (BND) Returns & Zendaya currently has 2 skins in the Fortnite shop from 2 different collabs Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://fortnite.com/item-shop?creator-code=hypex #EpicPartner",
-      "url": "https://x.com/HYPEX/status/2136613685367877902",
-      "source": "HYPEX",
-      "date": "Sat, 26 Dec 2026 00:02:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-26T00:03:55.010Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2136613685367877902",
-      "title": "Spider-Man (BND) Returns &amp; Zendaya currently has 2 skins in the Fortnite shop from 2 different collabs Use code \"HYPEX\" to support me ❤…",
-      "summary": "Spider-Man (BND) Returns & Zendaya currently has 2 skins in the Fortnite shop from 2 different collabs Use code \"HYPEX\" to support me ❤️ AVAILABLE HERE: https://nitter.cf/t.co/F53x8ToaIf #EpicPartner",
-      "url": "https://nitter.cf/HYPEX/status/2136613685367877902",
-      "source": "HYPEX",
-      "date": "Sat, 26 Dec 2026 00:02:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-26T04:19:39.324Z"
-    },
-    {
-      "id": "https://x.com/HYPEX/status/2136605884302409856",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Hulk & The Punisher • Spider-Man (BND) & MJ (NWH) • Renard & Lapin Bundle Returns",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Hulk & The Punisher • Spider-Man (BND) & MJ (NWH) • Renard & Lapin Bundle Returns",
-      "url": "https://x.com/HYPEX/status/2136605884302409856",
-      "source": "HYPEX",
-      "date": "Fri, 25 Dec 2026 23:31:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-26T00:03:55.010Z"
-    },
-    {
-      "id": "https://nitter.cf/HYPEX/status/2136605884302409856",
-      "title": "LEAKED FORTNITE SHOP TONIGHT • Hulk &amp; The Punisher • Spider-Man (BND) &amp; MJ (NWH) • Renard &amp; Lapin Bundle Returns",
-      "summary": "LEAKED FORTNITE SHOP TONIGHT • Hulk & The Punisher • Spider-Man (BND) & MJ (NWH) • Renard & Lapin Bundle Returns",
-      "url": "https://nitter.cf/HYPEX/status/2136605884302409856",
-      "source": "HYPEX",
-      "date": "Fri, 25 Dec 2026 23:31:53 GMT",
-      "games": [
-        "fortnite"
-      ],
-      "isHypex": true,
-      "isLeak": true,
-      "addedAt": "2026-12-26T04:19:39.324Z"
     }
   ],
   "sourceStatus": [
@@ -2064,6 +2022,7 @@
     }
   ],
   "newStoryIds": [
+    "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
     "http://nitter.mizuki.st/Fortnite/status/2138998685870481819#m",
     "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
     "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life",
@@ -2080,5 +2039,5 @@
     "http://nitter.mizuki.st/Fortnite/status/2137171730938638820#m"
   ],
   "baselineInitialized": true,
-  "collectedAt": "2027-01-01T19:00:21.628Z"
+  "collectedAt": "2027-01-02T00:35:40.022Z"
 }
